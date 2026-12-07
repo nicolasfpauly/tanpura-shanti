@@ -4,8 +4,8 @@ An experimental instrument for the **original OP-1**, running **Hundekraft 3.3.2
 Six independently plucked strings evolve into resonant **A → AU → MM** voices,
 with a kolam, rice, Om and ghee-lamp interface.
 
-This private repository preserves the working instrument, its presets, audio
-studies, visual explorations and development history.
+This repository preserves the working instrument, its presets, audio studies,
+visual explorations and development history.
 
 ## Current checkpoint
 
@@ -82,7 +82,8 @@ The original study is preserved in
 The `v2`–`v46` directories retain visual and audio experiments. `native*`
 directories preserve successive OP-1 ports and release candidates; the current
 instrument is **native-shanti-rc1**, not the original `native` directory.
-Respect any archived **DO_NOT_INSTALL.md** quarantine notices.
+For installation, use the current Shanti links above. Historical candidates
+are preserved for research; respect any archived **DO_NOT_INSTALL.md** notices.
 
 The SDK, Blackfin toolchain, emulator and proprietary OP-1 firmware are external
 dependencies. Firmware images, OTP/NAND dumps and private device backups are not
