@@ -141,11 +141,39 @@ input { width: 100%; min-height: 1.9rem; margin: .2rem 0 0; accent-color: var(--
 .video button:hover > span { background: var(--accent); }
 .video button > span span { padding-right: .35rem; }
 
-.archive-reference { align-self: center; border-left: 1px solid #a2a597; padding: .65rem 0 .65rem 1.5rem; }
-.archive-reference p { color: var(--muted); }
-.archive-reference > a { display: inline-block; margin-top: .65rem; font-size: .82rem; }
+.kolam-photo img { filter: grayscale(1); }
+.kolam-photo figcaption { color: var(--muted); padding-inline: 0; }
 .easter-egg { border-top: 1px solid var(--rule); margin-top: 1.5rem; padding-top: .9rem; }
 .easter-egg summary { cursor: pointer; font-weight: 600; }
+.om-finale {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  align-content: end;
+  min-height: clamp(14rem, 30vw, 23rem);
+  padding-bottom: clamp(2rem, 5vw, 3.5rem);
+  overflow: hidden;
+  background: #151714;
+}
+.om-mark { position: relative; width: clamp(3rem, 8vw, 5rem); height: auto; }
+.om-smoke {
+  position: absolute;
+  left: 50%;
+  bottom: clamp(4.6rem, 11vw, 7.9rem);
+  width: clamp(8rem, 25vw, 15rem);
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+.om-smoke path { stroke-width: 2.4; filter: blur(1.7px); animation: smoke-drift 9s ease-in-out infinite alternate; }
+.om-smoke path:nth-child(2) { stroke-width: 3.5; filter: blur(3.3px); animation-delay: -4s; }
+.om-smoke path:nth-child(3) { stroke-width: 1.5; animation-delay: -7s; }
+@keyframes smoke-drift {
+  from { opacity: .5; transform: translateX(-4px); }
+  to { opacity: 1; transform: translateX(4px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .om-smoke path { animation: none; }
+}
 footer { border-bottom: 0; border-top: 1px solid var(--rule); color: var(--muted); font-size: .79rem; }
 
 @media (max-width: 780px) {
