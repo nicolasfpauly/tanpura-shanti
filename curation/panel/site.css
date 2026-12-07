@@ -141,7 +141,7 @@ input { width: 100%; min-height: 1.9rem; margin: .2rem 0 0; accent-color: var(--
 .video button:hover > span { background: var(--accent); }
 .video button > span span { padding-right: .35rem; }
 
-.kolam-photo img { filter: grayscale(1); }
+.kolam-photo img { display: block; width: 100%; height: auto; filter: grayscale(1); }
 .kolam-photo figcaption { color: var(--muted); padding-inline: 0; }
 .easter-egg { border-top: 1px solid var(--rule); margin-top: 1.5rem; padding-top: .9rem; }
 .easter-egg summary { cursor: pointer; font-weight: 600; }
