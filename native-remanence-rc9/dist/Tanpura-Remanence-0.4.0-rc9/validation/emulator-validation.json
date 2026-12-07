@@ -1,0 +1,33 @@
+{
+  "version": "0.4.0-rc9",
+  "knlSha256": "6479a7baa9e2b2ee8420185841efc56d0d63904e7515fbad74f9d0c413fef09d",
+  "firmware": "246, isolated Hundekraft 3.3.2 test NAND",
+  "privateFixtureNotIncluded": true,
+  "originalNandUnmodified": true,
+  "readOnlySnapshot": true,
+  "exitCode": 0,
+  "sixKeyPresses": [
+    "c4",
+    "g4",
+    "e4",
+    "b4",
+    "d5",
+    "f3"
+  ],
+  "pages": [
+    "synth",
+    "t2",
+    "t1",
+    "seq",
+    "synth"
+  ],
+  "screenshots": [
+    "rc9-idle.png",
+    "rc9-six-strings.png",
+    "rc9-returned.png",
+    "rc9-tail.png"
+  ],
+  "limitation": "This emulator retains the stock decimator: the core runtime hash check reported Decimator kept: firmware differs. Instruction tests and host DSP tests are separate from a physical audio validation.",
+  "hardwareVerified": false,
+  "installed": false
+}

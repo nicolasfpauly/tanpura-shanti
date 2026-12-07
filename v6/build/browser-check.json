@@ -1,0 +1,16 @@
+{
+  "errors": [],
+  "diff": {
+    "count": 344,
+    "bounds": [
+      424,
+      292,
+      481,
+      349
+    ],
+    "width": 57,
+    "height": 57
+  },
+  "overflow": false,
+  "topologySymmetric": "true"
+}

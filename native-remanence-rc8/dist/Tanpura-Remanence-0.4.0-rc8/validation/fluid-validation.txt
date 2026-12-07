@@ -1,0 +1,25 @@
+177 source shapes preserved; max quantised coverage difference 8/255
+20955 combinations: green selects drawing, white selects space/frame/satellites
+11880 native caches bounded; largest 13945/20480 writes
+panel 320, red 0: all-white kolam/blue x3/black inactive pins, smoke 0 native pixels, 0 packed stores; history retained
+panel 320, red 1: all-white kolam/blue x3/black inactive pins, smoke 24752 native pixels, 11277 packed stores; history retained
+panel 320, red 2: all-white kolam/blue x3/black inactive pins, smoke 28910 native pixels, 12171 packed stores; history retained
+panel 376, red 0: all-white kolam/blue x3/black inactive pins, smoke 0 native pixels, 0 packed stores; history retained
+panel 376, red 1: all-white kolam/blue x3/black inactive pins, smoke 36001 native pixels, 14990 packed stores; history retained
+panel 376, red 2: all-white kolam/blue x3/black inactive pins, smoke 41999 native pixels, 14636 packed stores; history retained
+panel 400, red 0: all-white kolam/blue x3/black inactive pins, smoke 0 native pixels, 0 packed stores; history retained
+panel 400, red 1: all-white kolam/blue x3/black inactive pins, smoke 39876 native pixels, 17925 packed stores; history retained
+panel 400, red 2: all-white kolam/blue x3/black inactive pins, smoke 46584 native pixels, 19002 packed stores; history retained
+6-note smoke: max 52616 native writes, 18703 paired stores, 99.9 host us/frame, capped continuous fill (no particles)
+Dense smoke stays visible above the soft target; zero boundary drains avoid edge build-up
+Continuous red cells, bounded native writes, record skip and one-step resume: passed
+audio -1 voices 1 peak 11399 rms 906.2 hostSeconds 0.046
+audio 0 voices 1 peak 9900 rms 1066.7 hostSeconds 0.046
+audio 1 voices 1 peak 2487 rms 1053.5 hostSeconds 0.051
+audio -1 voices 6 peak 24508 rms 1550.0 hostSeconds 0.199
+audio 0 voices 6 peak 18817 rms 1840.4 hostSeconds 0.199
+audio 1 voices 6 peak 10063 rms 2277.2 hostSeconds 0.225
+staggered 4-string mixed chord: each note retriggers only its voice, all voices ring, peak 15921, no clipped bus samples
+staggered 6-string mixed chord: each note retriggers only its voice, all voices ring, peak 15921, no clipped bus samples
+staggered 6-string octave chord: each note retriggers only its voice, all voices ring, peak 13708, no clipped bus samples
+96x48 smoke and all-white visual mapping: passed

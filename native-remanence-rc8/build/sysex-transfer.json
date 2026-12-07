@@ -1,0 +1,79 @@
+{
+  "version": "0.4.0-rc8",
+  "state": "verified-installed",
+  "before": {
+    "caps": 255,
+    "inventory": {
+      "header": "kennel-inventory 1\tcore 01e00000 000a28f0 9545985d\tpresets 00381 cap 01024\tmemory arena 0058dd54 005a0000 decl 00000000 00100000 cold 0008c780 00280000",
+      "tanpura": [
+        "synth\ttanpura\tknl\tplugins/tanpura.knl\t0.4.0-rc7\tNFP\t94208\t820e3285\tloaded\t\t"
+      ]
+    },
+    "presets": [
+      "tanpura\tabysse\tp",
+      "tanpura\tadsr court\tp",
+      "tanpura\tadsr long\tp",
+      "tanpura\taere\tp",
+      "tanpura\tfurie\tp",
+      "tanpura\tnaturel\tp",
+      "tanpura\tornements\tp",
+      "tanpura\trotation\tp",
+      "tanpura\tnet\tp",
+      "tanpura\tnuage\tp",
+      "tanpura\tpsyche\tp",
+      "tanpura\ttanpura\tp"
+    ],
+    "coreCRC": "9545985d"
+  },
+  "firmwareSent": false,
+  "files": [
+    {
+      "path": "plugins/tanpura.knl",
+      "bytes": 94424,
+      "crc32": "488c248e",
+      "sha256": "c0f49fdf910b79122aa5960bd6df00aac1fac1d3aaebaf35c293f9b132e4a0dc",
+      "deviceCRCVerified": true,
+      "seconds": 12.0
+    }
+  ],
+  "after": {
+    "caps": 255,
+    "inventory": {
+      "header": "kennel-inventory 1\tcore 01e00000 000a28f0 9545985d\tpresets 00381 cap 01024\tmemory arena 00581cd4 00594000 decl 00000000 00100000 cold 0008c780 00280000",
+      "tanpura": [
+        "synth\ttanpura\tknl\tplugins/tanpura.knl\t0.4.0-rc8\tNFP\t94424\tff684535\tloaded\t\t"
+      ]
+    },
+    "presets": [
+      "tanpura\tabysse\tp",
+      "tanpura\tadsr court\tp",
+      "tanpura\tadsr long\tp",
+      "tanpura\taere\tp",
+      "tanpura\tfurie\tp",
+      "tanpura\tnaturel\tp",
+      "tanpura\tornements\tp",
+      "tanpura\trotation\tp",
+      "tanpura\tnet\tp",
+      "tanpura\tnuage\tp",
+      "tanpura\tpsyche\tp",
+      "tanpura\ttanpura\tp"
+    ],
+    "coreCRC": "9545985d"
+  },
+  "pluginHeaderCRCMatched": true,
+  "coreUnchanged": true,
+  "presetsPresent": [
+    "tanpura\tabysse\tp",
+    "tanpura\tadsr court\tp",
+    "tanpura\tadsr long\tp",
+    "tanpura\taere\tp",
+    "tanpura\tfurie\tp",
+    "tanpura\tnaturel\tp",
+    "tanpura\tornements\tp",
+    "tanpura\trotation\tp",
+    "tanpura\tnet\tp",
+    "tanpura\tnuage\tp",
+    "tanpura\tpsyche\tp",
+    "tanpura\ttanpura\tp"
+  ]
+}

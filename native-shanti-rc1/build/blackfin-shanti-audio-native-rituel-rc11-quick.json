@@ -1,0 +1,85 @@
+{
+  "engine": "native-rituel-rc11",
+  "dsp_sha256": "af2c3898b97131c3af5651c4269a8657eb2739eca75bccddb77a94e74c1a3b32",
+  "method": "op1emu Blackfin ISA interpreter lower bounds; no cache/SDRAM stalls, stock envelope/decimator/mixer/OS/graphics cost",
+  "physical_callback_cycles": 580498.866213152,
+  "sample_rate": 44100,
+  "output_frames": 64,
+  "rows": [
+    {
+      "case": "dry-centre",
+      "knobs": [
+        16384,
+        16384,
+        16384,
+        0
+      ],
+      "notes": [
+        48,
+        51,
+        55,
+        58,
+        62,
+        65
+      ],
+      "voices": 6,
+      "note_on_cycles": 1444,
+      "cold_render_cycles": 356128,
+      "warm_mean_cycles": 288521,
+      "warm_max_cycles": 293072,
+      "retrigger_note_on_cycles": 1437,
+      "retrigger_render_cycles": 355851,
+      "warm_audio_budget_percent": 50.49
+    },
+    {
+      "case": "hybrid-A",
+      "knobs": [
+        16384,
+        16384,
+        0,
+        16384
+      ],
+      "notes": [
+        48,
+        51,
+        55,
+        58,
+        62,
+        65
+      ],
+      "voices": 6,
+      "note_on_cycles": 1366,
+      "cold_render_cycles": 356790,
+      "warm_mean_cycles": 289734,
+      "warm_max_cycles": 294251,
+      "retrigger_note_on_cycles": 1359,
+      "retrigger_render_cycles": 356513,
+      "warm_audio_budget_percent": 50.69
+    },
+    {
+      "case": "chorus-A",
+      "knobs": [
+        32767,
+        32767,
+        0,
+        32767
+      ],
+      "notes": [
+        48,
+        51,
+        55,
+        58,
+        62,
+        65
+      ],
+      "voices": 6,
+      "note_on_cycles": 1132,
+      "cold_render_cycles": 353180,
+      "warm_mean_cycles": 291595,
+      "warm_max_cycles": 291813,
+      "retrigger_note_on_cycles": 1125,
+      "retrigger_render_cycles": 352898,
+      "warm_audio_budget_percent": 50.27
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "rc3": {
+    "host_us_per_frame": 81.76,
+    "mean_native_writes": 79289.4,
+    "max_native_writes": 84780,
+    "history_cells": 12800
+  },
+  "rc5": {
+    "host_us_per_frame": 29.23,
+    "mean_native_writes": 16297.6,
+    "max_native_writes": 18094,
+    "history_cells": 3200
+  },
+  "mean_write_reduction_percent": 79.4,
+  "hardware_fps_measured": false
+}

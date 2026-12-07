@@ -1,0 +1,12 @@
+{
+  "modes": 3,
+  "realImageHistory": true,
+  "historyAfterGeometryChange": true,
+  "fixedForeground": true,
+  "fixedDots": true,
+  "silentDemo": true,
+  "audioVoices": 6,
+  "feedbackResolution": "160x80",
+  "mobileFits": true,
+  "errors": []
+}

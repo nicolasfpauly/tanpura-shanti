@@ -1,0 +1,10 @@
+{
+  "presets": 3,
+  "satelliteShapes": 4,
+  "fullWhiteGrid": true,
+  "marginWithMotion": 12,
+  "voices": 6,
+  "noZoom": true,
+  "mobileFits": true,
+  "errors": []
+}

@@ -1,0 +1,18 @@
+{
+  "entries": 14739,
+  "unique": 1512,
+  "bytes": 28570,
+  "indexBytes": 29478,
+  "detachmentSteps": 17,
+  "whiteSteps": 17,
+  "matrixStages": 17,
+  "maxCols": 20,
+  "maxRows": 10,
+  "avoidedGates": 0,
+  "families": [
+    "Gouttes",
+    "Rotation",
+    "Ornements"
+  ],
+  "failures": []
+}

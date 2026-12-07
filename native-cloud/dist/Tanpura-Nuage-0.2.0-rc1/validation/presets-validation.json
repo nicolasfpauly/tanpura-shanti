@@ -1,0 +1,11 @@
+{
+  "count": 3,
+  "roundTrip": true,
+  "engine": "tanpura",
+  "T2": true,
+  "names": [
+    "net",
+    "tanpura",
+    "nuage"
+  ]
+}

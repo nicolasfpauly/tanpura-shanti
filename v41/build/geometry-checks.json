@@ -1,0 +1,8 @@
+{
+  "cases": 150,
+  "centralDots": 21,
+  "minSatelliteGap": 15,
+  "minCentreFrameGap": 5.843,
+  "maxDiamond": 8.002060317993198,
+  "intermediatesUnchanged": true
+}

@@ -1,0 +1,9 @@
+kind=1 position=-100 rms=0.02222 peak=0.14065 gain=4.275 end_rms=0.000000
+kind=1 position=+0 rms=0.05889 peak=0.33968 gain=1.613 end_rms=0.000717
+kind=1 position=+100 rms=0.13102 peak=0.40193 gain=0.725 end_rms=0.003005
+kind=2 position=-100 rms=0.02353 peak=0.12188 gain=4.037 end_rms=0.000000
+kind=2 position=+0 rms=0.05889 peak=0.33968 gain=1.613 end_rms=0.000717
+kind=2 position=+100 rms=0.06671 peak=0.26159 gain=1.424 end_rms=0.013536
+kind=3 position=-100 rms=0.02353 peak=0.12188 gain=4.037 end_rms=0.000000
+kind=3 position=+0 rms=0.05889 peak=0.33968 gain=1.613 end_rms=0.000717
+kind=3 position=+100 rms=0.06996 peak=0.24479 gain=1.358 end_rms=0.021790

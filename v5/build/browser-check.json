@@ -1,0 +1,15 @@
+{
+  "errors": [],
+  "initial": {
+    "cols": "7",
+    "rows": "4",
+    "dots": "28"
+  },
+  "firstDotPixel": [
+    255,
+    255,
+    255,
+    255
+  ],
+  "overflow": false
+}

@@ -1,0 +1,204 @@
+{
+  "version": "0.6.0-rc1",
+  "count": 8,
+  "roundTrip": true,
+  "engine": "tanpura",
+  "T2": true,
+  "stockLFO": false,
+  "stockFX": false,
+  "hardwareImported": false,
+  "presets": [
+    {
+      "name": "cordes",
+      "file": "presets/tanpura/cordes.aif",
+      "controls": [
+        0,
+        -45,
+        -100,
+        -100
+      ],
+      "knobs": [
+        16384,
+        9011,
+        0,
+        0
+      ],
+      "adsr": [
+        64,
+        16320,
+        32767,
+        6500
+      ],
+      "description": "Pincements indépendants, cordes claires.",
+      "sha256": "ffb9cad789119aaa35ca7ccdb12ac672b5cd45067f152c78a7fd269b62648336"
+    },
+    {
+      "name": "harmonium",
+      "file": "presets/tanpura/harmonium.aif",
+      "controls": [
+        0,
+        45,
+        -65,
+        -15
+      ],
+      "knobs": [
+        16384,
+        23756,
+        5734,
+        13926
+      ],
+      "adsr": [
+        1200,
+        16320,
+        32767,
+        4300
+      ],
+      "description": "Corps tenu avec une légère ouverture vocale.",
+      "sha256": "c016535ace7eb8ec40dd78cfe2fb9af20d5e8f323d7e3b1dbde0ba3221d3d594"
+    },
+    {
+      "name": "velours",
+      "file": "presets/tanpura/velours.aif",
+      "controls": [
+        60,
+        65,
+        -40,
+        5
+      ],
+      "knobs": [
+        26214,
+        27033,
+        9830,
+        17203
+      ],
+      "adsr": [
+        700,
+        16320,
+        32767,
+        4300
+      ],
+      "description": "Cordes et voix superposées, attaque douce.",
+      "sha256": "2b16a094bfa73e39115891b0e064fa5cda67f1bec0c2838e4ff11491b9e09751"
+    },
+    {
+      "name": "vowel a",
+      "file": "presets/tanpura/vowel a.aif",
+      "controls": [
+        35,
+        35,
+        -100,
+        40
+      ],
+      "knobs": [
+        22118,
+        22118,
+        0,
+        22937
+      ],
+      "adsr": [
+        1800,
+        16320,
+        32767,
+        4300
+      ],
+      "description": "Voyelle A tenue, bouche ouverte.",
+      "sha256": "cfc521a475822894dd9cd111221a629fc312d3f273b095d7cda4aee6fe7dc024"
+    },
+    {
+      "name": "vowel au",
+      "file": "presets/tanpura/vowel au.aif",
+      "controls": [
+        45,
+        65,
+        0,
+        40
+      ],
+      "knobs": [
+        23756,
+        27033,
+        16384,
+        22937
+      ],
+      "adsr": [
+        2100,
+        16320,
+        32767,
+        4300
+      ],
+      "description": "Voyelle AU tenue, résonance ronde.",
+      "sha256": "fb80e33b4e1e3d57513db94e0316d719ca91625bd15e465edf5d257f45e1fd8b"
+    },
+    {
+      "name": "vowel mm",
+      "file": "presets/tanpura/vowel mm.aif",
+      "controls": [
+        10,
+        75,
+        100,
+        40
+      ],
+      "knobs": [
+        18022,
+        28671,
+        32767,
+        22937
+      ],
+      "adsr": [
+        2100,
+        16320,
+        32767,
+        4300
+      ],
+      "description": "Bourdonnement nasal MM, bouche fermée.",
+      "sha256": "932db639c882e3766e154290a0159b952ad549c840b665f3535209a265ceb781"
+    },
+    {
+      "name": "aum",
+      "file": "presets/tanpura/aum.aif",
+      "controls": [
+        40,
+        35,
+        -100,
+        100
+      ],
+      "knobs": [
+        22937,
+        22118,
+        0,
+        32767
+      ],
+      "adsr": [
+        1200,
+        16320,
+        32767,
+        3800
+      ],
+      "description": "Articulation cyclique lente, propre à chaque touche.",
+      "sha256": "61088f677d34777866977b46d90ec7de053ec208994859f6d92faf6dbd9dcd88"
+    },
+    {
+      "name": "shanti",
+      "file": "presets/tanpura/shanti.aif",
+      "controls": [
+        70,
+        75,
+        -100,
+        100
+      ],
+      "knobs": [
+        27852,
+        28671,
+        0,
+        32767
+      ],
+      "adsr": [
+        1500,
+        16320,
+        32767,
+        3500
+      ],
+      "description": "Chœur de cordes, respirations polyphoniques lentes.",
+      "sha256": "8f434d07a4df1e40dc63352c16b9d303f327e35da51ae2fc19a6676cd55c08d7"
+    }
+  ]
+}

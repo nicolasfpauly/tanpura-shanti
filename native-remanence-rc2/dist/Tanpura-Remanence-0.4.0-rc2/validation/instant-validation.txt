@@ -1,0 +1,18 @@
+177 native components unchanged: closed loops, max ink 6984
+20955 knob combinations, 159.2 host us/build; no sort or image copy
+panel 320 red 0: tap event wakes GUI, mass 0, grains 0, off-ink samples 0; grid fixed, corrected uniform framing
+panel 320 red 1: tap event wakes GUI, mass 216615, grains 24, off-ink samples 296; grid fixed, corrected uniform framing
+panel 320 red 2: tap event wakes GUI, mass 247869, grains 95, off-ink samples 1226; grid fixed, corrected uniform framing
+panel 376 red 0: tap event wakes GUI, mass 0, grains 0, off-ink samples 0; grid fixed, corrected uniform framing
+panel 376 red 1: tap event wakes GUI, mass 216615, grains 24, off-ink samples 296; grid fixed, corrected uniform framing
+panel 376 red 2: tap event wakes GUI, mass 247869, grains 95, off-ink samples 1226; grid fixed, corrected uniform framing
+panel 400 red 0: tap event wakes GUI, mass 0, grains 0, off-ink samples 0; grid fixed, corrected uniform framing
+panel 400 red 1: tap event wakes GUI, mass 216615, grains 24, off-ink samples 296; grid fixed, corrected uniform framing
+panel 400 red 2: tap event wakes GUI, mass 247869, grains 95, off-ink samples 1226; grid fixed, corrected uniform framing
+audio -1 voices 1 peak 5817 rms 457.7 hostSeconds 0.050
+audio 0 voices 1 peak 4946 rms 533.1 hostSeconds 0.052
+audio 1 voices 1 peak 1463 rms 562.9 hostSeconds 0.061
+audio -1 voices 6 peak 18324 rms 1067.7 hostSeconds 0.296
+audio 0 voices 6 peak 14653 rms 1165.9 hostSeconds 0.305
+audio 1 voices 6 peak 6894 rms 1503.6 hostSeconds 0.352
+Instant complete redraws, -100/off 0/white +100/red, short taps, finite trails and six audio voices: passed

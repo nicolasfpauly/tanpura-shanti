@@ -1,0 +1,110 @@
+kennel-inventory 1	core 01e00000 000a28f0 9545985d	presets 00377 cap 01024	memory arena 0059d274 005b0000 decl 00000000 00100000 cold 0008c780 00280000
+fx	bitsy	knl	plugins/bitsy.knl	0.8	the Bitsy authors	15380	f0a01261	loaded		
+fx	drive	knl	plugins/drive.knl	0.2	coldsoldr	31796	1d7ee6c3	loaded		
+fx	fickle	knl	plugins/fickle.knl	0.1	coldsoldr	37648	b8808c3c	loaded		
+fx	freq_shift	knl	plugins/freq_shift.knl	0.2	coldsoldr	35784	733a5c70	loaded		
+synth	tanpura	knl	plugins/tanpura.knl	0.1.0-rc3	NFP	96960	a6eb0f61	loaded		
+fx	tape_drive	knl	plugins/tape_drive.knl	0.3	coldsoldr	32460	49664c63	loaded		
+synth	tyr8	knl	plugins/tyr8.knl	0.9.12	David Hanover	44068	7e6a32bc	loaded		
+fx	wavefolder	knl	plugins/wavefolder.knl	0.2	coldsoldr	30472	40dac4b0	loaded		
+fx	woof	knl	plugins/woof.knl	0.16	the WOOF authors	79576	9302cb4b	loaded		
+synth	aether	knl	content/aether.knl		pcppcp	24244	a3d1b24f	loaded		
+synth	amp	knl	content/amp.knl	1	Hundekraft; input-engine workfl	101128	8a67afe7	loaded		
+synth	arc	knl	content/arc.knl			15480	f30354c5	loaded		
+feature	bark	knl	content/bark.knl	0.1.0	Hundekraft	57464	1e4d1f76	loaded	+drum:bark	
+synth	bellows	knl	content/bellows.knl	1.0.0	Nola Drift / SammiBabe666	16040	0828a720	loaded		
+synth	bloodmoon	knl	content/bloodmoon.knl		SammiBabe666	17292	b3136c38	loaded		
+synth	brassophone	knl	content/brassophone.knl		nvmsocool	50876	bc0a603e	loaded		
+fx	bubbler	knl	content/bubbler.knl		Volker Junginger (ESC_CODE), af	146984	cfebffc7	loaded		
+feature	c64arp	knl	content/c64arp.knl			33112	026277fa	loaded		
+feature	chord	knl	content/chord.knl	1	Hundekraft	60104	5f301fcc	loaded	+page:t4	
+fx	clouds	knl	content/clouds.knl			47784	da58f94b	loaded		
+feature	composer	knl	content/composer.knl	1	Hundekraft	105504	cf74c873	loaded		
+feature	countin	knl	content/countin.knl			13752	45f2955c	loaded	+tape.metro	
+fx	crush	knl	content/crush.knl		Maiko; kennel port by Hundekraf	40188	86e5bfee	loaded		
+fx	delayed	knl	content/delayed.knl		Volker Junginger (ESC_CODE); af	143012	e57fe2c8	loaded		
+feature	denoise	knl	content/denoise.knl	2	Hundekraft (RNNoise-derived, BS	46868	21af70f1	loaded		
+feature	dots	knl	content/dots.knl			31864	5e3336bc	loaded		
+synth	drift	knl	content/drift.knl		Hundekraft	67032	8167d52c	loaded		
+feature	drumplus	knl	content/drumplus.knl			22748	b9ede30a	loaded		
+synth	elg	knl	content/elg.knl		hundekraft	71476	8cb64974	loaded		
+feature	engplus	knl	content/engplus.knl	1	xoza (op1r engine+); BertBrands	4788	8f7fad86	loaded	+stock:post	
+fx	ente	knl	content/ente.knl		pcppcp	12888	9cd55e70	loaded		
+feature	euclid	knl	content/euclid.knl			23936	585a7ce6	loaded		
+synth	eva	knl	content/eva.knl		hundekraft	84992	2584f164	loaded		
+feature	fasterase	knl	content/fasterase.knl			852	becea992	loaded	+tape.erase	
+feature	file	knl	content/file.knl			6660	108d3423	loaded	+view:com	
+synth	granular	knl	content/granular.knl			41268	d61947f8	loaded		
+fx	grip	knl	content/grip.knl	1.0.0	Volker Junginger; kennel port b	16832	7ea59c65	loaded		
+fx	hail	knl	content/hail.knl		hundekraft	204440	7d948e7b	loaded		
+feature	hits	knl	content/hits.knl	1.0.0	Volker Junginger; kennel port b	102188	4ca6b139	loaded	+drum:hits	
+feature	hold	knl	content/hold.knl	1	Hundekraft	14528	a11d6234	loaded		
+synth	hollowsaint	knl	content/hollowsaint.knl	0.7.0	SammiBabe666	67640	fe799dc9	loaded		
+feature	hvnsg8s	knl	content/hvnsg8s.knl	0.38	the Heaven's Gates authors	59032	54128d38	loaded	+lfo:hvnsg8s	
+fx	in_a_room	knl	content/in_a_room.knl			22276	a919b8cb	loaded		
+synth	juni	knl	content/juni.knl		hundekraft	60020	d487d5c5	loaded		
+fx	kaze	knl	content/kaze.knl		/u/-Arensi- (KAZE); kennel port	145092	34150b06	loaded		
+feature	keyvel	knl	content/keyvel.knl	1	Hundekraft	6428	b45b1c6f	loaded		
+feature	latch	knl	content/latch.knl	1	Hundekraft	6188	abb24936	loaded	+key:synth:t2+orange,+key:synth:shift+t2+green	
+synth	ludwig	knl	content/ludwig.knl		Hundekraft; samples: Salamander	802272	0b1bd519	loaded		
+feature	markers	knl	content/markers.knl			6824	ee8de402	loaded		
+synth	mbira	knl	content/mbira.knl		hundekraft	61104	ff0c3403	loaded		
+feature	midicc	knl	content/midicc.knl			584	74d1cbf6	loaded	+midi:cc53-60,+midi:cc72-79	
+feature	midiseq	knl	content/midiseq.knl			32692	71133d82	loaded	+view:seqtape	
+synth	mixtur	knl	content/mixtur.knl			11172	b94b90b8	loaded		
+synth	moai	knl	content/moai.knl		moai contributors	63756	517f595b	loaded		
+synth	monolit	knl	content/monolit.knl		hundekraft	14100	0c7b7828	loaded		
+feature	morph	knl	content/morph.knl	0.1.0	Hundekraft	46992	2f235bb9	loaded	+lfo:morph	
+feature	naming	knl	content/naming.knl			5312	68f696f8	loaded	+snapshot.save,+key:browser:white,+key:browser:shift+white	
+feature	oblique	knl	content/oblique.knl			12676	3ab4d6ff	loaded	+view:oblique	
+feature	oracle	knl	content/oracle.knl			15080	fcae532c	loaded		
+synth	outatime	knl	content/outatime.knl		Hundekraft, kennel port of GPL-	144748	ec131785	loaded		
+synth	oxbow	knl	content/oxbow.knl		zvenson, hundekraft	42048	07063aae	loaded		
+fx	palme	knl	content/palme.knl			14676	df36b33e	loaded		
+feature	peal	knl	content/peal.knl			14572	984f0525	loaded		
+synth	pew	knl	content/pew.knl		hundekraft	74016	053e4f32	loaded		
+synth	pinboard	knl	content/pinboard.knl		hundekraft	37956	61876fae	loaded		
+fx	pitch_dly	knl	content/pitch_dly.knl		Volker Junginger (ESC_CODE); af	41144	cb7fbcee	loaded		
+fx	plate	knl	content/plate.knl		Maiko; kennel port by Hundekraf	25700	f6a77ff2	loaded		
+feature	punch	knl	content/punch.knl			7796	322257b4	loaded		
+feature	quad	knl	content/quad.knl			27492	59694f75	loaded	+lfo:quad,+lfo:pond	
+feature	quant	knl	content/quant.knl	1	Hundekraft	16224	1b3705e7	loaded		
+feature	randomiser	knl	content/randomiser.knl		Lewis-Clayton, pcppcp; kennel p	46384	f594e0b6	loaded	+key:synth:shift+drop,+key:synth:shift+lift	
+synth	reactor	knl	content/reactor.knl		Hundekraft	33948	b3363aac	loaded		
+synth	reedie	knl	content/reedie.knl		nvmsocool	23892	c0245a81	loaded		
+fx	reverb	knl	content/reverb.knl			44504	df47d9dc	loaded		
+feature	samplerplus	knl	content/samplerplus.knl		pcppcp; native kennel registrat	30544	82af7be7	loaded	+sampler:synth	
+feature	sampletools	knl	content/sampletools.knl			24080	99c10f28	loaded	+key:synth:white,+key:synth:shift+white,+key:synth:blue,+key:synth:shift+green,+key:synth:orange,+key:drum:white,+key:drum:shift+white,+key:drum:orange	
+feature	scale	knl	content/scale.knl			11696	4042e6e1	loaded	+key:synth:shift+t2	
+synth	sid	knl	content/sid.knl		Hermit (Mihaly Horvath); kennel	53220	4ba1b436	loaded		
+fx	sister	knl	content/sister.knl		Hundekraft	49132	10b892fd	loaded		
+feature	smartchop	knl	content/smartchop.knl			54896	f2c2ea20	loaded	+key:drum:shift+blue	
+fx	steve	knl	content/steve.knl		pcppcp	11912	a31c94f9	loaded		
+feature	strip	knl	content/strip.knl	1	Hundekraft	60204	03740a6a	loaded	+key:mixer:shift+t2,+key:synth-fx:shift+t2,+key:drum-fx:shift+t2,+key:mixer-fx:shift+t2,+bus:insert,+tape:insert	
+synth	strum	knl	content/strum.knl	1	Hundekraft; samples: Jeff Learm	270628	90094e08	loaded		
+synth	supersaw	knl	content/supersaw.knl			10296	b2cc80e2	loaded		
+feature	sysmon	knl	content/sysmon.knl			22056	0d582229	loaded	+page:t1	
+synth	taffy	knl	content/taffy.knl		hundekraft	34568	8a6d9feb	loaded		
+fx	tape	knl	content/tape.knl			15088	6194084b	loaded		
+feature	tapes	knl	content/tapes.knl			5916	75039aba	loaded	+key:tape:tape+t1,+key:tape:tape+t2,+key:tape:tape+t3,+key:tape:tape+t4	
+feature	trail	knl	content/trail.knl	1	Hundekraft	24308	3468a9ef	loaded		
+feature	trigguard	knl	content/trigguard.knl	1	Hundekraft	4076	d672c8ab	loaded		
+feature	undo	knl	content/undo.knl			19912	abf3c2de	loaded	+key:tape:tape+left,+key:tape:tape+right,+key:tape:tape+shift+drop,+key:tape:shift+drop,+key:tape:tape+drop,+key:tape:tape+lift	
+synth	vapora	knl	content/vapora.knl	1.2.4	AiAAAA	482192	3e0cd57f	loaded		
+synth	vox	knl	content/vox.knl	1	Hundekraft	30292	01c2143c	loaded		
+fx	warble	knl	content/warble.knl		Maiko; kennel port by Hundekraf	142396	f76d4dd9	loaded		
+synth	wavetable	knl	content/wavetable.knl		hundekraft	84148	5519b65d	loaded		
+synth	windwood	knl	content/windwood.knl		nvmsocool	56928	c18a90a0	loaded		
+fx	displayname808h	foreign	opus/crossword.opmod	1.0.0	displayname808hub	104740	df9cfac7	loaded		
+fx	opus.plate	foreign	opus/plate.opmod	2.5.3	opus	35028	44c78190	loaded	+cpu 137457	
+fx	opus.bitcrush	foreign	opus/bitcrush.opmod	2.0.4	opus	2792	4a00c5dc	loaded	+cpu 8709	
+fx	opus.chorus	foreign	content/chorus.opmod	2.4.0	opus	35444	aed72703	loaded	+cpu 76881	
+fx	opus.dimension	foreign	content/dimension.opmod	1.0.5	opus	28800	4def3d4b	loaded	+cpu 65594	
+fx	opus.sim	foreign	content/sim.opmod	0.1.9	opus	28804	040a7965	loaded	+cpu 113165	
+fx	opus.dx	foreign	content/dx.opmod	0.5.2	opus	49192	0bb3d0dd	loaded	+cpu 84209	
+fx	opus.matrix	foreign	content/matrix.opmod	0.6.0	opus	25248	7fe60618	loaded		
+feature	settings	builtin				0	00000000	loaded	+page:t3	
+feature	tuner	builtin				0	00000000	loaded	+pitch:table,+page:t2	
+feature	tapemidi	builtin				0	00000000	loaded		
+feature	sustain	builtin				0	00000000	loaded		
+feature	seqpre	builtin				0	00000000	loaded	+key:seq:seq+mixer	

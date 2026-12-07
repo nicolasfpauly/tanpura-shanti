@@ -1,0 +1,15 @@
+{
+  "newDrawings": 10,
+  "voids": [
+    1,
+    4,
+    5,
+    4
+  ],
+  "fixedLattice": true,
+  "noZoom": true,
+  "guardedSpacing": true,
+  "voices": 6,
+  "mobileFits": true,
+  "errors": []
+}

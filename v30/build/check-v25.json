@@ -1,0 +1,12 @@
+{
+  "cachedTextures": 2,
+  "nativeSize": "320x160",
+  "rebuildOnlyOnGeometryOrWidth": true,
+  "movingPowder": true,
+  "maxLiveGrains": 48,
+  "dotsFixed": true,
+  "fullyDrawn": true,
+  "transition": true,
+  "mobileFits": true,
+  "errors": []
+}

@@ -1,0 +1,18 @@
+[2026-12-06 22:05:17.680] [info] Headless mode: commands from test.txt
+[2026-12-06 22:05:17.776] [info] NAND flash image opened read-only (snapshot mode; guest writes will be discarded)
+[2026-12-06 22:05:17.902] [warning] MT29F4G08: Unknown command 0x50
+[2026-12-06 22:06:20.923] [info] Headless input queued: tap synth
+[2026-12-06 22:06:21.053] [info] Headless input queued: tap s1
+[2026-12-06 22:06:33.194] [info] Headless screenshot written: /private/tmp/tanpura-rituel2-emulator/idle.ppm (400x200)
+[2026-12-06 22:06:33.194] [info] Headless input queued: press c4
+[2026-12-06 22:06:33.194] [info] Headless input queued: press g4
+[2026-12-06 22:06:33.194] [info] Headless input queued: press e4
+[2026-12-06 22:06:33.194] [info] Headless input queued: press b4
+[2026-12-06 22:06:33.194] [info] Headless input queued: press d5
+[2026-12-06 22:06:33.194] [info] Headless input queued: press f3
+[2026-12-06 22:06:39.196] [info] Headless screenshot written: /private/tmp/tanpura-rituel2-emulator/chord.ppm (400x200)
+[2026-12-06 22:06:39.196] [info] Headless input queued: tap seq
+[2026-12-06 22:06:40.832] [info] Headless input queued: tap synth
+[2026-12-06 22:06:43.971] [info] Headless screenshot written: /private/tmp/tanpura-rituel2-emulator/returned.ppm (400x200)
+[2026-12-06 22:06:43.991] [info] Stopping CPU thread...
+[2026-12-06 22:06:43.991] [info] CPU thread exiting

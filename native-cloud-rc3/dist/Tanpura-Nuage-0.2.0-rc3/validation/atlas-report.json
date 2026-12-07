@@ -1,0 +1,14 @@
+{
+  "controlCombinations": 159192,
+  "variantsPerFamily": 41,
+  "greenDetents": 127,
+  "parts": 6771,
+  "masks": 50,
+  "banks": 242,
+  "partDataBytes": 116581,
+  "lookupBytes": 21400,
+  "gridPitch": 16,
+  "coreMax": 9,
+  "diamondMax": 7,
+  "sampleGeometryChecks": 36
+}

@@ -1,0 +1,31 @@
+# External SDK, toolchains and machine dependencies
+native/sdk/
+**/.venv/
+**/venv/
+**/node_modules/
+**/__pycache__/
+**/.cache/
+.DS_Store
+*.pyc
+*.pyo
+.env
+.env.*
+!.env.example
+# Firmware/device state and regenerable compiler outputs
+*.bin
+*.ldr
+*.op1
+*.db
+*.sqlite
+*.sqlite3
+*.o
+*.a
+*.elf
+*.lst
+*.map
+*.d
+*.rgb
+*.dylib
+*.so
+**/coremidi-bridge
+# Keep own KNL releases, presets, WASM previews, audio/video studies and reports.

@@ -1,0 +1,100 @@
+{
+  "engine": "native-shanti-rc1",
+  "dsp_sha256": "139374dc3ef46a277660fecddabf887c2b0153c614fc39187277c70640cd0d36",
+  "source_hashes": {
+    "atlas.h": "0e000365a4b5f03755d4c99cc05f0f394639960ca147c15dfa5d4cd1c05178d9",
+    "dsp_tables.h": "1e3fcbf569993cd0e2bda13638f9a9aea51bea16b5e11d49c282bcbce6376cc9",
+    "geometry.h": "1873d8b915cdfc3286c0d6830b6b310b4a3778a49980eb31594a3fc549b4395d",
+    "kolam.c": "8116b6663fdebf056eacd948b03cb7ad63bc3dd153fe3a9042c559908fa03caf",
+    "native_ui.h": "621b7b39e336cf3499c67efadc24f494882f3ddcb48b7332b6d213c28bcdaa5b",
+    "om.h": "cf3b5e30d702d1f117097d6a0b7f1f16f5a9cc7707720cc81a7e1bc343b3b7b3",
+    "psyche.h": "e9908779cd741493124b1365c837b0a27f9421691233ccdb5ddc20048bc2219f",
+    "rituel_map.h": "1873aadc54f5a81591f66b2731673a165d4bc7dc0b46ec843064537fdcb359da",
+    "sine.h": "19be250f53157a76ed2ffbc1de4d750319b6e8180024b887a14ed1d26d27aa84",
+    "tanpura.c": "139374dc3ef46a277660fecddabf887c2b0153c614fc39187277c70640cd0d36",
+    "tanpura.h": "b4855eaae323e96096460bb0e6ad7e708001210d38a71663332267f80a4c5034",
+    "vocal_tables.h": "b24bca932bea8685f7a083d4e0f735adab1f4befd8896412dc8a35c4c100fe8b"
+  },
+  "benchmark_elf_sha256": "ba95f7d91a840cd16fc43fd61098e0b7956398ca1e73d9a483c1950d681412f2",
+  "method": "op1emu Blackfin ISA interpreter lower bounds; no cache/SDRAM stalls, stock envelope/decimator/mixer/OS/graphics cost",
+  "physical_callback_cycles": 580498.866213152,
+  "sample_rate": 44100,
+  "output_frames": 64,
+  "rows": [
+    {
+      "case": "dry-centre",
+      "knobs": [
+        16384,
+        16384,
+        16384,
+        0
+      ],
+      "notes": [
+        48,
+        51,
+        55,
+        58,
+        62,
+        65
+      ],
+      "voices": 6,
+      "note_on_cycles": 610,
+      "cold_render_cycles": 284569,
+      "warm_mean_cycles": 218500,
+      "warm_max_cycles": 220886,
+      "retrigger_note_on_cycles": 603,
+      "retrigger_render_cycles": 284292,
+      "warm_audio_budget_percent": 38.05
+    },
+    {
+      "case": "hybrid-A",
+      "knobs": [
+        16384,
+        16384,
+        0,
+        16384
+      ],
+      "notes": [
+        48,
+        51,
+        55,
+        58,
+        62,
+        65
+      ],
+      "voices": 6,
+      "note_on_cycles": 610,
+      "cold_render_cycles": 365298,
+      "warm_mean_cycles": 301040,
+      "warm_max_cycles": 301399,
+      "retrigger_note_on_cycles": 603,
+      "retrigger_render_cycles": 365021,
+      "warm_audio_budget_percent": 51.92
+    },
+    {
+      "case": "chorus-A",
+      "knobs": [
+        32767,
+        32767,
+        0,
+        32767
+      ],
+      "notes": [
+        48,
+        51,
+        55,
+        58,
+        62,
+        65
+      ],
+      "voices": 6,
+      "note_on_cycles": 610,
+      "cold_render_cycles": 364129,
+      "warm_mean_cycles": 301295,
+      "warm_max_cycles": 301774,
+      "retrigger_note_on_cycles": 603,
+      "retrigger_render_cycles": 363852,
+      "warm_audio_budget_percent": 51.99
+    }
+  ]
+}

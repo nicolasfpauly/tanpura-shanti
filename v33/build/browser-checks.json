@@ -1,0 +1,38 @@
+{
+  "checks": 60,
+  "maxBounds": [
+    {
+      "size": "8",
+      "bounds": [
+        94,
+        14,
+        225,
+        145
+      ]
+    },
+    {
+      "size": "9",
+      "bounds": [
+        85,
+        5,
+        234,
+        154
+      ]
+    },
+    {
+      "size": "7",
+      "bounds": [
+        102,
+        22,
+        217,
+        137
+      ]
+    }
+  ],
+  "smallSizes": true,
+  "centred": true,
+  "squareCells": true,
+  "state": true,
+  "mobileFits": true,
+  "errors": []
+}

@@ -1,0 +1,158 @@
+{
+  "cases": 750,
+  "greenKeepsDots": true,
+  "fixedPitch": 16,
+  "zoom": 1,
+  "report": [
+    {
+      "n": 1,
+      "white": -100,
+      "dots": 1
+    },
+    {
+      "n": 1,
+      "white": -50,
+      "dots": 1
+    },
+    {
+      "n": 1,
+      "white": 0,
+      "dots": 1
+    },
+    {
+      "n": 1,
+      "white": 25,
+      "dots": 1
+    },
+    {
+      "n": 1,
+      "white": 65,
+      "dots": 1
+    },
+    {
+      "n": 1,
+      "white": 100,
+      "dots": 1
+    },
+    {
+      "n": 3,
+      "white": -100,
+      "dots": 9
+    },
+    {
+      "n": 3,
+      "white": -50,
+      "dots": 9
+    },
+    {
+      "n": 3,
+      "white": 0,
+      "dots": 9
+    },
+    {
+      "n": 3,
+      "white": 25,
+      "dots": 9
+    },
+    {
+      "n": 3,
+      "white": 65,
+      "dots": 9
+    },
+    {
+      "n": 3,
+      "white": 100,
+      "dots": 9
+    },
+    {
+      "n": 5,
+      "white": -100,
+      "dots": 25
+    },
+    {
+      "n": 5,
+      "white": -50,
+      "dots": 25
+    },
+    {
+      "n": 5,
+      "white": 0,
+      "dots": 25
+    },
+    {
+      "n": 5,
+      "white": 25,
+      "dots": 39
+    },
+    {
+      "n": 5,
+      "white": 65,
+      "dots": 39
+    },
+    {
+      "n": 5,
+      "white": 100,
+      "dots": 34
+    },
+    {
+      "n": 7,
+      "white": -100,
+      "dots": 49
+    },
+    {
+      "n": 7,
+      "white": -50,
+      "dots": 49
+    },
+    {
+      "n": 7,
+      "white": 0,
+      "dots": 45
+    },
+    {
+      "n": 7,
+      "white": 25,
+      "dots": 63
+    },
+    {
+      "n": 7,
+      "white": 65,
+      "dots": 55
+    },
+    {
+      "n": 7,
+      "white": 100,
+      "dots": 51
+    },
+    {
+      "n": 9,
+      "white": -100,
+      "dots": 81
+    },
+    {
+      "n": 9,
+      "white": -50,
+      "dots": 81
+    },
+    {
+      "n": 9,
+      "white": 0,
+      "dots": 77
+    },
+    {
+      "n": 9,
+      "white": 25,
+      "dots": 87
+    },
+    {
+      "n": 9,
+      "white": 65,
+      "dots": 79
+    },
+    {
+      "n": 9,
+      "white": 100,
+      "dots": 107
+    }
+  ]
+}

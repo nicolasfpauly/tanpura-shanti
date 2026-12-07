@@ -1,0 +1,32 @@
+{
+  "checks": 440,
+  "walks": [
+    {
+      "trace": 0,
+      "unique": 40,
+      "changedNeighbours": 39
+    },
+    {
+      "trace": 1,
+      "unique": 40,
+      "changedNeighbours": 39
+    },
+    {
+      "trace": 2,
+      "unique": 40,
+      "changedNeighbours": 39
+    },
+    {
+      "trace": 3,
+      "unique": 40,
+      "changedNeighbours": 39
+    },
+    {
+      "trace": 4,
+      "unique": 40,
+      "changedNeighbours": 39
+    }
+  ],
+  "errors": [],
+  "ms": 100991
+}

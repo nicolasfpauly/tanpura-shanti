@@ -1,0 +1,32 @@
+const {chromium}=require('playwright'),fs=require('fs');
+(async()=>{fs.mkdirSync('video',{recursive:true});const out='video/kolam-grain-comparatif.webm';fs.writeFileSync(out,'');const b=await chromium.launch({executablePath:'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',headless:true,args:['--autoplay-policy=no-user-gesture-required']});
+try{
+ const p=await b.newPage({viewport:{width:1000,height:1800}});const errors=[];p.on('pageerror',e=>errors.push(e.message));await p.exposeFunction('saveVideoChunk',s=>fs.appendFileSync(out,Buffer.from(s,'base64')));
+ await p.addInitScript(()=>{
+  const A=window.AudioContext;if(A)window.AudioContext=class extends A{constructor(...args){super(...args);this.__capture=this.createMediaStreamDestination();window.__recordAc=this;}};
+  const connect=AudioNode.prototype.connect;AudioNode.prototype.connect=function(dest,...args){const r=connect.call(this,dest,...args);if(dest===this.context.destination&&this.context.__capture)connect.call(this,this.context.__capture);return r;};
+  const W=window.AudioWorkletNode;if(W)window.AudioWorkletNode=class extends W{constructor(...args){super(...args);const send=this.port.postMessage.bind(this.port);this.port.postMessage=(m,...more)=>send(m.type==='controls'?{...m,values:[16384,16384,16384,16384]}:m,...more);}};
+ });
+ await p.goto('file:///private/tmp/tanpura-v25-preview.html');const f=p.frameLocator('iframe');await f.locator('[data-valid=true]').waitFor();
+ await f.getByLabel('Matrice',{exact:true}).fill('30');await f.getByLabel('Tracé',{exact:true}).fill('100');await f.getByLabel('Évidement',{exact:true}).fill('70');await f.getByLabel('Composition',{exact:true}).fill('100');await f.getByLabel('Épaisseur',{exact:true}).fill('1.4');await f.getByRole('button',{name:'Activer le son',exact:true}).click();await f.locator('[data-audio=running]').waitFor();await p.waitForTimeout(500);
+ const frame=p.frames().find(q=>q!==p.mainFrame());await frame.evaluate(()=>{
+  const main=document.querySelector('#tanpura-kolam-v25 > canvas'),detail=document.querySelector('[data-powder-detail]'),recCanvas=document.createElement('canvas');recCanvas.width=1280;recCanvas.height=880;const g=recCanvas.getContext('2d');
+  window.__videoScene={title:'Grain de farine · sans halo',subtitle:'Au repos · puis en jeu',section:'INTRODUCTION'};
+  const paint=()=>{const s=window.__videoScene;g.fillStyle='#10130f';g.fillRect(0,0,1280,880);g.fillStyle='#d5dfc9';g.font='16px system-ui';g.fillText('TANPURA / KOLAM',160,31);g.fillStyle='#9ca792';g.fillText(s.section,960,31);g.fillStyle='#fff';g.font='26px system-ui';g.fillText(s.title,160,68);g.drawImage(main,160,90,960,480);g.fillStyle='#c0cbb5';g.font='17px system-ui';g.fillText(s.subtitle,160,600);g.fillStyle='#89947f';g.font='15px system-ui';g.fillText('Détail du trait ×4',280,630);g.drawImage(detail,280,641,720,216);};paint();window.__videoTimer=setInterval(paint,50);
+  const stream=recCanvas.captureStream(20);for(const track of window.__recordAc.__capture.stream.getAudioTracks())stream.addTrack(track);const mime=MediaRecorder.isTypeSupported('video/webm;codecs=vp9,opus')?'video/webm;codecs=vp9,opus':'video/webm;codecs=vp8,opus',rec=new MediaRecorder(stream,{mimeType:mime,videoBitsPerSecond:4000000,audioBitsPerSecond:128000});let sink=Promise.resolve();
+  rec.ondataavailable=e=>{if(!e.data.size)return;sink=sink.then(async()=>{const data=await new Promise(resolve=>{const reader=new FileReader();reader.onload=()=>resolve(reader.result.slice(reader.result.indexOf('base64,')+7));reader.readAsDataURL(e.data);});await window.saveVideoChunk(data);});};window.__stopVideo=()=>new Promise(resolve=>{rec.onstop=async()=>{clearInterval(window.__videoTimer);await sink;resolve();};rec.stop();});rec.start(1000);
+  const target=document.querySelector('[data-start]');window.__videoNote=on=>target.dispatchEvent(new KeyboardEvent(on?'keydown':'keyup',{key:'a',bubbles:true}));
+ });
+ const noteTimer=setInterval(()=>{frame.evaluate(()=>window.__videoNote(true)).catch(()=>{});setTimeout(()=>frame.evaluate(()=>window.__videoNote(false)).catch(()=>{}),800);},1550);
+ const setScene=async(title,subtitle,section)=>frame.evaluate(s=>window.__videoScene=s,{title,subtitle,section});
+ await p.waitForTimeout(2500);
+ const scenes=[['6','Poudre soulevée','Le grain s’échappe du trait et retombe.'],['7','Poudre déposée','Une pluie de grains se pose sur la ligne.'],['8','Traînée de farine','Un petit sillage suit les entrelacs.'],['10','Granulation','La matière frémit au bord de la ligne.'],['0','Respiration','Variante sans grain : la luminosité suit la résonance.'],['2','Onde sur le fil','Variante lumineuse : une onde parcourt les passages.'],['17','Harmoniques','Des accents lumineux régulièrement espacés.'],['19','Calligraphie','Des changements locaux d’épaisseur.']];
+ for(let i=0;i<scenes.length;i++){const [value,name,subtitle]=scenes[i];await f.getByLabel('Animation',{exact:true}).selectOption(value);await setScene(name,subtitle,'ANIMATION '+(i+1)+' / '+scenes.length);await p.waitForTimeout(5000);console.log('Recorded '+name);}
+ await f.getByLabel('Animation',{exact:true}).selectOption('6');
+ for(const [value,name]of [['poudre','Dispersion de poudre'],['migration','Migration des grains'],['fondu','Fondu lié']]){
+  await f.getByLabel('Transition',{exact:true}).selectOption(value);await setScene(name,'Le nouveau kolam reste entièrement visible.','TRANSITION');
+  for(const green of [-100,-50,100]){await f.getByLabel('Tracé',{exact:true}).fill(String(green));await p.waitForTimeout(1600);}console.log('Recorded transition '+name);
+ }
+ await f.getByLabel('Animation',{exact:true}).selectOption('6');await f.getByLabel('Composition',{exact:true}).fill('-100');await f.getByLabel('Matrice',{exact:true}).fill('100');await f.getByLabel('Tracé',{exact:true}).fill('-100');await f.getByLabel('Transition',{exact:true}).selectOption('poudre');await setScene('Poudre soulevée · tressage + satellites','Même moteur sonore et même note pendant toute la comparaison.','FINAL');await p.waitForTimeout(4500);
+ clearInterval(noteTimer);await frame.evaluate(()=>window.__videoNote(false));await p.waitForTimeout(400);await frame.evaluate(()=>window.__stopVideo());await f.getByRole('button',{name:'Silence',exact:true}).click();if(errors.length)throw Error(errors.join('\n'));console.log(JSON.stringify({video:out,bytes:fs.statSync(out).size,animations:8,transitions:3,errors}));
+}finally{await b.close();}})().catch(e=>{console.error(e);process.exit(1);});

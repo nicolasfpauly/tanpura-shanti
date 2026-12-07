@@ -1,0 +1,234 @@
+[
+  {
+    "slug": "cordes-du-matin",
+    "input": {
+      "input_i": "-28.50",
+      "input_tp": "-12.79",
+      "input_lra": "4.80",
+      "input_thresh": "-40.43",
+      "output_i": "-19.83",
+      "output_tp": "-4.32",
+      "output_lra": "15.10",
+      "output_thresh": "-31.96",
+      "normalization_type": "dynamic",
+      "target_offset": "1.83"
+    },
+    "output": {
+      "input_i": "-28.47",
+      "input_tp": "-12.80",
+      "input_lra": "4.70",
+      "input_thresh": "-40.40",
+      "output_i": "-18.01",
+      "output_tp": "-2.30",
+      "output_lra": "4.70",
+      "output_thresh": "-30.26",
+      "normalization_type": "linear",
+      "target_offset": "0.01"
+    },
+    "wav_bytes": 4410078,
+    "mp3_bytes": 601985
+  },
+  {
+    "slug": "harmonium-de-nuit",
+    "input": {
+      "input_i": "-27.76",
+      "input_tp": "-16.93",
+      "input_lra": "3.30",
+      "input_thresh": "-38.52",
+      "output_i": "-17.90",
+      "output_tp": "-7.05",
+      "output_lra": "3.50",
+      "output_thresh": "-28.93",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.10"
+    },
+    "output": {
+      "input_i": "-27.72",
+      "input_tp": "-16.93",
+      "input_lra": "3.30",
+      "input_thresh": "-38.48",
+      "output_i": "-17.97",
+      "output_tp": "-7.17",
+      "output_lra": "3.40",
+      "output_thresh": "-28.88",
+      "normalization_type": "linear",
+      "target_offset": "-0.03"
+    },
+    "wav_bytes": 5115678,
+    "mp3_bytes": 697908
+  },
+  {
+    "slug": "cordes-de-velours",
+    "input": {
+      "input_i": "-23.53",
+      "input_tp": "-12.49",
+      "input_lra": "5.30",
+      "input_thresh": "-34.34",
+      "output_i": "-17.13",
+      "output_tp": "-6.84",
+      "output_lra": "3.80",
+      "output_thresh": "-28.07",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.87"
+    },
+    "output": {
+      "input_i": "-23.52",
+      "input_tp": "-12.49",
+      "input_lra": "5.30",
+      "input_thresh": "-34.31",
+      "output_i": "-17.99",
+      "output_tp": "-6.96",
+      "output_lra": "5.30",
+      "output_thresh": "-28.85",
+      "normalization_type": "linear",
+      "target_offset": "-0.01"
+    },
+    "wav_bytes": 5115678,
+    "mp3_bytes": 697908
+  },
+  {
+    "slug": "a-lumiere",
+    "input": {
+      "input_i": "-25.39",
+      "input_tp": "-14.43",
+      "input_lra": "8.40",
+      "input_thresh": "-36.22",
+      "output_i": "-16.63",
+      "output_tp": "-6.06",
+      "output_lra": "6.50",
+      "output_thresh": "-27.69",
+      "normalization_type": "dynamic",
+      "target_offset": "-1.37"
+    },
+    "output": {
+      "input_i": "-25.36",
+      "input_tp": "-14.43",
+      "input_lra": "8.40",
+      "input_thresh": "-36.19",
+      "output_i": "-17.97",
+      "output_tp": "-7.04",
+      "output_lra": "8.40",
+      "output_thresh": "-29.01",
+      "normalization_type": "linear",
+      "target_offset": "-0.03"
+    },
+    "wav_bytes": 5115678,
+    "mp3_bytes": 697904
+  },
+  {
+    "slug": "au-suspension",
+    "input": {
+      "input_i": "-18.93",
+      "input_tp": "-8.30",
+      "input_lra": "10.10",
+      "input_thresh": "-29.98",
+      "output_i": "-15.68",
+      "output_tp": "-6.01",
+      "output_lra": "5.80",
+      "output_thresh": "-26.75",
+      "normalization_type": "dynamic",
+      "target_offset": "-2.32"
+    },
+    "output": {
+      "input_i": "-18.89",
+      "input_tp": "-8.30",
+      "input_lra": "10.10",
+      "input_thresh": "-29.94",
+      "output_i": "-17.97",
+      "output_tp": "-7.37",
+      "output_lra": "10.20",
+      "output_thresh": "-29.03",
+      "normalization_type": "linear",
+      "target_offset": "-0.03"
+    },
+    "wav_bytes": 5115678,
+    "mp3_bytes": 697908
+  },
+  {
+    "slug": "mm-bourdon",
+    "input": {
+      "input_i": "-31.26",
+      "input_tp": "-22.57",
+      "input_lra": "5.90",
+      "input_thresh": "-41.98",
+      "output_i": "-16.99",
+      "output_tp": "-8.53",
+      "output_lra": "6.30",
+      "output_thresh": "-28.09",
+      "normalization_type": "dynamic",
+      "target_offset": "-1.01"
+    },
+    "output": {
+      "input_i": "-31.22",
+      "input_tp": "-22.57",
+      "input_lra": "5.90",
+      "input_thresh": "-41.94",
+      "output_i": "-17.97",
+      "output_tp": "-9.31",
+      "output_lra": "5.90",
+      "output_thresh": "-29.04",
+      "normalization_type": "linear",
+      "target_offset": "-0.03"
+    },
+    "wav_bytes": 5115678,
+    "mp3_bytes": 697905
+  },
+  {
+    "slug": "aum-lent",
+    "input": {
+      "input_i": "-23.91",
+      "input_tp": "-12.68",
+      "input_lra": "12.10",
+      "input_thresh": "-34.84",
+      "output_i": "-17.76",
+      "output_tp": "-6.44",
+      "output_lra": "10.70",
+      "output_thresh": "-28.84",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.24"
+    },
+    "output": {
+      "input_i": "-23.88",
+      "input_tp": "-12.68",
+      "input_lra": "12.00",
+      "input_thresh": "-34.80",
+      "output_i": "-17.97",
+      "output_tp": "-6.77",
+      "output_lra": "12.00",
+      "output_thresh": "-29.01",
+      "normalization_type": "linear",
+      "target_offset": "-0.03"
+    },
+    "wav_bytes": 5292078,
+    "mp3_bytes": 721738
+  },
+  {
+    "slug": "shanti-polyphonique",
+    "input": {
+      "input_i": "-18.80",
+      "input_tp": "-5.52",
+      "input_lra": "7.70",
+      "input_thresh": "-29.81",
+      "output_i": "-16.26",
+      "output_tp": "-4.01",
+      "output_lra": "2.90",
+      "output_thresh": "-27.29",
+      "normalization_type": "dynamic",
+      "target_offset": "-1.74"
+    },
+    "output": {
+      "input_i": "-18.77",
+      "input_tp": "-5.52",
+      "input_lra": "7.70",
+      "input_thresh": "-29.77",
+      "output_i": "-17.97",
+      "output_tp": "-4.72",
+      "output_lra": "7.70",
+      "output_thresh": "-28.99",
+      "normalization_type": "linear",
+      "target_offset": "-0.03"
+    },
+    "wav_bytes": 6350478,
+    "mp3_bytes": 865944
+  }
+]

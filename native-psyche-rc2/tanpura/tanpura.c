@@ -1,0 +1,136 @@
+/* v31 harmonic cloud, fixed-point native port. GPL-3.0-or-later.
+ * 28 additive partials with slow beating and light phase modulation, plucked
+ * delay string and eight per-voice body resonators. No heap, floats or I/O.
+ * Modal/body banks run at 22.05 kHz with linear reconstruction and a 9.9 kHz
+ * partial cutoff; the physical string remains at 44.1 kHz.
+ * Source excitation changes, but native T2 owns ALL amplitude/release. */
+#include "tanpura.h"
+#include "sine.h"
+#include "dsp_tables.h"
+#define MODES 28
+#define DELAY 2048
+#define ONE 8388608
+volatile uint32_t tan_plucks,tan_frames;
+volatile int32_t tan_energy;
+volatile int16_t tan_controls[4]={16384,16384,16384,0};
+volatile uint32_t tan_note_serial[6],tan_voice_frame[6];
+volatile int16_t tan_note_midi[6],tan_voice_level[6];
+typedef struct {
+ int32_t d[DELAY],low,dc,hpIn,hpOut,previous,sm[4];
+ int32_t amp[MODES],loss[MODES],detune[MODES],detuneStep[MODES],target[MODES],pmDepth[MODES];
+ uint32_t phase,offset[MODES],lfo[MODES],lfoStep[MODES],age,write;
+ int32_t re[8],im[8],co[8],si[8],bodyLoss,bodyInject;
+ int fresh,seed;int32_t modalCached,bodyCached;
+ int32_t spaceA[2048],spaceB[2048];int spaceI,spaceJ;
+} TVoice;
+static TVoice voices[6];static uint32_t serial;
+static inline int32_t mul31(int32_t a,int32_t b){
+#ifdef __bfin__
+ return __builtin_bfin_mult_fr1x32x32(a,b);
+#else
+ return (int32_t)(((int64_t)a*b)>>31);
+#endif
+}
+static inline int32_t mul30(int32_t a,int32_t b){return mul31(a,b)*2;}
+static int sn(uint32_t p){unsigned a=p>>22;int f=(int)((p>>7)&32767);return rg_sine[a]+((rg_sine[(a+1)&1023]-rg_sine[a])*f>>15);}
+static int soft_contact(int32_t x){if(x<=0)return 0;unsigned i=(unsigned)x>>14;if(i>=1024)return contact_lut[1024];return contact_lut[i]+tq(contact_lut[i+1]-contact_lut[i],(x&16383)*2);}
+static int bipolar(int v){int x=v*2-32768;return x>0?x+1:x< -32767?-32767:x;}
+static int vi(void *s){int i=op1_voice_index(s);return i>=0&&i<6?i:0;}
+static uint32_t pitch(int n){uint32_t p=(uint32_t)OP1_PITCH_INC[n];return p>389566194u?779132389u:p<1168698u?2337397u:p*2u;}
+static void note_on(void *self,const int16_t *p){
+ int i=vi(self);TVoice*s=&voices[i];s->fresh=1;s->seed=(int)(++serial&3);s->age=0;
+ for(int k=0;k<4;k++)s->sm[k]=bipolar(p[k]);
+ tan_plucks++;
+}
+static void render(void *self,int16_t *out,const int16_t *p){
+ int i=vi(self);TVoice*s=&voices[i];
+ for(int k=0;k<4;k++){s->sm[k]+=tq(bipolar(p[k])-s->sm[k],1024);tan_controls[k]=p[k];}tan_controls[3]=p[3];
+ int blue=s->sm[0],green=s->sm[1],white=s->sm[2],red=s->sm[3],x=blue,cloud=x>0?x:0,clean=x<0?-x:0;
+ int macro=(blue+green+white+red)/4,compact=macro<0?-macro:0,wide=macro>0?macro:0;
+ uint32_t inc=pitch(64);int32_t period=(int32_t)(((uint64_t)1<<48)/inc);
+ int alpha=28836+tq(blue,blue<0?6226:2621);
+ int32_t delay=period-(int32_t)(((int64_t)(32768-alpha)*65536)/alpha);delay=tclamp(delay,2*65536,(DELAY-3)*65536);
+ int life=x<0?13000-tq(clean,11200):13000+tq(cloud,19000);
+ life+=tq(wide,32000);
+ int scale=pow_half[tclamp((red+32767)*32/65534,0,32)];life=tq(life,scale);if(life<100)life=100;
+ int32_t roundLoss=(int32_t)(((int64_t)period*5133)/life);roundLoss=tclamp(roundLoss,1,268435456);
+ int32_t feedback=2147483647-roundLoss+mul31(roundLoss,roundLoss)/2;
+ int jaw=tq(tq(18022,32767-clean),32767-tq(cloud,18350));jaw=tq(jaw,32768+tq(white,13107));
+ int drive=tq(cloud,1174);drive=tq(drive,32768+tq(blue,11469));
+ int invScale=(int)(((int64_t)32768*32768)/scale);
+ for(int m=0;m<MODES;m++){
+  s->detune[m]=tq(detune_ratio[s->seed*MODES+m],green<0?200+tq(green,200):200+tq(green,32567));
+  s->pmDepth[m]=tq(pm_depth[m],cloud);
+  s->detuneStep[m]=(int32_t)(((int64_t)inc*s->detune[m])>>23);
+  s->lfoStep[m]=(uint32_t)tq((int32_t)lfo_increment[m],32768+tq(green,19661));
+  int32_t loss=x<0?partial_loss_clean[m]:partial_loss_cloud[s->seed*MODES+m];s->loss[m]=tq(loss,invScale);
+ }
+ s->bodyLoss=x>0?9610:240250;s->bodyLoss=tq(s->bodyLoss,invScale)*2;s->bodyInject=s->bodyLoss*43/10;
+ for(int m=0;m<8;m++){uint32_t w=(uint32_t)((uint64_t)inc*(m+1));s->co[m]=sn(w+1073741824u)*32768;s->si[m]=sn(w)*32768;}
+ if(s->fresh){
+  uint32_t phase=0,rng=123u+(uint32_t)s->seed*7919u;
+  for(int n=0;n<DELAY;n++){
+   int32_t tri=phase<816043786u?tq((int32_t)(phase>>9),172463):tq((int32_t)((0xffffffffu-phase)>>9),40454);
+   rng=rng*1664525u+1013904223u;s->d[n]=tq(tri-ONE/2,17039)+(int32_t)(rng>>18)-8192;phase+=inc;
+  }
+  for(int n=0;n<2048;n++)s->spaceA[n]=s->spaceB[n]=0;s->spaceI=s->spaceJ=0;
+  s->modalCached=s->bodyCached=0;s->phase=s->write=0;s->low=s->dc=s->hpIn=s->hpOut=s->previous=0;
+  for(int m=0;m<MODES;m++){s->offset[m]=0;s->lfo[m]=(uint32_t)(m*505000000u+s->seed*683000000u);s->amp[m]=x>0?tq(partial_weight[m],492):partial_weight[m];}
+  for(int m=0;m<8;m++){s->re[m]=0;s->im[m]=tq(body_initial[m],cloud);}
+  s->fresh=0;int note=0;uint32_t diff=0xffffffffu;
+  for(int n=0;n<128;n++){uint32_t d=inc>midi_increment[n]?inc-midi_increment[n]:midi_increment[n]-inc;if(d<diff){diff=d;note=n;}}
+  tan_note_midi[i]=(int16_t)note;tan_note_serial[i]=serial;
+ }
+ int32_t ampRise=tclamp((int)(s->age>=70560u?32767u:s->age*32768u/70560u),0,32767);ampRise=tq(tq(ampRise,ampRise),98304-2*ampRise);
+ int gain=x<0?52855+tq(clean,79431):52855-tq(cloud,8356);
+ gain=tq(gain,10650);gain=tq(gain,op1_voice_vel_gain(self)); // .65 × .5, six-voice headroom
+ if(compact){int tau=2205+tq(32767-compact,6615),env=(int)((int64_t)tau*32767/(tau+s->age));env=tq(tq(env,env),env);gain=tq(gain,32767-tq(compact,32767-env));}
+ int mixMode=tclamp(6000+tq(cloud,24000)+tq(green>0?green:0,3000),0,32767),wet=x>0?tq(cloud,49152):4588;
+ int maxH=(int)(966367641u/inc);if(maxH>MODES)maxH=MODES;
+ for(int m=0;m<MODES;m++){
+  s->target[m]=tq(tq(partial_weight[m],ampRise),32768+tq(sn(s->lfo[m]),4588));s->lfo[m]+=s->lfoStep[m]*64;
+ }
+ int nativeLevel=0;
+ for(int n=0;n<64;n++){
+  uint32_t sampleInc=pitch(2*n+1),pos=((s->write<<16)-(uint32_t)delay)&((DELAY<<16)-1);int a=(int)(pos>>16),f=(int)((pos&65535u)>>1);
+  int32_t y=s->d[a]+tq(s->d[(a+1)&(DELAY-1)]-s->d[a],f);s->low+=tq(y-s->low,alpha);
+  int32_t contact=soft_contact(s->low-218104);s->dc+=tq(contact-s->dc,49);
+  int32_t feed=tq(tq(sn(s->phase)+tq(sn(s->phase*2),7209),drive),ampRise);
+  s->d[s->write]=tclamp(mul31(s->low,feedback)-tq(contact,tq(jaw,786))+feed,-10066330,10066330);s->write=(s->write+1)&(DELAY-1);
+  int32_t string=s->low+tq(contact-s->dc,jaw*4),modal=0;
+  int mod=sn(s->phase*2+((s->phase>>12)*197u>>4));
+  if(!(n&1)&&mixMode)for(int m=0;m<maxH;m++){
+   int h=m+1;
+   if(cloud>0)s->amp[m]+=((s->target[m]-s->amp[m])*6)>>15;else s->amp[m]-=mul31(s->amp[m],s->loss[m]*2);
+   uint32_t pm=cloud?(uint32_t)tq(mod,s->pmDepth[m]):0;
+   modal+=tq(sn(s->phase*(unsigned)h+s->offset[m]+pm),tq(s->amp[m],tclamp(32768+tq(white,m*2000),0,65535)));
+   s->offset[m]+=(uint32_t)s->detuneStep[m]*2u;
+  }
+  if(!(n&1)){modal=tq(modal,18022);int32_t current=modal;modal=(s->modalCached+current)/2;s->modalCached=current;}else modal=s->modalCached;
+  int32_t source=tq(string+tq(modal-string,mixMode),18022),body=0;
+  if(!(n&1))for(int m=0;m<8;m++){
+   if((uint64_t)inc*(m+1)>1932735283ull)continue;
+   int32_t re=mul30(s->re[m],s->co[m])-mul30(s->im[m],s->si[m]);
+   int32_t im=mul30(s->re[m],s->si[m])+mul30(s->im[m],s->co[m]);
+   s->re[m]=tclamp(re-mul31(re,s->bodyLoss)+mul31(source,s->bodyInject),-ONE,ONE);s->im[m]=tclamp(im-mul31(im,s->bodyLoss),-ONE,ONE);body+=tq(s->im[m],body_weight[m]);
+  }
+  if(!(n&1)){int32_t current=body;body=(s->bodyCached+current)/2;s->bodyCached=current;}else body=s->bodyCached;
+  int32_t input=tq(source,32768-tq(cloud,13763))+tq(tq(body,18022),wet);
+  if(cloud>0){
+   int wetSpace=tq(cloud,22937),g=19661+tq(wide,4915);
+   int32_t first=s->spaceA[s->spaceI]-tq(input,g);s->spaceA[s->spaceI]=tclamp(input+tq(first,g),-2*ONE,2*ONE);if(++s->spaceI>=1103)s->spaceI=0;
+   int32_t second=s->spaceB[s->spaceJ]-tq(first,g);s->spaceB[s->spaceJ]=tclamp(first+tq(second,g),-2*ONE,2*ONE);if(++s->spaceJ>=1877)s->spaceJ=0;
+   input+=tq(second-input,wetSpace);
+  }
+  int32_t hp=input-s->hpIn+tq(s->hpOut,32684);s->hpIn=input;s->hpOut=hp;
+  int32_t v=tq(hp,gain)/256;v=op1_sat16(v);
+  out[2*n]=(int16_t)((s->previous+v)/2);out[2*n+1]=(int16_t)v;s->previous=v;s->phase+=sampleInc;
+  int env=OP1_VOICE_ENV[2*n+1];if(env>nativeLevel)nativeLevel=env;
+ }
+ if(s->age<2646000u)s->age+=64;
+ tan_voice_frame[i]=tan_frames;tan_voice_level[i]=(int16_t)nativeLevel;
+}
+static void sum_block(int16_t *bus,int fresh){
+ (void)fresh;int peak=0;for(int n=0;n<64;n++){int a=tabs(bus[n]);if(a>peak)peak=a;}tan_energy=peak;tan_frames+=64;
+}
+const op1_engine_sum_t ENGINE_tanpura={{note_on,render,0,{0,0,0,0}},0,sum_block};

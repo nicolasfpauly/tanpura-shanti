@@ -1,0 +1,27 @@
+[2026-12-06 19:43:13.554] [info] Headless mode: commands from native-stress.txt
+[2026-12-06 19:43:13.643] [info] NAND flash image opened read-only (snapshot mode; guest writes will be discarded)
+[2026-12-06 19:43:13.766] [warning] MT29F4G08: Unknown command 0x50
+[2026-12-06 19:44:22.183] [info] Headless input queued: tap synth
+[2026-12-06 19:44:22.323] [info] Headless input queued: tap s1
+[2026-12-06 19:44:37.454] [info] Headless screenshot written: /private/tmp/tanpura-rc9-emulator/rc9-idle.ppm (400x200)
+[2026-12-06 19:44:37.454] [info] Headless input queued: press c4
+[2026-12-06 19:44:38.973] [info] Headless input queued: press g4
+[2026-12-06 19:44:40.480] [info] Headless input queued: press e4
+[2026-12-06 19:44:40.480] [info] Headless input queued: press b4
+[2026-12-06 19:44:40.480] [info] Headless input queued: press d5
+[2026-12-06 19:44:40.480] [info] Headless input queued: press f3
+[2026-12-06 19:44:44.496] [info] Headless screenshot written: /private/tmp/tanpura-rc9-emulator/rc9-six-strings.ppm (400x200)
+[2026-12-06 19:44:44.496] [info] Headless input queued: tap t2
+[2026-12-06 19:44:46.133] [info] Headless input queued: tap t1
+[2026-12-06 19:44:47.770] [info] Headless input queued: tap seq
+[2026-12-06 19:44:49.387] [info] Headless input queued: tap synth
+[2026-12-06 19:44:52.510] [info] Headless screenshot written: /private/tmp/tanpura-rc9-emulator/rc9-returned.ppm (400x200)
+[2026-12-06 19:44:52.510] [info] Headless input queued: release c4
+[2026-12-06 19:44:52.510] [info] Headless input queued: release g4
+[2026-12-06 19:44:52.510] [info] Headless input queued: release e4
+[2026-12-06 19:44:52.510] [info] Headless input queued: release b4
+[2026-12-06 19:44:52.510] [info] Headless input queued: release d5
+[2026-12-06 19:44:52.510] [info] Headless input queued: release f3
+[2026-12-06 19:44:55.515] [info] Headless screenshot written: /private/tmp/tanpura-rc9-emulator/rc9-tail.ppm (400x200)
+[2026-12-06 19:44:55.535] [info] Stopping CPU thread...
+[2026-12-06 19:44:55.536] [info] CPU thread exiting

@@ -1,0 +1,20 @@
+177 components, complete closed circuits, fixed 16 px square cells; max ink 6984
+20955 physical knob combinations: bounded circuits, central matrices 1/3/5/7/9, wings mirrored
+panel 320: true evolving image history, six notes; 281.9 host us/frame (not hardware FPS); 23608 writes/frame; grid 171 fixed dots
+changing the foreground preserves the previous image history
+finite release: all feedback extinguishes, complete foreground stays visible
+panel 376: true evolving image history, six notes; 289.0 host us/frame (not hardware FPS); 34435 writes/frame; grid 171 fixed dots
+changing the foreground preserves the previous image history
+finite release: all feedback extinguishes, complete foreground stays visible
+panel 400: true evolving image history, six notes; 287.3 host us/frame (not hardware FPS); 38121 writes/frame; grid 171 fixed dots
+changing the foreground preserves the previous image history
+finite release: all feedback extinguishes, complete foreground stays visible
+idle transition red=0 completes in 395 GUI ms without audio clock
+idle transition red=1 completes in 395 GUI ms without audio clock
+audio -1 voices 1 peak 5817 rms 457.7 hostSeconds 0.049
+audio 0 voices 1 peak 4946 rms 533.1 hostSeconds 0.051
+audio 1 voices 1 peak 1463 rms 562.9 hostSeconds 0.060
+audio -1 voices 6 peak 18324 rms 1067.7 hostSeconds 0.290
+audio 0 voices 6 peak 14653 rms 1165.9 hostSeconds 0.299
+audio 1 voices 6 peak 6894 rms 1503.6 hostSeconds 0.354
+DSP source unchanged, one/six voices and T2 envelope contract pass sanitizers

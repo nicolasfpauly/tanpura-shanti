@@ -1,0 +1,36 @@
+SDK C loader: tanpura, CRC valid, relocated at 0x00404000, 826684 bytes
+SDK C loader: tanpura, CRC valid, relocated at 0x01e80000, 826648 bytes
+{
+  "type_name": "tanpura",
+  "format_version": 1,
+  "api_version": 1,
+  "flags": 64,
+  "file_size": 104236,
+  "crc32": 1765396882,
+  "text_size": 21016,
+  "image_size": 97024,
+  "load_size": 826648,
+  "bss_size": 729624,
+  "defaults": [
+    16384,
+    16384,
+    16384,
+    16384
+  ],
+  "imports": [
+    "_op1_engine_knob_steps",
+    "_op1_screen_hash",
+    "_op1_gfx_heavy"
+  ],
+  "sha256": "6479a7baa9e2b2ee8420185841efc56d0d63904e7515fbad74f9d0c413fef09d",
+  "relocation_checks": [
+    {
+      "base": "0x404000",
+      "C_matches_Python": true
+    },
+    {
+      "base": "0x1e80000",
+      "C_matches_Python": true
+    }
+  ]
+}

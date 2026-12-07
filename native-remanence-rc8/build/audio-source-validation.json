@@ -1,0 +1,7 @@
+{
+  "version": "0.4.0-rc8",
+  "sourceSha256": "46017d89b4f5878225d267d49b977eadda0988d361646c0df6049cc620e9265c",
+  "changes": "blue audio course restored; white audio course inverted; other DSP retained",
+  "voices": 6,
+  "nativeT2ADSR": true
+}

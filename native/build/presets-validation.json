@@ -1,0 +1,16 @@
+{
+  "archive": "/Users/nicolasfranckpauly/.codex/visualizations/2026/12/04/01a24086-2756-7313-ace8-6aa0c67b0ea2/Tanpura/native/dist/Tanpura-M1-Presets-rc3.zip",
+  "presets": 8,
+  "files": [
+    "tanpura/naturel.aif",
+    "tanpura/rotation.aif",
+    "tanpura/ornements.aif",
+    "tanpura/aere.aif",
+    "tanpura/abysse.aif",
+    "tanpura/furie.aif",
+    "tanpura/adsr long.aif",
+    "tanpura/adsr court.aif"
+  ],
+  "roundtrip": true,
+  "ADSR_AB": true
+}

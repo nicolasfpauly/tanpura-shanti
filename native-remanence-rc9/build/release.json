@@ -1,0 +1,15 @@
+{
+  "version": "0.4.0-rc9c",
+  "knl": "/Users/nicolasfranckpauly/.codex/visualizations/2026/12/04/01a24086-2756-7313-ace8-6aa0c67b0ea2/Tanpura/native-remanence-rc9/dist/Tanpura-Remanence-0.4.0-rc9c/tanpura.knl",
+  "bytes": 104500,
+  "sha256": "e9ae7c1706c3f4a7cf0c9de256ab5bb052895af369c491362d92f0acbcf304b0",
+  "archive": "/Users/nicolasfranckpauly/.codex/visualizations/2026/12/04/01a24086-2756-7313-ace8-6aa0c67b0ea2/Tanpura/native-remanence-rc9/dist/Tanpura-Remanence-0.4.0-rc9c-Hundekraft-3.3.2.zip",
+  "zipVerified": true,
+  "presets": "12 existing presets preserved; KNL only transferred",
+  "installed": true,
+  "hardwareVerified": false,
+  "sourceIncluded": true,
+  "pluginLoadVerified": true,
+  "coreUnchanged": true,
+  "hardwareAudioVisualTested": false
+}

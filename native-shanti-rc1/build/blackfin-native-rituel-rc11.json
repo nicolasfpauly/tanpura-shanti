@@ -1,0 +1,103 @@
+{
+  "engine": "native-rituel-rc11",
+  "method": "op1emu bfin_sim instruction interpreter, no cache stalls, no stock DSP; lower-bound estimates",
+  "physical_callback_cycles": 580499,
+  "positions": {
+    "0": [
+      {
+        "voices": 1,
+        "mean_isa_cycles": 48559,
+        "max_isa_cycles": 59167
+      },
+      {
+        "voices": 2,
+        "mean_isa_cycles": 95543,
+        "max_isa_cycles": 102746
+      },
+      {
+        "voices": 3,
+        "mean_isa_cycles": 145875,
+        "max_isa_cycles": 149834
+      },
+      {
+        "voices": 4,
+        "mean_isa_cycles": 194826,
+        "max_isa_cycles": 197926
+      },
+      {
+        "voices": 5,
+        "mean_isa_cycles": 242784,
+        "max_isa_cycles": 247641
+      },
+      {
+        "voices": 6,
+        "mean_isa_cycles": 289571,
+        "max_isa_cycles": 291714
+      }
+    ],
+    "1": [
+      {
+        "voices": 1,
+        "mean_isa_cycles": 48224,
+        "max_isa_cycles": 58225
+      },
+      {
+        "voices": 2,
+        "mean_isa_cycles": 95073,
+        "max_isa_cycles": 102369
+      },
+      {
+        "voices": 3,
+        "mean_isa_cycles": 142769,
+        "max_isa_cycles": 149055
+      },
+      {
+        "voices": 4,
+        "mean_isa_cycles": 190004,
+        "max_isa_cycles": 195753
+      },
+      {
+        "voices": 5,
+        "mean_isa_cycles": 237098,
+        "max_isa_cycles": 242143
+      },
+      {
+        "voices": 6,
+        "mean_isa_cycles": 283797,
+        "max_isa_cycles": 286600
+      }
+    ],
+    "2": [
+      {
+        "voices": 1,
+        "mean_isa_cycles": 49176,
+        "max_isa_cycles": 57546
+      },
+      {
+        "voices": 2,
+        "mean_isa_cycles": 97710,
+        "max_isa_cycles": 105072
+      },
+      {
+        "voices": 3,
+        "mean_isa_cycles": 146328,
+        "max_isa_cycles": 153027
+      },
+      {
+        "voices": 4,
+        "mean_isa_cycles": 193939,
+        "max_isa_cycles": 200209
+      },
+      {
+        "voices": 5,
+        "mean_isa_cycles": 241069,
+        "max_isa_cycles": 246998
+      },
+      {
+        "voices": 6,
+        "mean_isa_cycles": 287722,
+        "max_isa_cycles": 293308
+      }
+    ]
+  }
+}

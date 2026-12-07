@@ -1,0 +1,146 @@
+[
+  {
+    "file": "tanpura/naturel.aif",
+    "description": "Tanpura au centre ; kolam Gouttes.",
+    "family": "Gouttes",
+    "controls": [
+      16384,
+      16384,
+      16384,
+      16384
+    ],
+    "adsr": [
+      64,
+      16320,
+      32767,
+      6000
+    ],
+    "sha256": "d4e3892151a2c9b2316c8cd47b1ae173c3834468d248f6c146617d8e70e65cbd"
+  },
+  {
+    "file": "tanpura/rotation.aif",
+    "description": "Même son que Naturel ; kolam Rotation.",
+    "family": "Rotation",
+    "controls": [
+      16384,
+      16384,
+      16384,
+      16384
+    ],
+    "adsr": [
+      64,
+      16320,
+      32767,
+      6000
+    ],
+    "sha256": "1ef8564f511937a34d03d2c2b2cc6cf4c64331c303807cc25ea73e4d1b1e584a"
+  },
+  {
+    "file": "tanpura/ornements.aif",
+    "description": "Même son que Naturel ; kolam Ornements.",
+    "family": "Ornements",
+    "controls": [
+      16384,
+      16384,
+      16384,
+      16384
+    ],
+    "adsr": [
+      64,
+      16320,
+      32767,
+      6000
+    ],
+    "sha256": "ec0a1ce66df96e5c0b1e9b7bceeb642123af36cce0eb3999c7818d7a4c1c78c2"
+  },
+  {
+    "file": "tanpura/aere.aif",
+    "description": "Réglage Aéré de la preview ; attaque assouplie.",
+    "family": "Ornements",
+    "controls": [
+      22937,
+      2458,
+      6553,
+      20479
+    ],
+    "adsr": [
+      1200,
+      16320,
+      30000,
+      6000
+    ],
+    "sha256": "cdc179cd19e50e0ccb249a7a23b93a8f1f261b8601d8e83b43d836992701e1fb"
+  },
+  {
+    "file": "tanpura/abysse.aif",
+    "description": "Réglage Abysse de la preview ; registre grave.",
+    "family": "Rotation",
+    "controls": [
+      4000,
+      1600,
+      2400,
+      0
+    ],
+    "adsr": [
+      3000,
+      16320,
+      32767,
+      4300
+    ],
+    "sha256": "3c63a5b34ca04fa48f6b1049fbd89f4a5320d1f4dd899cc95d63d7fb3e3c2661"
+  },
+  {
+    "file": "tanpura/furie.aif",
+    "description": "Réglage Furie de la preview ; trois potards proches du maximum.",
+    "family": "Ornements",
+    "controls": [
+      32767,
+      32767,
+      31000,
+      32767
+    ],
+    "adsr": [
+      64,
+      16320,
+      26000,
+      6000
+    ],
+    "sha256": "202dea33219bc1f8c33a3d76b130b8c960560108c827237763bf810d8060074c"
+  },
+  {
+    "file": "tanpura/adsr long.aif",
+    "description": "Attaque et relâchement longs ; à comparer à adsr court.",
+    "family": "Rotation",
+    "controls": [
+      11141,
+      14745,
+      24575,
+      29982
+    ],
+    "adsr": [
+      6000,
+      16320,
+      32767,
+      4300
+    ],
+    "sha256": "cfd4fa1e6247227f3570b8cb6fad2e31d9c02a6e92eda41f8aecda620bb36e97"
+  },
+  {
+    "file": "tanpura/adsr court.aif",
+    "description": "Même timbre et kolam que adsr long ; enveloppe plus brève et sustain réduit.",
+    "family": "Rotation",
+    "controls": [
+      11141,
+      14745,
+      24575,
+      29982
+    ],
+    "adsr": [
+      64,
+      10000,
+      18000,
+      16320
+    ],
+    "sha256": "5efb296b9a88c636f02c445e2476876c9f3ec301eea990c837d33ed566a172ec"
+  }
+]

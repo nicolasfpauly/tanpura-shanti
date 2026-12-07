@@ -1,0 +1,11 @@
+{
+  "version": "0.4.0-rc9",
+  "sourceSha256": "af2c3898b97131c3af5651c4269a8657eb2739eca75bccddb77a94e74c1a3b32",
+  "voices": 6,
+  "nativeT2ADSR": true,
+  "modesPerVoice": 12,
+  "bodyModesPerVoice": 4,
+  "stringRate": 22050,
+  "modalRate": 11025,
+  "hardwareVerified": false
+}

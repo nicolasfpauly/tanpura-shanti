@@ -1,0 +1,68 @@
+{
+  "version": "0.2.0-rc2",
+  "state": "verified-installed",
+  "before": {
+    "caps": 255,
+    "inventory": {
+      "header": "kennel-inventory 1\tcore 01e00000 000a28f0 9545985d\tpresets 00380 cap 01024\tmemory arena 0058f794 005a4000 decl 00000000 00100000 cold 0008c780 00280000",
+      "tanpura": [
+        "synth\ttanpura\tknl\tplugins/tanpura.knl\t0.2.0-rc1\tNFP\t59544\t389668c3\tloaded\t\t"
+      ]
+    },
+    "presets": [
+      "tanpura\tabysse\tp",
+      "tanpura\tadsr court\tp",
+      "tanpura\tadsr long\tp",
+      "tanpura\taere\tp",
+      "tanpura\tfurie\tp",
+      "tanpura\tnaturel\tp",
+      "tanpura\tornements\tp",
+      "tanpura\trotation\tp",
+      "tanpura\tnet\tp",
+      "tanpura\tnuage\tp",
+      "tanpura\ttanpura\tp"
+    ],
+    "coreCRC": "9545985d"
+  },
+  "firmwareSent": false,
+  "files": [
+    {
+      "path": "plugins/tanpura.knl",
+      "bytes": 62732,
+      "crc32": "8353c15a",
+      "sha256": "3d99e5504e07eebe53040cd248c9c2e0e36ccd424ab850ff2ad4dba88fc4cccf",
+      "deviceCRCVerified": true,
+      "seconds": 8.0
+    }
+  ],
+  "after": {
+    "caps": 255,
+    "inventory": {
+      "header": "kennel-inventory 1\tcore 01e00000 000a28f0 9545985d\tpresets 00380 cap 01024\tmemory arena 00595594 005a8000 decl 00000000 00100000 cold 0008c780 00280000",
+      "tanpura": [
+        "synth\ttanpura\tknl\tplugins/tanpura.knl\t0.2.0-rc2\tNFP\t62732\t9ff97734\tloaded\t\t"
+      ]
+    },
+    "presets": [
+      "tanpura\tabysse\tp",
+      "tanpura\tadsr court\tp",
+      "tanpura\tadsr long\tp",
+      "tanpura\taere\tp",
+      "tanpura\tfurie\tp",
+      "tanpura\tnaturel\tp",
+      "tanpura\tornements\tp",
+      "tanpura\trotation\tp",
+      "tanpura\tnet\tp",
+      "tanpura\tnuage\tp",
+      "tanpura\ttanpura\tp"
+    ],
+    "coreCRC": "9545985d"
+  },
+  "pluginHeaderCRCMatched": true,
+  "coreUnchanged": true,
+  "presetsPresent": [
+    "net",
+    "tanpura",
+    "nuage"
+  ]
+}

@@ -1,0 +1,36 @@
+[
+  {
+    "file": "tanpura/native_ui.h",
+    "identicalToRituelRC2": true,
+    "sha256": "621b7b39e336cf3499c67efadc24f494882f3ddcb48b7332b6d213c28bcdaa5b"
+  },
+  {
+    "file": "tanpura/tanpura.svg",
+    "identicalToRituelRC2": true,
+    "sha256": "029e8b017e94a4168fd2c14aa570334d2584d0111220b1040cb4a37c498c8fd2"
+  },
+  {
+    "file": "tanpura/geometry.h",
+    "identicalToRituelRC2": true,
+    "sha256": "1873d8b915cdfc3286c0d6830b6b310b4a3778a49980eb31594a3fc549b4395d"
+  },
+  {
+    "file": "tanpura/atlas.h",
+    "identicalToRituelRC2": true,
+    "sha256": "0e000365a4b5f03755d4c99cc05f0f394639960ca147c15dfa5d4cd1c05178d9"
+  },
+  {
+    "file": "tanpura/rituel_map.h",
+    "identicalToRituelRC2": true,
+    "sha256": "1873aadc54f5a81591f66b2731673a165d4bc7dc0b46ec843064537fdcb359da"
+  },
+  {
+    "file": "tanpura/om.h",
+    "identicalToRituelRC2": true,
+    "sha256": "cf3b5e30d702d1f117097d6a0b7f1f16f5a9cc7707720cc81a7e1bc343b3b7b3"
+  },
+  {
+    "file": "tanpura/kolam.c",
+    "behaviourIdenticalToRituelRC2": true
+  }
+]

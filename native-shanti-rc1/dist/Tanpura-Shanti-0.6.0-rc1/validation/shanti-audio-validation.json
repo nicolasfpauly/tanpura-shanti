@@ -1,0 +1,358 @@
+{
+  "sourceSHA256": "139374dc3ef46a277660fecddabf887c2b0153c614fc39187277c70640cd0d36",
+  "asan": true,
+  "ubsan": true,
+  "sanitizerErrors": 0,
+  "allPassed": true,
+  "knobCorners": 16,
+  "polyphony": 6,
+  "voiceIsolationDifferences": 0,
+  "perNoteArticulationRange": [
+    18892,
+    32620
+  ],
+  "independentHostT2Release": true,
+  "pitchSanityCases": [
+    0,
+    12,
+    24,
+    36,
+    48,
+    60,
+    72,
+    84,
+    96,
+    108,
+    111,
+    114,
+    120,
+    127
+  ],
+  "pitchLimitNote": "Existing native 24 Hz minimum and 8 kHz maximum pitch guard; not every MIDI note preserves its nominal fundamental outside this range.",
+  "cases": [
+    {
+      "case": "corner-0",
+      "peak": 16976,
+      "rms": 2702.404,
+      "dc": -7.24,
+      "maxJump": 1065,
+      "clipped": 0,
+      "samples": 79380
+    },
+    {
+      "case": "corner-1",
+      "peak": 17292,
+      "rms": 2530.15,
+      "dc": -8.739,
+      "maxJump": 1164,
+      "clipped": 0,
+      "samples": 79380
+    },
+    {
+      "case": "corner-2",
+      "peak": 17282,
+      "rms": 3139.396,
+      "dc": -7.038,
+      "maxJump": 1074,
+      "clipped": 0,
+      "samples": 79380
+    },
+    {
+      "case": "corner-3",
+      "peak": 17567,
+      "rms": 2851.87,
+      "dc": -8.628,
+      "maxJump": 1161,
+      "clipped": 0,
+      "samples": 79380
+    },
+    {
+      "case": "corner-4",
+      "peak": 16673,
+      "rms": 2676.326,
+      "dc": -6.882,
+      "maxJump": 1043,
+      "clipped": 0,
+      "samples": 79380
+    },
+    {
+      "case": "corner-5",
+      "peak": 16857,
+      "rms": 2501.386,
+      "dc": -8.687,
+      "maxJump": 1195,
+      "clipped": 0,
+      "samples": 79380
+    },
+    {
+      "case": "corner-6",
+      "peak": 16978,
+      "rms": 3118.949,
+      "dc": -6.682,
+      "maxJump": 1054,
+      "clipped": 0,
+      "samples": 79380
+    },
+    {
+      "case": "corner-7",
+      "peak": 17129,
+      "rms": 2832.611,
+      "dc": -8.511,
+      "maxJump": 1193,
+      "clipped": 0,
+      "samples": 79380
+    },
+    {
+      "case": "corner-8",
+      "peak": 10370,
+      "rms": 2009.558,
+      "dc": -2.016,
+      "maxJump": 767,
+      "clipped": 0,
+      "samples": 79380
+    },
+    {
+      "case": "corner-9",
+      "peak": 12651,
+      "rms": 2457.649,
+      "dc": -3.54,
+      "maxJump": 967,
+      "clipped": 0,
+      "samples": 79380
+    },
+    {
+      "case": "corner-10",
+      "peak": 12765,
+      "rms": 2256.054,
+      "dc": -3.647,
+      "maxJump": 793,
+      "clipped": 0,
+      "samples": 79380
+    },
+    {
+      "case": "corner-11",
+      "peak": 14573,
+      "rms": 2660.136,
+      "dc": -8.744,
+      "maxJump": 984,
+      "clipped": 0,
+      "samples": 79380
+    },
+    {
+      "case": "corner-12",
+      "peak": 14978,
+      "rms": 4061.755,
+      "dc": -1.814,
+      "maxJump": 733,
+      "clipped": 0,
+      "samples": 79380
+    },
+    {
+      "case": "corner-13",
+      "peak": 17389,
+      "rms": 4407.767,
+      "dc": -3.085,
+      "maxJump": 923,
+      "clipped": 0,
+      "samples": 79380
+    },
+    {
+      "case": "corner-14",
+      "peak": 15597,
+      "rms": 4142.714,
+      "dc": -1.799,
+      "maxJump": 684,
+      "clipped": 0,
+      "samples": 79380
+    },
+    {
+      "case": "corner-15",
+      "peak": 17008,
+      "rms": 4478.933,
+      "dc": -2.809,
+      "maxJump": 842,
+      "clipped": 0,
+      "samples": 79380
+    },
+    {
+      "case": "pitch-0",
+      "peak": 4259,
+      "rms": 1031.734,
+      "dc": -14.347,
+      "maxJump": 190,
+      "clipped": 0,
+      "samples": 66150
+    },
+    {
+      "case": "pitch-12",
+      "peak": 4259,
+      "rms": 1031.734,
+      "dc": -14.347,
+      "maxJump": 190,
+      "clipped": 0,
+      "samples": 66150
+    },
+    {
+      "case": "pitch-24",
+      "peak": 4229,
+      "rms": 1121.036,
+      "dc": -9.4,
+      "maxJump": 193,
+      "clipped": 0,
+      "samples": 66150
+    },
+    {
+      "case": "pitch-36",
+      "peak": 4224,
+      "rms": 1298.13,
+      "dc": -3.742,
+      "maxJump": 212,
+      "clipped": 0,
+      "samples": 66150
+    },
+    {
+      "case": "pitch-48",
+      "peak": 4866,
+      "rms": 1871.977,
+      "dc": -0.643,
+      "maxJump": 259,
+      "clipped": 0,
+      "samples": 66150
+    },
+    {
+      "case": "pitch-60",
+      "peak": 5363,
+      "rms": 3154.578,
+      "dc": 0.404,
+      "maxJump": 391,
+      "clipped": 0,
+      "samples": 66150
+    },
+    {
+      "case": "pitch-72",
+      "peak": 3042,
+      "rms": 1090.226,
+      "dc": -0.852,
+      "maxJump": 296,
+      "clipped": 0,
+      "samples": 66150
+    },
+    {
+      "case": "pitch-84",
+      "peak": 2929,
+      "rms": 933.377,
+      "dc": -0.487,
+      "maxJump": 563,
+      "clipped": 0,
+      "samples": 66150
+    },
+    {
+      "case": "pitch-96",
+      "peak": 2874,
+      "rms": 883.711,
+      "dc": -0.118,
+      "maxJump": 1036,
+      "clipped": 0,
+      "samples": 66150
+    },
+    {
+      "case": "pitch-108",
+      "peak": 2726,
+      "rms": 595.558,
+      "dc": -0.164,
+      "maxJump": 1488,
+      "clipped": 0,
+      "samples": 66150
+    },
+    {
+      "case": "pitch-111",
+      "peak": 2700,
+      "rms": 1768.327,
+      "dc": -0.238,
+      "maxJump": 1951,
+      "clipped": 0,
+      "samples": 66150
+    },
+    {
+      "case": "pitch-114",
+      "peak": 2600,
+      "rms": 1649.544,
+      "dc": -0.096,
+      "maxJump": 2232,
+      "clipped": 0,
+      "samples": 66150
+    },
+    {
+      "case": "pitch-120",
+      "peak": 2397,
+      "rms": 1381.608,
+      "dc": 0.157,
+      "maxJump": 2716,
+      "clipped": 0,
+      "samples": 66150
+    },
+    {
+      "case": "pitch-127",
+      "peak": 2397,
+      "rms": 1381.608,
+      "dc": 0.157,
+      "maxJump": 2716,
+      "clipped": 0,
+      "samples": 66150
+    },
+    {
+      "case": "pitch-midred-111",
+      "peak": 1355,
+      "rms": 883.622,
+      "dc": -0.385,
+      "maxJump": 975,
+      "clipped": 0,
+      "samples": 66150
+    },
+    {
+      "case": "pitch-midred-114",
+      "peak": 1300,
+      "rms": 824.251,
+      "dc": -0.043,
+      "maxJump": 1116,
+      "clipped": 0,
+      "samples": 66150
+    },
+    {
+      "case": "pitch-midred-120",
+      "peak": 1215,
+      "rms": 690.335,
+      "dc": 0.684,
+      "maxJump": 1357,
+      "clipped": 0,
+      "samples": 66150
+    },
+    {
+      "case": "pitch-midred-127",
+      "peak": 1215,
+      "rms": 690.335,
+      "dc": 0.684,
+      "maxJump": 1357,
+      "clipped": 0,
+      "samples": 66150
+    },
+    {
+      "case": "six-note-unison",
+      "peak": 30395,
+      "rms": 11017.006,
+      "dc": -0.447,
+      "maxJump": 1696,
+      "clipped": 0,
+      "samples": 132300
+    },
+    {
+      "case": "continuous-knob-ramp",
+      "peak": 17048,
+      "rms": 2889.406,
+      "dc": -1.192,
+      "maxJump": 1119,
+      "clipped": 0,
+      "samples": 529200
+    }
+  ]
+}

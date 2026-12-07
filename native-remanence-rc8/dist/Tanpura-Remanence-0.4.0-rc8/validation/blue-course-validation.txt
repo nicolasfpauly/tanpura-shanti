@@ -1,0 +1,16 @@
+RC8 equals RC7 bit for bit at complementary blue and white values; 5 blue positions x 1/4/6 voices; other controls identical.
+0 1 48e427e5
+0 4 cdcbbe5b
+0 6 2d53a775
+8192 1 369992af
+8192 4 267f6818
+8192 6 0685232a
+16384 1 b54214a6
+16384 4 a56915fe
+16384 6 82a502fb
+24576 1 f71457fd
+24576 4 ca46ff22
+24576 6 4ef9bff6
+32767 1 310514f4
+32767 4 7ce12262
+32767 6 d0123188

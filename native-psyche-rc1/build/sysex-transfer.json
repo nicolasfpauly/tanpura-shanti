@@ -1,0 +1,72 @@
+{
+  "version": "0.3.0-rc1",
+  "state": "user-reported-working-verification-pending",
+  "before": {
+    "caps": 255,
+    "inventory": {
+      "header": "kennel-inventory 1\tcore 01e00000 000a28f0 9545985d\tpresets 00380 cap 01024\tmemory arena 005b8c14 005cc000 decl 00000000 00100000 cold 0008c780 00280000",
+      "tanpura": [
+        "synth\ttanpura\tknl\tplugins/tanpura.knl\t0.2.0-rc3\tNFP\t199804\tb5d8df25\tloaded\t\t"
+      ]
+    },
+    "presets": [
+      "tanpura\tabysse\tp",
+      "tanpura\tadsr court\tp",
+      "tanpura\tadsr long\tp",
+      "tanpura\taere\tp",
+      "tanpura\tfurie\tp",
+      "tanpura\tnaturel\tp",
+      "tanpura\tornements\tp",
+      "tanpura\trotation\tp",
+      "tanpura\tnet\tp",
+      "tanpura\tnuage\tp",
+      "tanpura\ttanpura\tp"
+    ],
+    "coreCRC": "9545985d"
+  },
+  "firmwareSent": false,
+  "files": [
+    {
+      "path": "plugins/tanpura.knl",
+      "bytes": 87516,
+      "crc32": "de9c661b",
+      "sha256": "27e73d3a3bd4ba8057f471701062218c922d8be8946e1fd014b9c888c73e82f1",
+      "deviceCRCVerified": true,
+      "seconds": 11.4
+    },
+    {
+      "path": "presets/synth/tanpura/net.aif",
+      "bytes": 422,
+      "crc32": "a0e9fb18",
+      "sha256": "ab34b8f4e2702ffc44bdfe8f9b9ada53fb8165eada56049474191f1dacca44c9",
+      "deviceCRCVerified": true,
+      "seconds": 0.1
+    },
+    {
+      "path": "presets/synth/tanpura/tanpura.aif",
+      "bytes": 442,
+      "crc32": "8763fd44",
+      "sha256": "64eba3fd4562dfe7342481be7decd4e31e5e50ab1c717361e3b811a699962504",
+      "deviceCRCVerified": true,
+      "seconds": 0.1
+    },
+    {
+      "path": "presets/synth/tanpura/nuage.aif",
+      "bytes": 442,
+      "crc32": "9a38411b",
+      "sha256": "e560dd5825189b9dcf5038cfdb588ffac3a09a6c7f9ed5fdd23d1421715c7f87",
+      "deviceCRCVerified": true,
+      "seconds": 0.1
+    },
+    {
+      "path": "presets/synth/tanpura/psyche.aif",
+      "bytes": 442,
+      "crc32": "cd1d41c1",
+      "sha256": "906c78311589330f82063f91edb2c3743451258c2124685edf39bd85126a2787",
+      "deviceCRCVerified": true,
+      "seconds": 0.1
+    }
+  ],
+  "userRecovery": "Restarted without USB; user reports everything working",
+  "rollbackPerformed": false
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "controls": [
+      16384,
+      16384,
+      16384,
+      16384
+    ],
+    "relative_rms_difference": 0.0,
+    "max_sample_difference": 0,
+    "rc1_vs_rc3_held_equal": true
+  },
+  {
+    "controls": [
+      4000,
+      1600,
+      2400,
+      16384
+    ],
+    "relative_rms_difference": 0.0,
+    "max_sample_difference": 0,
+    "rc1_vs_rc3_held_equal": true
+  },
+  {
+    "controls": [
+      32767,
+      32767,
+      31000,
+      16384
+    ],
+    "relative_rms_difference": 0.0,
+    "max_sample_difference": 0,
+    "rc1_vs_rc3_held_equal": true
+  }
+]

@@ -1,0 +1,13 @@
+2032 components, complete circuits, fixed 16 px lattice; max core ink 5800
+201 green positions with dense frame and satellites: valid
+panel 320: animated moire, red palette, 194 background grains, 197.8 host us/frame; fixed dots, no stray rows
+panel 376: animated moire, red palette, 194 background grains, 198.3 host us/frame; fixed dots, no stray rows
+panel 400: animated moire, red palette, 194 background grains, 199.7 host us/frame; fixed dots, no stray rows
+optical field returns to rest; record frames skip drawing
+audio -1 voices 1 peak 5817 rms 457.7 hostSeconds 0.050
+audio 0 voices 1 peak 4946 rms 533.1 hostSeconds 0.051
+audio 1 voices 1 peak 1463 rms 562.9 hostSeconds 0.059
+audio -1 voices 6 peak 18324 rms 1067.7 hostSeconds 0.301
+audio 0 voices 6 peak 14653 rms 1165.9 hostSeconds 0.301
+audio 1 voices 6 peak 6894 rms 1503.6 hostSeconds 0.350
+four independent audio controls and six voices: sanitizer checks passed

@@ -1,0 +1,117 @@
+{
+  "dsp_sha256": "139374dc3ef46a277660fecddabf887c2b0153c614fc39187277c70640cd0d36",
+  "source_matches_current": true,
+  "case_count": 14,
+  "voice_counts": [
+    1,
+    6
+  ],
+  "warm_worst": 302061,
+  "cold_worst": 387015,
+  "baseline_warm_worst": 299950,
+  "baseline_cold_worst": 377335,
+  "dry_centre": {
+    "case": "dry-centre",
+    "knobs": [
+      16384,
+      16384,
+      16384,
+      0
+    ],
+    "notes": [
+      48,
+      51,
+      55,
+      58,
+      62,
+      65
+    ],
+    "voices": 6,
+    "note_on_cycles": 610,
+    "cold_render_cycles": 284569,
+    "warm_mean_cycles": 218500,
+    "warm_max_cycles": 220886,
+    "retrigger_note_on_cycles": 603,
+    "retrigger_render_cycles": 284292,
+    "warm_audio_budget_percent": 38.05
+  },
+  "chorus_A": {
+    "case": "chorus-A",
+    "knobs": [
+      32767,
+      32767,
+      0,
+      32767
+    ],
+    "notes": [
+      48,
+      51,
+      55,
+      58,
+      62,
+      65
+    ],
+    "voices": 6,
+    "note_on_cycles": 610,
+    "cold_render_cycles": 364129,
+    "warm_mean_cycles": 301295,
+    "warm_max_cycles": 301774,
+    "retrigger_note_on_cycles": 603,
+    "retrigger_render_cycles": 363852,
+    "warm_audio_budget_percent": 51.99
+  },
+  "guard_cases": [
+    {
+      "case": "alias-guard-boundary",
+      "knobs": [
+        32767,
+        32767,
+        0,
+        32767
+      ],
+      "notes": [
+        108,
+        109,
+        110,
+        111,
+        112,
+        113
+      ],
+      "voices": 6,
+      "note_on_cycles": 610,
+      "cold_render_cycles": 274432,
+      "warm_mean_cycles": 244056,
+      "warm_max_cycles": 245432,
+      "retrigger_note_on_cycles": 603,
+      "retrigger_render_cycles": 274155,
+      "warm_audio_budget_percent": 42.28
+    },
+    {
+      "case": "alias-guard-highest",
+      "knobs": [
+        32767,
+        32767,
+        32767,
+        32767
+      ],
+      "notes": [
+        122,
+        123,
+        124,
+        125,
+        126,
+        127
+      ],
+      "voices": 6,
+      "note_on_cycles": 610,
+      "cold_render_cycles": 225649,
+      "warm_mean_cycles": 197193,
+      "warm_max_cycles": 197305,
+      "retrigger_note_on_cycles": 603,
+      "retrigger_render_cycles": 225372,
+      "warm_audio_budget_percent": 33.99
+    }
+  ],
+  "warm_worst_ratio": 1.00703783963994,
+  "cold_worst_ratio": 1.0256535969364093
+}

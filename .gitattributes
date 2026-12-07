@@ -1,0 +1,11 @@
+*.knl binary
+*.aif binary
+*.wav binary
+*.mp3 binary
+*.mp4 binary
+*.webm binary
+*.wasm binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.zip binary

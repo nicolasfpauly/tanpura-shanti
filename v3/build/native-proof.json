@@ -1,0 +1,19 @@
+{
+  "sourceNand": "/Users/nicolasfranckpauly/Documents/Creative Lab/Teenage Engineering/OP-1/Emulation/OP-1 - Firmware 246/nand_246.bin",
+  "privateCopy": "/private/tmp/kolam-native-proof/nand_kolam.bin",
+  "targetScreen": "dsynth.svg",
+  "originalSize": 43767,
+  "replacementSize": 43017,
+  "proofSvgSha256": "e141a4a7f27bf6668b78a828cc3f4fcd2a9b885ef9f00b45d09baec48c8d7eb5",
+  "mode": "snapshot; no writes saved",
+  "scope": "native static screen proof only; not a Hundekraft plugin or audio check",
+  "dataEcc": "Blackfin 11-bit parity pair per 256 bytes; verified against original OOB, recomputed for modified pages",
+  "svgBytes": 4514,
+  "audioIdenticalToV2": true,
+  "nativeStatus": "PASS: native R246 SVG rendered on synth slot s5 (dsynth), captured and visually inspected",
+  "capture": "native-kolam-full.png",
+  "sourceCapture": "native-slot5.ppm",
+  "sourceLog": "native-slots.log",
+  "animatedPreview": "PASS: 4 actual AudioWorklet plucks settle at exactly one whole prepared arc length",
+  "mutations": "disabled"
+}

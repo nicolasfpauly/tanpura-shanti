@@ -1,0 +1,10 @@
+{
+  controls: 4,
+  noShift: true,
+  redFamilyOnly: true,
+  matrix12x7: true,
+  maxMatrix: '20x10',
+  avoidedCrossings: 0,
+  localMotion: true,
+  errors: []
+}

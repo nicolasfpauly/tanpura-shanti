@@ -1,0 +1,37 @@
+{
+  "scope": "Offline sonic studies, not native OP-1 builds or calibrated physical replicas.",
+  "sample_rate": 44100,
+  "channels": 1,
+  "duration_seconds": 38,
+  "sections": [
+    {
+      "value": -100,
+      "start": 0,
+      "end": 10
+    },
+    {
+      "value": 0,
+      "start": 11,
+      "end": 21
+    },
+    {
+      "value": 100,
+      "start": 22,
+      "end": 38
+    }
+  ],
+  "notes_midi": [
+    55,
+    60,
+    60,
+    48
+  ],
+  "note_onsets_seconds": [
+    0,
+    0.9,
+    1.8,
+    2.7
+  ],
+  "normalization": "Same reference RMS over first 6.5s per section; final tails preserved.",
+  "centre": "Exactly identical PCM at zero in all three studies."
+}

@@ -1,0 +1,135 @@
+{
+  "nativeDSP": true,
+  "hardwarePlayback": false,
+  "sourceSHA256": "139374dc3ef46a277660fecddabf887c2b0153c614fc39187277c70640cd0d36",
+  "studies": [
+    {
+      "name": "Cordes du matin",
+      "file": "build/native-audio/cordes-du-matin.wav",
+      "knobs": [
+        16384,
+        9011,
+        0,
+        0
+      ],
+      "seconds": 25,
+      "attack": 0.009,
+      "release": 4,
+      "sha256": "02675983aa562947fdf12c054a87e9231ffa6ce4788b240c68e312bfbbbc94d6",
+      "metrics": "/Users/nicolasfranckpauly/.codex/visualizations/2026/12/04/01a24086-2756-7313-ace8-6aa0c67b0ea2/Tanpura/native-shanti-rc1/build/native-audio/cordes-du-matin.wav peak=4590 rms=592.942 dc=-0.756 maxjump=401 clipped=0 samples=1102500",
+      "note": "Actual native DSP, explicit host T2, mono dry; full-red articulation follows native control mapping."
+    },
+    {
+      "name": "Harmonium de nuit",
+      "file": "build/native-audio/harmonium-de-nuit.wav",
+      "knobs": [
+        16384,
+        23756,
+        5734,
+        13926
+      ],
+      "seconds": 29,
+      "attack": 0.45,
+      "release": 7,
+      "sha256": "aaacbbb40b8c5446c07400a391d5b23cd48729c8ffb9a3a1c38674505124a614",
+      "metrics": "/Users/nicolasfranckpauly/.codex/visualizations/2026/12/04/01a24086-2756-7313-ace8-6aa0c67b0ea2/Tanpura/native-shanti-rc1/build/native-audio/harmonium-de-nuit.wav peak=3437 rms=629.494 dc=0.117 maxjump=269 clipped=0 samples=1278900",
+      "note": "Actual native DSP, explicit host T2, mono dry; full-red articulation follows native control mapping."
+    },
+    {
+      "name": "Cordes de velours",
+      "file": "build/native-audio/cordes-de-velours.wav",
+      "knobs": [
+        26214,
+        27033,
+        9830,
+        17203
+      ],
+      "seconds": 29,
+      "attack": 0.22,
+      "release": 7,
+      "sha256": "51cef933b60fd559110cbcb01a8c930397de979bdfbb13a62b92784faa086ae8",
+      "metrics": "/Users/nicolasfranckpauly/.codex/visualizations/2026/12/04/01a24086-2756-7313-ace8-6aa0c67b0ea2/Tanpura/native-shanti-rc1/build/native-audio/cordes-de-velours.wav peak=5167 rms=1223.661 dc=0.168 maxjump=361 clipped=0 samples=1278900",
+      "note": "Actual native DSP, explicit host T2, mono dry; full-red articulation follows native control mapping."
+    },
+    {
+      "name": "A \u2014 Lumiere",
+      "file": "build/native-audio/a-lumiere.wav",
+      "knobs": [
+        22118,
+        22118,
+        0,
+        22937
+      ],
+      "seconds": 29,
+      "attack": 0.85,
+      "release": 7,
+      "sha256": "de40562f0281061dd9715a057e0bf19e92250ef9fa1ffca7163902c89262a18d",
+      "metrics": "/Users/nicolasfranckpauly/.codex/visualizations/2026/12/04/01a24086-2756-7313-ace8-6aa0c67b0ea2/Tanpura/native-shanti-rc1/build/native-audio/a-lumiere.wav peak=6004 rms=937.593 dc=0.020 maxjump=620 clipped=0 samples=1278900",
+      "note": "Actual native DSP, explicit host T2, mono dry; full-red articulation follows native control mapping."
+    },
+    {
+      "name": "AU \u2014 Suspension",
+      "file": "build/native-audio/au-suspension.wav",
+      "knobs": [
+        23756,
+        27033,
+        16384,
+        22937
+      ],
+      "seconds": 29,
+      "attack": 1.1,
+      "release": 7,
+      "sha256": "9dc51aae2ad89f371239cef752141d993f91e8044530bf42621975c7ef3eaa90",
+      "metrics": "/Users/nicolasfranckpauly/.codex/visualizations/2026/12/04/01a24086-2756-7313-ace8-6aa0c67b0ea2/Tanpura/native-shanti-rc1/build/native-audio/au-suspension.wav peak=10145 rms=1934.160 dc=-0.100 maxjump=634 clipped=0 samples=1278900",
+      "note": "Actual native DSP, explicit host T2, mono dry; full-red articulation follows native control mapping."
+    },
+    {
+      "name": "MM \u2014 Bourdon",
+      "file": "build/native-audio/mm-bourdon.wav",
+      "knobs": [
+        18022,
+        28671,
+        32767,
+        22937
+      ],
+      "seconds": 29,
+      "attack": 1.2,
+      "release": 7,
+      "sha256": "987ecd0617c978dd26c0448a9777e8f439700335735332181b9aa536965c403e",
+      "metrics": "/Users/nicolasfranckpauly/.codex/visualizations/2026/12/04/01a24086-2756-7313-ace8-6aa0c67b0ea2/Tanpura/native-shanti-rc1/build/native-audio/mm-bourdon.wav peak=8010 rms=2012.585 dc=-0.107 maxjump=295 clipped=0 samples=1278900",
+      "note": "Actual native DSP, explicit host T2, mono dry; full-red articulation follows native control mapping."
+    },
+    {
+      "name": "AUM \u2014 Une respiration",
+      "file": "build/native-audio/aum-lent.wav",
+      "knobs": [
+        22937,
+        22118,
+        0,
+        32767
+      ],
+      "seconds": 30,
+      "attack": 0.55,
+      "release": 7.5,
+      "sha256": "e3e5d9b3a07556c6c288d2985d1fd53a159c43a401ff3f2618b9fd9c616c22f3",
+      "metrics": "/Users/nicolasfranckpauly/.codex/visualizations/2026/12/04/01a24086-2756-7313-ace8-6aa0c67b0ea2/Tanpura/native-shanti-rc1/build/native-audio/aum-lent.wav peak=7948 rms=2083.544 dc=0.007 maxjump=486 clipped=0 samples=1323000",
+      "note": "Actual native DSP, explicit host T2, mono dry; full-red articulation follows native control mapping."
+    },
+    {
+      "name": "Shanti \u2014 Cinq cordes chantantes",
+      "file": "build/native-audio/shanti-polyphonique.wav",
+      "knobs": [
+        27852,
+        28671,
+        0,
+        32767
+      ],
+      "seconds": 36,
+      "attack": 0.65,
+      "release": 8,
+      "sha256": "cb5cf2fdc5ec68fa2682510bd7fed98d04c05b738262f7b5c9eb348524007b55",
+      "metrics": "/Users/nicolasfranckpauly/.codex/visualizations/2026/12/04/01a24086-2756-7313-ace8-6aa0c67b0ea2/Tanpura/native-shanti-rc1/build/native-audio/shanti-polyphonique.wav peak=12641 rms=2214.485 dc=-0.016 maxjump=731 clipped=0 samples=1587600",
+      "note": "Actual native DSP, explicit host T2, mono dry; full-red articulation follows native control mapping."
+    }
+  ]
+}

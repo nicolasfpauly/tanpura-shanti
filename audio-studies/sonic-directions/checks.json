@@ -1,0 +1,63 @@
+{
+  "cordes-sympathiques": [
+    {
+      "position": "-100",
+      "rms_db": -22.34,
+      "peak_db": -4.42,
+      "dc": 2e-07
+    },
+    {
+      "position": "0",
+      "rms_db": -22.32,
+      "peak_db": -5.23,
+      "dc": -6.4e-06
+    },
+    {
+      "position": "+100",
+      "rms_db": -24.21,
+      "peak_db": -10.71,
+      "dc": -4.24e-05
+    }
+  ],
+  "metamorphose-modale": [
+    {
+      "position": "-100",
+      "rms_db": -22.34,
+      "peak_db": -6.16,
+      "dc": -2e-07
+    },
+    {
+      "position": "0",
+      "rms_db": -22.32,
+      "peak_db": -5.23,
+      "dc": -6.4e-06
+    },
+    {
+      "position": "+100",
+      "rms_db": -23.19,
+      "peak_db": -8.58,
+      "dc": -0.0
+    }
+  ],
+  "nuage-harmonique": [
+    {
+      "position": "-100",
+      "rms_db": -22.34,
+      "peak_db": -6.16,
+      "dc": -2e-07
+    },
+    {
+      "position": "0",
+      "rms_db": -22.32,
+      "peak_db": -5.23,
+      "dc": -6.4e-06
+    },
+    {
+      "position": "+100",
+      "rms_db": -22.54,
+      "peak_db": -9.57,
+      "dc": -1e-07
+    }
+  ],
+  "common_centre_pcm_identical": true
+}

@@ -1,0 +1,13 @@
+{
+  "moods": 3,
+  "animated": true,
+  "geometryUnchanged": true,
+  "fixedDots": true,
+  "audioUntouchedByModeButtons": true,
+  "silentChordDemo": true,
+  "smoothRelease": true,
+  "voices": 6,
+  "grainBudget": 160,
+  "mobileFits": true,
+  "errors": []
+}

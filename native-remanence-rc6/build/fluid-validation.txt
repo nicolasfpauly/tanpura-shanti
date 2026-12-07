@@ -1,0 +1,24 @@
+177 source shapes preserved; max quantised coverage difference 8/255
+20955 combinations: white selects drawing, green selects space/frame/satellites
+11880 native caches bounded; largest 11910/16384 writes
+panel 320, red 0: white centre/green frame/blue x2, smoke 0 native pixels, 0 packed stores; history retained
+panel 320, red 1: white centre/green frame/blue x2, smoke 15700 native pixels, 7850 packed stores; history retained
+panel 320, red 2: white centre/green frame/blue x2, smoke 17876 native pixels, 8938 packed stores; history retained
+panel 376, red 0: white centre/green frame/blue x2, smoke 0 native pixels, 0 packed stores; history retained
+panel 376, red 1: white centre/green frame/blue x2, smoke 22714 native pixels, 8746 packed stores; history retained
+panel 376, red 2: white centre/green frame/blue x2, smoke 25919 native pixels, 9216 packed stores; history retained
+panel 400, red 0: white centre/green frame/blue x2, smoke 0 native pixels, 0 packed stores; history retained
+panel 400, red 1: white centre/green frame/blue x2, smoke 25230 native pixels, 9955 packed stores; history retained
+panel 400, red 2: white centre/green frame/blue x2, smoke 28708 native pixels, 10528 packed stores; history retained
+6-note smoke: max 44202 native writes, 15281 paired stores, 163.1 host us/frame, capped continuous fill (no particles)
+Continuous red cells, bounded native writes, record skip and one-step resume: passed
+audio -1 voices 1 peak 2616 rms 1364.4 hostSeconds 0.051
+audio 0 voices 1 peak 9899 rms 931.3 hostSeconds 0.045
+audio 1 voices 1 peak 11452 rms 924.3 hostSeconds 0.045
+audio -1 voices 6 peak 10449 rms 2718.3 hostSeconds 0.223
+audio 0 voices 6 peak 18815 rms 1692.7 hostSeconds 0.201
+audio 1 voices 6 peak 24277 rms 1543.7 hostSeconds 0.199
+staggered 4-string mixed chord: each note retriggers only its voice, all voices ring, peak 15121, no clipped bus samples
+staggered 6-string mixed chord: each note retriggers only its voice, all voices ring, peak 15121, no clipped bus samples
+staggered 6-string octave chord: each note retriggers only its voice, all voices ring, peak 13316, no clipped bus samples
+Native smoke and swapped visual controls: passed

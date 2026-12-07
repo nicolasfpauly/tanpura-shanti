@@ -1,0 +1,13 @@
+family 0: grid 20x10, ink [5,6]..[314,149], coverage 96.6% x 91.7%
+family 1: grid 20x10, ink [5,6]..[314,149], coverage 96.6% x 91.7%
+family 2: grid 20x10, ink [5,6]..[314,149], coverage 96.6% x 91.7%
+blue sweep, family 0 matrix word 0: 17/33 topology changes, plus continuous curve variation
+blue sweep, family 0 matrix word 16383: 17/33 topology changes, plus continuous curve variation
+blue sweep, family 0 matrix word 32766: 17/33 topology changes, plus continuous curve variation
+blue sweep, family 1 matrix word 0: 17/33 topology changes, plus continuous curve variation
+blue sweep, family 1 matrix word 16383: 17/33 topology changes, plus continuous curve variation
+blue sweep, family 1 matrix word 32766: 17/33 topology changes, plus continuous curve variation
+blue sweep, family 2 matrix word 0: 17/33 topology changes, plus continuous curve variation
+blue sweep, family 2 matrix word 16383: 17/33 topology changes, plus continuous curve variation
+blue sweep, family 2 matrix word 32766: 17/33 topology changes, plus continuous curve variation
+90 native-renderer motion frames saved.

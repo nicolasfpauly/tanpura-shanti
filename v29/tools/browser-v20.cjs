@@ -1,0 +1,10 @@
+const {chromium}=require('playwright'),assert=require('assert');
+(async()=>{const b=await chromium.launch({executablePath:'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',headless:true});try{
+ const p=await b.newPage({viewport:{width:780,height:1250}}),errors=[];p.on('pageerror',e=>errors.push(e.message));await p.goto('file:///private/tmp/tanpura-v20-preview.html');const f=p.frameLocator('iframe'),r=f.locator('#tanpura-kolam-v20');await f.locator('[data-valid=true]').waitFor();assert.equal(await f.locator('.controls input').count(),4);
+ await p.screenshot({path:'build/square-sides-v20.png'});
+ const before=JSON.parse(await r.getAttribute('data-geometry'));await f.getByLabel('Corps',{exact:true}).fill('-75');await p.waitForTimeout(600);assert.equal(await r.getAttribute('data-valid'),'true');assert.deepEqual(JSON.parse(await r.getAttribute('data-geometry')),before);
+ await f.getByLabel('Corps',{exact:true}).fill('0');await f.getByRole('button',{name:'Losange + côtés',exact:true}).click();await p.waitForTimeout(600);assert.equal(await r.getAttribute('data-valid'),'true');assert(JSON.parse(await r.getAttribute('data-geometry')).angle>0);await p.screenshot({path:'build/diamond-sides-v20.png'});
+ await f.getByRole('button',{name:'Carré seul',exact:true}).click();await f.getByLabel('Pincement',{exact:true}).fill('100');await p.waitForTimeout(600);assert((await f.locator('.stats').innerText()).includes('10 × 10'));assert.equal(await r.getAttribute('data-valid'),'true');
+ for(const red of [-100,0,100]){await f.getByLabel('Kolam',{exact:true}).fill(String(red));await f.getByRole('button',{name:'Carré + côtés',exact:true}).click();await p.waitForTimeout(600);assert.equal(await r.getAttribute('data-valid'),'true');}
+ await p.setViewportSize({width:340,height:1600});await p.screenshot({path:'build/mobile-v20.png'});assert.equal(await r.evaluate(e=>e.scrollWidth>e.clientWidth),false);assert.deepEqual(errors,[]);console.log({controls:4,layouts:3,stableFraming:true,maxMatrix:'10x10',mobileFits:true,errors});
+ }finally{await b.close();}})().catch(e=>{console.error(e);process.exit(1);});

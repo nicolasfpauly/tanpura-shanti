@@ -1,0 +1,13 @@
+{
+  "shapes": 59,
+  "nineByNineDistinct": 22,
+  "tiles": 61,
+  "tileMapBytes": 24792,
+  "staticPixels": 1653,
+  "redPixels": 509,
+  "fixedGrid": 9,
+  "pitch": 16,
+  "grainMaximum": 45,
+  "figma": "16:9460",
+  "audioSourceSha256": "af2c3898b97131c3af5651c4269a8657eb2739eca75bccddb77a94e74c1a3b32"
+}

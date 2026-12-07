@@ -1,0 +1,1 @@
+Native host renderer, sanitizer, fixed-point DSP and official loader checked. Full firmware emulator and physical FPS not validated for 0.3.0-rc1.

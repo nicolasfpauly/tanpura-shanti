@@ -1,0 +1,31 @@
+{
+  "errors": [],
+  "snapshots": [
+    {
+      "plucks": 1,
+      "distance": 647.7536125,
+      "target": 647.7536125,
+      "length": 2591.01445
+    },
+    {
+      "plucks": 2,
+      "distance": 1295.507225,
+      "target": 1295.507225,
+      "length": 2591.01445
+    },
+    {
+      "plucks": 3,
+      "distance": 1882.669185551225,
+      "target": 1943.2608375,
+      "length": 2591.01445
+    },
+    {
+      "plucks": 4,
+      "distance": 2538.9220795463025,
+      "target": 2591.01445,
+      "length": 2591.01445
+    }
+  ],
+  "browserLength": 2591.28173828125,
+  "lengthError": 0.2672882812498756
+}

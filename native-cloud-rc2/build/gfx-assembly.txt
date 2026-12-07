@@ -1,0 +1,3506 @@
+
+build/objects/kolam.o:     file format elf32-bfin
+
+
+Disassembly of section .text:
+
+00000000 <_sift>:
+       0:	01 32       	P0 = R1;
+       2:	eb 05       	[--SP] = (R7:5, P5:3);
+       4:	4f 01       	[--SP] = FP;
+       6:	38 32       	FP = R0;
+       8:	01 30       	R0 = R1;
+       a:	40 5a       	P1 = P0 << 0x1;
+       c:	09 6c       	P1 += 0x1;		/* (  1) */
+       e:	49 30       	R1 = P1;
+      10:	0a 09       	CC = R2 <= R1;
+      12:	1a 30       	R3 = R2;
+      14:	46 18       	IF CC JUMP 0xa0 <_sift+0xa0>;
+      16:	08 34       	I1 = R0;
+      18:	67 34       	M0 = FP;
+      1a:	4b e1 00 00 	P3.H = 0x0;		/* (  0)	P3=0x0 <_sift> */
+			1c: R_BFIN_HUIMM16	.bss+0x7798
+      1e:	0b e1 98 77 	P3.L = 0x7798;		/* (30616)	P3=0x7798 <_grain_index> */
+			20: R_BFIN_LUIMM16	.bss+0x7798
+      22:	50 e1 00 00 	I0.H = 0x0;		/* (  0)	I0=0x0 <_sift>(  0) */
+			24: R_BFIN_HUIMM16	.bss+0xb918
+      26:	61 9e       	I1 += M0;
+      28:	91 32       	P2 = I1;
+      2a:	13 5c       	P0 = P3 + (P2 << 0x1);
+      2c:	47 95       	R7 = W[P0] (X);
+      2e:	f9 42       	R1 = R7.L (Z);
+      30:	01 32       	P0 = R1;
+      32:	10 e1 18 b9 	I0.L = 0xb918;		/* (-18152)	I0=0xb918 <_arcs>(47384) */
+			34: R_BFIN_LUIMM16	.bss+0xb918
+      36:	90 32       	P2 = I0;
+      38:	02 5c       	P0 = P2 + (P0 << 0x1);
+      3a:	06 95       	R6 = W[P0] (Z);
+      3c:	21 20       	JUMP.S 0x7e <_sift+0x7e>;
+      3e:	23 5d       	P4 = P3 + (P4 << 0x1);
+      40:	65 a4       	R5 = W[P4 + 0x2] (Z);
+      42:	05 32       	P0 = R5;
+      44:	c9 42       	R1 = R1.L (Z);
+      46:	05 5c       	P0 = P5 + (P0 << 0x1);
+      48:	05 95       	R5 = W[P0] (Z);
+      4a:	0d 0a       	CC = R5 <= R1 (IU);
+      4c:	2d 1c       	IF CC JUMP 0xa6 <_sift+0xa6> (BP);
+      4e:	10 32       	P2 = R0;
+      50:	ba 45       	P2 = (P2 + FP) << 0x1;
+      52:	53 5a       	P1 = P3 + P2;
+      54:	4a 95       	R2 = W[P1] (X);
+      56:	d1 42       	R1 = R2.L (Z);
+      58:	09 32       	P1 = R1;
+      5a:	4d 5c       	P1 = P5 + (P1 << 0x1);
+      5c:	09 95       	R1 = W[P1] (Z);
+      5e:	8e 09       	CC = R6 < R1 (IU);
+      60:	20 10       	IF !CC JUMP 0xa0 <_sift+0xa0>;
+      62:	81 32       	P0 = I1;
+      64:	93 5a       	P2 = P3 + P2;
+      66:	43 5d       	P5 = P3 + (P0 << 0x1);
+      68:	2a 97       	W[P5] = R2;
+      6a:	17 97       	W[P2] = R7;
+      6c:	10 32       	P2 = R0;
+      6e:	52 5a       	P1 = P2 << 0x1;
+      70:	09 6c       	P1 += 0x1;		/* (  1) */
+      72:	49 30       	R1 = P1;
+      74:	99 08       	CC = R1 < R3;
+      76:	15 10       	IF !CC JUMP 0xa0 <_sift+0xa0>;
+      78:	08 34       	I1 = R0;
+      7a:	67 34       	M0 = FP;
+      7c:	61 9e       	I1 += M0;
+      7e:	0f 5b       	P4 = FP + P1;
+      80:	a4 5a       	P2 = P4 << 0x1;
+      82:	13 5a       	P0 = P3 + P2;
+      84:	42 95       	R2 = W[P0] (X);
+      86:	d1 42       	R1 = R2.L (Z);
+      88:	01 32       	P0 = R1;
+      8a:	08 64       	R0 += 0x1;		/* (  1) */
+      8c:	08 4f       	R0 <<= 0x1;
+      8e:	a8 32       	P5 = I0;
+      90:	98 08       	CC = R0 < R3;
+      92:	05 5c       	P0 = P5 + (P0 << 0x1);
+      94:	41 95       	R1 = W[P0] (X);
+      96:	d4 1f       	IF CC JUMP 0x3e <_sift+0x3e> (BP);
+      98:	c9 42       	R1 = R1.L (Z);
+      9a:	8e 09       	CC = R6 < R1 (IU);
+      9c:	41 30       	R0 = P1;
+      9e:	e2 1f       	IF CC JUMP 0x62 <_sift+0x62> (BP);
+      a0:	77 90       	FP = [SP++];
+      a2:	ab 05       	(R7:5, P5:3) = [SP++];
+      a4:	10 00       	RTS;
+      a6:	41 30       	R0 = P1;
+      a8:	db 2f       	JUMP.S 0x5e <_sift+0x5e>;
+	...
+
+000000ac <_index_grains>:
+      ac:	e3 05       	[--SP] = (R7:4, P5:3);
+      ae:	4a e1 00 00 	P2.H = 0x0;		/* (  0)	P2=0x0 <_sift> */
+			b0: R_BFIN_HUIMM16	.bss+0x18
+      b2:	00 e8 65 00 	LINK 0x194;		/* (404) */
+      b6:	0a e1 18 00 	P2.L = 0x18;		/* ( 24)	P2=0x18 */
+			b8: R_BFIN_LUIMM16	.bss+0x18
+      ba:	16 91       	R6 = [P2];
+      bc:	86 0c       	CC = R6 < 0x0;
+      be:	0d 18       	IF CC JUMP 0xd8 <_index_grains+0x2c>;
+      c0:	06 30       	R0 = R6;
+      c2:	f8 4c       	BITCLR (R0, 0x1f);		/* bit 31 */
+      c4:	10 32       	P2 = R0;
+      c6:	49 e1 00 00 	P1.H = 0x0;		/* (  0)	P1=0x0 <_sift> */
+			c8: R_BFIN_HUIMM16	.bss+0x7616
+      ca:	09 e1 16 76 	P1.L = 0x7616;		/* (30230)	P1=0x7616 <_path_begin> */
+			cc: R_BFIN_LUIMM16	.bss+0x7616
+      ce:	01 60       	R1 = 0x0 (X);		/*		R1=0x0(  0) */
+      d0:	0a 6c       	P2 += 0x1;		/* (  1) */
+      d2:	b2 e0 02 20 	LSETUP(0xd6 <_index_grains+0x2a>, 0xd6 <_index_grains+0x2a>) LC1 = P2;
+      d6:	09 96       	W[P1++] = R1;
+      d8:	45 e1 04 00 	R5.H = 0x4;		/* (  4)	R5=0x40000(262144) */
+			da: R_BFIN_HUIMM16	.bss+0x4a118
+      dc:	05 e1 18 a1 	R5.L = 0xa118;		/* (-24296)	R5=0x4a118 <_base>(303384) */
+			de: R_BFIN_LUIMM16	.bss+0x4a118
+      e0:	4d e1 02 00 	P5.H = 0x2;		/* (  2)	P5=0x20000 */
+			e2: R_BFIN_HUIMM16	.bss+0x24918
+      e4:	80 e1 00 c8 	R0 = 0xc800 (Z);		/*		R0=0xc800(51200) */
+      e8:	42 e1 00 00 	R2.H = 0x0;		/* (  0)	R2=0x0 <_sift>(  0) */
+			ea: R_BFIN_HUIMM16	.bss+0xb918
+      ec:	0d e1 18 49 	P5.L = 0x4918;		/* (18712)	P5=0x24918 <_owner> */
+			ee: R_BFIN_LUIMM16	.bss+0x24918
+      f0:	05 50       	R0 = R5 + R0;
+      f2:	02 e1 18 b9 	R2.L = 0xb918;		/* (-18152)	R2=0xb918 <_arcs>(47384) */
+			f4: R_BFIN_LUIMM16	.bss+0xb918
+      f6:	18 32       	P3 = R0;
+      f8:	65 32       	P4 = P5;
+      fa:	3d 32       	FP = R5;
+      fc:	04 60       	R4 = 0x0 (X);		/*		R4=0x0(  0) */
+      fe:	29 20       	JUMP.S 0x150 <_index_grains+0xa4>;
+     100:	0c 64       	R4 += 0x1;		/* (  1) */
+     102:	20 e1 00 20 	R0 = 0x2000 (X);		/*		R0=0x2000(8192) */
+     106:	04 0a       	CC = R4 <= R0 (IU);
+     108:	2a 10       	IF !CC JUMP 0x15c <_index_grains+0xb0>;
+     10a:	00 00       	NOP;
+     10c:	02 32       	P0 = R2;
+     10e:	0f 32       	P1 = R7;
+     110:	00 95       	R0 = W[P0] (Z);
+     112:	48 e1 00 00 	P0.H = 0x0;		/* (  0)	P0=0x0 <_sift> */
+			114: R_BFIN_HUIMM16	.bss+0xb798
+     116:	08 e1 98 b7 	P0.L = 0xb798;		/* (-18536)	P0=0xb798 <_lengths> */
+			118: R_BFIN_LUIMM16	.bss+0xb798
+     11a:	88 5c       	P2 = P0 + (P1 << 0x1);
+     11c:	11 95       	R1 = W[P2] (Z);
+     11e:	88 09       	CC = R0 < R1 (IU);
+     120:	07 1c       	IF CC JUMP 0x12e <_index_grains+0x82> (BP);
+     122:	f2 b0       	[SP + 0xc] = R2;
+     124:	ff e3 6e ff 	CALL 0x0 <_sift>;
+			126: R_BFIN_PCREL24	___umodsi3
+     128:	f2 a0       	R2 = [SP + 0xc];
+     12a:	0a 32       	P1 = R2;
+     12c:	08 97       	W[P1] = R0;
+     12e:	17 32       	P2 = R7;
+     130:	48 e1 00 00 	P0.H = 0x0;		/* (  0)	P0=0xb798 <_lengths> */
+			132: R_BFIN_HUIMM16	.bss+0x7616
+     134:	08 e1 16 76 	P0.L = 0x7616;		/* (30230)	P0=0x7616 <_path_begin> */
+			136: R_BFIN_LUIMM16	.bss+0x7616
+     138:	0a 6c       	P2 += 0x1;		/* (  1) */
+     13a:	90 5c       	P2 = P0 + (P2 << 0x1);
+     13c:	50 95       	R0 = W[P2] (X);
+     13e:	08 64       	R0 += 0x1;		/* (  1) */
+     140:	10 97       	W[P2] = R0;
+     142:	5f 08       	CC = FP == P3;
+     144:	12 64       	R2 += 0x2;		/* (  2) */
+     146:	0c 6c       	P4 += 0x1;		/* (  1) */
+     148:	12 18       	IF CC JUMP 0x16c <_index_grains+0xc0>;
+     14a:	00 00       	NOP;
+     14c:	00 00       	NOP;
+     14e:	00 00       	NOP;
+     150:	38 98       	R0 = B[FP++] (Z);
+     152:	00 0c       	CC = R0 == 0x0;
+     154:	f7 1f       	IF CC JUMP 0x142 <_index_grains+0x96> (BP);
+     156:	27 99       	R7 = B[P4] (Z);
+     158:	b7 08       	CC = R7 < R6;
+     15a:	d3 1f       	IF CC JUMP 0x100 <_index_grains+0x54> (BP);
+     15c:	29 e1 94 01 	P1 = 0x194 (X);		/*		P1=0x194(404) */
+     160:	8e 5b       	SP = SP + P1;
+     162:	77 90       	FP = [SP++];
+     164:	00 60       	R0 = 0x0 (X);		/*		R0=0x0(  0) */
+     166:	27 01       	RETS = [SP++];
+     168:	a3 05       	(R7:4, P5:3) = [SP++];
+     16a:	10 00       	RTS;
+     16c:	06 0d       	CC = R6 <= 0x0;
+     16e:	15 18       	IF CC JUMP 0x198 <_index_grains+0xec>;
+     170:	82 c6 0e 82 	R1 = R6 << 0x1;
+     174:	11 32       	P2 = R1;
+     176:	49 e1 00 00 	P1.H = 0x0;		/* (  0)	P1=0x194 */
+			178: R_BFIN_HUIMM16	.bss+0x7616
+     17a:	09 e1 16 76 	P1.L = 0x7616;		/* (30230)	P1=0x7616 <_path_begin> */
+			17c: R_BFIN_LUIMM16	.bss+0x7616
+     17e:	46 32       	P0 = SP;
+     180:	48 94       	R0 = W[P1++] (X);
+     182:	f2 6f       	P2 += -0x2;		/* ( -2) */
+     184:	12 45       	P2 = P2 >> 0x1;
+     186:	a0 6c       	P0 += 0x14;		/* ( 20) */
+     188:	0a 6c       	P2 += 0x1;		/* (  1) */
+     18a:	b2 e0 06 20 	LSETUP(0x18e <_index_grains+0xe2>, 0x196 <_index_grains+0xea>) LC1 = P2;
+     18e:	08 30       	R1 = R0;
+     190:	4a 95       	R2 = W[P1] (X);
+     192:	0a 50       	R0 = R2 + R1;
+     194:	08 96       	W[P1++] = R0;
+     196:	01 96       	W[P0++] = R1;
+     198:	48 e1 04 00 	P0.H = 0x4;		/* (  4)	P0=0x47616 */
+			19a: R_BFIN_HUIMM16	.bss+0x4a118
+     19c:	4f e1 00 00 	FP.H = 0x0;		/* (  0)	FP=0x0 <_sift> */
+			19e: R_BFIN_HUIMM16	.bss+0x7798
+     1a0:	49 e1 00 00 	P1.H = 0x0;		/* (  0)	P1=0x7616 <_path_begin> */
+     1a4:	08 e1 18 a1 	P0.L = 0xa118;		/* (-24296)	P0=0x4a118 <_base> */
+			1a6: R_BFIN_LUIMM16	.bss+0x4a118
+     1a8:	2b e1 80 fe 	P3 = -0x180 (X);		/*		P3=0xfffffe80(-384) */
+     1ac:	0f e1 98 77 	FP.L = 0x7798;		/* (30616)	FP=0x7798 <_grain_index> */
+			1ae: R_BFIN_LUIMM16	.bss+0x7798
+     1b0:	09 e1 00 c8 	P1.L = 0xc800;		/* (-14336)	P1=0xc800 */
+     1b4:	b2 e0 17 10 	LSETUP(0x1b8 <_index_grains+0x10c>, 0x1e2 <_index_grains+0x136>) LC1 = P1;
+     1b8:	00 98       	R0 = B[P0++] (Z);
+     1ba:	00 0c       	CC = R0 == 0x0;
+     1bc:	13 1c       	IF CC JUMP 0x1e2 <_index_grains+0x136> (BP);
+     1be:	28 99       	R0 = B[P5] (Z);
+     1c0:	10 32       	P2 = R0;
+     1c2:	2c e1 94 01 	P4 = 0x194 (X);		/*		P4=0x194(404) */
+     1c6:	34 5b       	P4 = P4 + SP;
+     1c8:	94 5c       	P2 = P4 + (P2 << 0x1);
+     1ca:	9a 5a       	P2 = P2 + P3;
+     1cc:	50 95       	R0 = W[P2] (X);
+     1ce:	08 30       	R1 = R0;
+     1d0:	c0 42       	R0 = R0.L (Z);
+     1d2:	20 32       	P4 = R0;
+     1d4:	09 64       	R1 += 0x1;		/* (  1) */
+     1d6:	11 97       	W[P2] = R1;
+     1d8:	48 30       	R1 = P0;
+     1da:	29 52       	R0 = R1 - R5;
+     1dc:	a7 5c       	P2 = FP + (P4 << 0x1);
+     1de:	f8 67       	R0 += -0x1;		/* ( -1) */
+     1e0:	10 97       	W[P2] = R0;
+     1e2:	0d 6c       	P5 += 0x1;		/* (  1) */
+     1e4:	4a e1 00 00 	P2.H = 0x0;		/* (  0)	P2=0x18 */
+			1e6: R_BFIN_HUIMM16	.bss+0x7614
+     1e8:	0a e1 14 76 	P2.L = 0x7614;		/* (30228)	P2=0x7614 <_grain_count> */
+			1ea: R_BFIN_LUIMM16	.bss+0x7614
+     1ec:	06 0d       	CC = R6 <= 0x0;
+     1ee:	14 97       	W[P2] = R4;
+     1f0:	38 18       	IF CC JUMP 0x260 <_index_grains+0x1b4>;
+     1f2:	06 32       	P0 = R6;
+     1f4:	4d e1 00 00 	P5.H = 0x0;		/* (  0)	P5=0x4918 */
+			1f6: R_BFIN_HUIMM16	.bss+0x7616
+     1f8:	0d e1 16 76 	P5.L = 0x7616;		/* (30230)	P5=0x7616 <_path_begin> */
+			1fa: R_BFIN_LUIMM16	.bss+0x7616
+     1fc:	fe 63       	R6 = -0x1 (X);		/*		R6=0xffffffff( -1) */
+     1fe:	4c e1 00 00 	P4.H = 0x0;		/* (  0)	P4=0x194 */
+			200: R_BFIN_HUIMM16	.bss+0x7798
+     202:	05 5c       	P0 = P5 + (P0 << 0x1);
+     204:	30 bd       	[SP + 0x10] = P0;
+     206:	46 e1 ff 7f 	R6.H = 0x7fff;		/* (32767)	R6=0x7fffffff(2147483647) */
+     20a:	0c e1 98 77 	P4.L = 0x7798;		/* (30616)	P4=0x7798 <_grain_index> */
+			20c: R_BFIN_LUIMM16	.bss+0x7798
+     20e:	00 00       	NOP;
+     210:	2d 94       	R5 = W[P5++] (Z);
+     212:	2c 95       	R4 = W[P5] (Z);
+     214:	2c 53       	R4 = R4 - R5;
+     216:	82 c6 0c 8f 	R7 = R4 >> 0x1f;
+     21a:	e7 51       	R7 = R7 + R4;
+     21c:	0c 0d       	CC = R4 <= 0x1;
+     21e:	0f 4d       	R7 >>>= 0x1;
+     220:	1d 18       	IF CC JUMP 0x25a <_index_grains+0x1ae>;
+     222:	ff 67       	R7 += -0x1;		/* ( -1) */
+     224:	14 30       	R2 = R4;
+     226:	0f 30       	R1 = R7;
+     228:	05 30       	R0 = R5;
+     22a:	ff e3 eb fe 	CALL 0x0 <_sift>;
+     22e:	07 0c       	CC = R7 == 0x0;
+     230:	f9 17       	IF !CC JUMP 0x222 <_index_grains+0x176> (BP);
+     232:	35 50       	R0 = R5 + R6;
+     234:	20 41       	R0 = (R0 + R4) << 0x1;
+     236:	38 32       	FP = R0;
+     238:	0d 32       	P1 = R5;
+     23a:	3c 30       	R7 = R4;
+     23c:	ff 67       	R7 += -0x1;		/* ( -1) */
+     23e:	fc 5b       	FP = P4 + FP;
+     240:	cc 5c       	P3 = P4 + (P1 << 0x1);
+     242:	17 30       	R2 = R7;
+     244:	58 95       	R0 = W[P3] (X);
+     246:	79 95       	R1 = W[FP] (X);
+     248:	19 97       	W[P3] = R1;
+     24a:	ff 67       	R7 += -0x1;		/* ( -1) */
+     24c:	b8 96       	W[FP--] = R0;
+     24e:	01 60       	R1 = 0x0 (X);		/*		R1=0x0(  0) */
+     250:	05 30       	R0 = R5;
+     252:	ff e3 d7 fe 	CALL 0x0 <_sift>;
+     256:	07 0c       	CC = R7 == 0x0;
+     258:	f5 17       	IF !CC JUMP 0x242 <_index_grains+0x196> (BP);
+     25a:	32 ad       	P2 = [SP + 0x10];
+     25c:	6a 08       	CC = P2 == P5;
+     25e:	d8 17       	IF !CC JUMP 0x20e <_index_grains+0x162> (BP);
+     260:	29 e1 94 01 	P1 = 0x194 (X);		/*		P1=0x194(404) */
+     264:	8e 5b       	SP = SP + P1;
+     266:	77 90       	FP = [SP++];
+     268:	08 60       	R0 = 0x1 (X);		/*		R0=0x1(  1) */
+     26a:	27 01       	RETS = [SP++];
+     26c:	a3 05       	(R7:4, P5:3) = [SP++];
+     26e:	10 00       	RTS;
+
+00000270 <_put_pixel>:
+     270:	e4 05       	[--SP] = (R7:4, P5:4);
+     272:	71 ae       	P1 = [SP + 0x24];
+     274:	4d e1 00 00 	P5.H = 0x0;		/* (  0)	P5=0x7616 <_path_begin> */
+			276: R_BFIN_HUIMM16	.bss+0x6050
+     278:	0d e1 50 60 	P5.L = 0x6050;		/* (24656)	P5=0x6050 <_device_y> */
+			27a: R_BFIN_LUIMM16	.bss+0x6050
+     27c:	38 30       	R7 = R0;
+     27e:	0d 5c       	P0 = P5 + (P1 << 0x1);
+     280:	4d 5c       	P1 = P5 + (P1 << 0x1);
+     282:	4e a4       	R6 = W[P1 + 0x2] (Z);
+     284:	49 e1 00 00 	P1.H = 0x0;		/* (  0)	P1=0x194 */
+			286: R_BFIN_HUIMM16	.data+0x4
+     288:	09 e1 04 00 	P1.L = 0x4;		/* (  4)	P1=0x4 */
+			28a: R_BFIN_LUIMM16	.data+0x4
+     28c:	82 ce 01 c0 	R0 = ROT R1 BY 0x0 || R1 = W[P0] (Z) || NOP;
+     290:	01 95 00 00 
+     294:	01 32       	P0 = R1;
+     296:	09 91       	R1 = [P1];
+     298:	b1 ae       	P1 = [SP + 0x28];
+     29a:	12 32       	P2 = R2;
+     29c:	4d e1 00 00 	P5.H = 0x0;		/* (  0)	P5=0x6050 <_device_y> */
+			29e: R_BFIN_HUIMM16	.bss+0x6414
+     2a0:	0d e1 14 64 	P5.L = 0x6414;		/* (25620)	P5=0x6414 <_rgb> */
+			2a2: R_BFIN_LUIMM16	.bss+0x6414
+     2a4:	4d 5c       	P1 = P5 + (P1 << 0x1);
+     2a6:	07 cc 31 4c 	R6 = MIN (R6, R1) || R1 = W[P1] (X) || NOP;
+     2aa:	49 95 00 00 
+     2ae:	49 e1 00 00 	P1.H = 0x0;		/* (  0)	P1=0x4 */
+			2b0: R_BFIN_HUIMM16	.bss+0x6192
+     2b2:	09 e1 92 61 	P1.L = 0x6192;		/* (24978)	P1=0x6192 <_device_x> */
+			2b4: R_BFIN_LUIMM16	.bss+0x6192
+     2b6:	51 5d       	P5 = P1 + (P2 << 0x1);
+     2b8:	2d 95       	R5 = W[P5] (Z);
+     2ba:	6b a4       	R3 = W[P5 + 0x2] (Z);
+     2bc:	9d 08       	CC = R5 < R3;
+     2be:	3b 10       	IF !CC JUMP 0x334 <_put_pixel+0xc4>;
+     2c0:	10 30       	R2 = R0;
+     2c2:	fa 67       	R2 += -0x1;		/* ( -1) */
+     2c4:	aa 52       	R2 = R2 - R5;
+     2c6:	18 52       	R0 = R0 - R3;
+     2c8:	42 4f       	R2 <<= 0x8;
+     2ca:	32 41       	R2 = (R2 + R6) << 0x1;
+     2cc:	23 e1 00 fe 	R3 = -0x200 (X);		/*		R3=0xfffffe00(-512) */
+     2d0:	40 4f       	R0 <<= 0x8;
+     2d2:	30 41       	R0 = (R0 + R6) << 0x1;
+     2d4:	97 50       	R2 = R7 + R2;
+     2d6:	df 51       	R7 = R7 + R3;
+     2d8:	f8 51       	R7 = R0 + R7;
+     2da:	17 32       	P2 = R7;
+     2dc:	0a 32       	P1 = R2;
+     2de:	40 30       	R0 = P0;
+     2e0:	b0 08       	CC = R0 < R6;
+     2e2:	68 30       	R5 = P0;
+     2e4:	4c e1 00 00 	P4.H = 0x0;		/* (  0)	P4=0x7798 <_grain_index> */
+			2e6: R_BFIN_HUIMM16	.bss+0x5fdc
+     2e8:	11 44       	P1 -= P2;
+     2ea:	51 32       	P2 = P1;
+     2ec:	0b 32       	P1 = R3;
+     2ee:	f5 53       	R7 = R5 - R6;
+     2f0:	0c e1 dc 5f 	P4.L = 0x5fdc;		/* (24540)	P4=0x5fdc <_device_writes> */
+			2f2: R_BFIN_LUIMM16	.bss+0x5fdc
+     2f4:	2e 53       	R4 = R6 - R5;
+     2f6:	65 91       	P5 = [P4];
+     2f8:	8a 5a       	P2 = P2 + P1;
+     2fa:	42 30       	R0 = P2;
+     2fc:	48 4e       	R0 >>= 0x9;
+     2fe:	00 32       	P0 = R0;
+     300:	0f 4f       	R7 <<= 0x1;
+     302:	05 60       	R5 = 0x0 (X);		/*		R5=0x0(  0) */
+     304:	06 02       	R6 = CC;
+     306:	08 6c       	P0 += 0x1;		/* (  1) */
+     308:	a2 e0 12 00 	LSETUP(0x30c <_put_pixel+0x9c>, 0x32c <_put_pixel+0xbc>) LC0 = P0;
+     30c:	3a 50       	R0 = R2 + R7;
+     30e:	0e 02       	CC = R6;
+     310:	08 32       	P1 = R0;
+     312:	0d 10       	IF !CC JUMP 0x32c <_put_pixel+0xbc>;
+     314:	69 30       	R5 = P1;
+     316:	2a 52       	R0 = R2 - R5;
+     318:	10 32       	P2 = R0;
+     31a:	f2 6f       	P2 += -0x2;		/* ( -2) */
+     31c:	12 45       	P2 = P2 >> 0x1;
+     31e:	0a 6c       	P2 += 0x1;		/* (  1) */
+     320:	b2 e0 02 20 	LSETUP(0x324 <_put_pixel+0xb4>, 0x324 <_put_pixel+0xb4>) LC1 = P2;
+     324:	09 96       	W[P1++] = R1;
+     326:	0c 32       	P1 = R4;
+     328:	0d 60       	R5 = 0x1 (X);		/*		R5=0x1(  1) */
+     32a:	4d 5b       	P5 = P5 + P1;
+     32c:	9a 50       	R2 = R2 + R3;
+     32e:	05 48       	CC = !BITTST (R5, 0x0);		/* bit  0 */
+     330:	02 18       	IF CC JUMP 0x334 <_put_pixel+0xc4>;
+     332:	65 93       	[P4] = P5;
+     334:	a4 05       	(R7:4, P5:4) = [SP++];
+     336:	10 00       	RTS;
+
+00000338 <_screen_init>:
+     338:	4a e1 00 00 	P2.H = 0x0;		/* (  0)	P2=0x7614 <_grain_count> */
+			33a: R_BFIN_HUIMM16	.data+0x8
+     33c:	e3 05       	[--SP] = (R7:4, P5:3);
+     33e:	f8 63       	R0 = -0x1 (X);		/*		R0=0xffffffff( -1) */
+     340:	0a e1 08 00 	P2.L = 0x8;		/* (  8)	P2=0x8 */
+			342: R_BFIN_LUIMM16	.data+0x8
+     344:	00 e8 04 00 	LINK 0x10;		/* (16) */
+     348:	10 93       	[P2] = R0;
+     34a:	4a e1 00 00 	P2.H = 0x0;		/* (  0)	P2=0x8 */
+			34c: R_BFIN_HUIMM16	.bss+0x4
+     34e:	01 60       	R1 = 0x0 (X);		/*		R1=0x0(  0) */
+     350:	0a e1 04 00 	P2.L = 0x4;		/* (  4)	P2=0x4 */
+			352: R_BFIN_LUIMM16	.bss+0x4
+     354:	11 93       	[P2] = R1;
+     356:	4a e1 00 00 	P2.H = 0x0;		/* (  0)	P2=0x4 */
+			358: R_BFIN_HUIMM16	_tan_frames
+     35a:	0a e1 00 00 	P2.L = 0x0;		/* (  0)	P2=0x0 <_sift> */
+			35c: R_BFIN_LUIMM16	_tan_frames
+     35e:	12 91       	R2 = [P2];
+     360:	4a e1 00 00 	P2.H = 0x0;		/* (  0)	P2=0x0 <_sift> */
+			362: R_BFIN_HUIMM16	.bss
+     364:	0a e1 00 00 	P2.L = 0x0;		/* (  0)	P2=0x0 <_sift> */
+			366: R_BFIN_LUIMM16	.bss
+     368:	12 93       	[P2] = R2;
+     36a:	4a e1 00 00 	P2.H = 0x0;		/* (  0)	P2=0x0 <_sift> */
+			36c: R_BFIN_HUIMM16	.data
+     36e:	0a e1 00 00 	P2.L = 0x0;		/* (  0)	P2=0x0 <_sift> */
+			370: R_BFIN_LUIMM16	.data
+     372:	22 e1 18 fc 	R2 = -0x3e8 (X);		/*		R2=0xfffffc18(-1000) */
+     376:	12 93       	[P2] = R2;
+     378:	4a e1 00 00 	P2.H = 0x0;		/* (  0)	P2=0x0 <_sift> */
+			37a: R_BFIN_HUIMM16	.bss+0x604c
+     37c:	0a e1 4c 60 	P2.L = 0x604c;		/* (24652)	P2=0x604c <_map_width> */
+			37e: R_BFIN_LUIMM16	.bss+0x604c
+     380:	11 93       	[P2] = R1;
+     382:	4a e1 00 00 	P2.H = 0x0;		/* (  0)	P2=0x604c <_map_width> */
+			384: R_BFIN_HUIMM16	.data+0xc
+     386:	0a e1 0c 00 	P2.L = 0xc;		/* ( 12)	P2=0xc */
+			388: R_BFIN_LUIMM16	.data+0xc
+     38a:	10 93       	[P2] = R0;
+     38c:	4a e1 00 00 	P2.H = 0x0;		/* (  0)	P2=0xc */
+			38e: R_BFIN_HUIMM16	.bss+0x6414
+     390:	0a e1 14 64 	P2.L = 0x6414;		/* (25620)	P2=0x6414 <_rgb> */
+			392: R_BFIN_LUIMM16	.bss+0x6414
+     394:	4c e1 00 00 	P4.H = 0x0;		/* (  0)	P4=0x5fdc <_device_writes> */
+			396: R_BFIN_HUIMM16	.bss+0x6614
+     398:	f2 bc       	[SP + 0xc] = P2;
+     39a:	0c e1 14 66 	P4.L = 0x6614;		/* (26132)	P4=0x6614 <_shade> */
+			39c: R_BFIN_LUIMM16	.bss+0x6614
+     39e:	07 60       	R7 = 0x0 (X);		/*		R7=0x0(  0) */
+     3a0:	24 e1 cc 4c 	R4 = 0x4ccc (X);		/*		R4=0x4ccc(19660) */
+     3a4:	25 e1 33 33 	R5 = 0x3333 (X);		/*		R5=0x3333(13107) */
+     3a8:	26 e1 ff 7f 	R6 = 0x7fff (X);		/*		R6=0x7fff(32767) */
+     3ac:	2d e1 00 01 	P5 = 0x100 (X);		/*		P5=0x100(256) */
+     3b0:	82 c6 ef 01 	R0 = R7 >>> 0x3;
+     3b4:	82 c6 f7 03 	R1 = R7 >>> 0x2;
+     3b8:	82 c6 58 84 	R2 = R0 << 0xb;
+     3bc:	29 4f       	R1 <<= 0x5;
+     3be:	51 56       	R1 = R1 | R2;
+     3c0:	08 56       	R0 = R0 | R1;
+     3c2:	f1 a0       	R1 = [SP + 0xc];
+     3c4:	11 32       	P2 = R1;
+     3c6:	7c 32       	FP = P4;
+     3c8:	03 68       	P3 = 0x0 (X);		/*		P3=0x0(  0) */
+     3ca:	10 96       	W[P2++] = R0;
+     3cc:	f2 bc       	[SP + 0xc] = P2;
+     3ce:	43 30       	R0 = P3;
+     3d0:	79 60       	R1 = 0xf (X);		/*		R1=0xf( 15) */
+     3d2:	ff e3 17 fe 	CALL 0x0 <_sift>;
+			3d4: R_BFIN_PCREL24	___divsi3
+     3d6:	e0 40       	R0 *= R4;
+     3d8:	16 32       	P2 = R6;
+     3da:	78 4e       	R0 >>= 0xf;
+     3dc:	28 50       	R0 = R0 + R5;
+     3de:	f8 40       	R0 *= R7;
+     3e0:	d3 5a       	P3 = P3 + P2;
+     3e2:	4a e1 07 00 	P2.H = 0x7;		/* (  7)	P2=0x76414 */
+     3e6:	0a e1 f0 ff 	P2.L = 0xfff0;		/* (-16)	P2=0x7fff0 */
+     3ea:	78 4d       	R0 >>>= 0xf;
+     3ec:	53 08       	CC = P3 == P2;
+     3ee:	38 9b       	B[FP] = R0;
+     3f0:	ef 5b       	FP = FP + P5;
+     3f2:	ee 17       	IF !CC JUMP 0x3ce <_screen_init+0x96> (BP);
+     3f4:	0f 64       	R7 += 0x1;		/* (  1) */
+     3f6:	20 e1 00 01 	R0 = 0x100 (X);		/*		R0=0x100(256) */
+     3fa:	07 08       	CC = R7 == R0;
+     3fc:	0c 6c       	P4 += 0x1;		/* (  1) */
+     3fe:	d9 17       	IF !CC JUMP 0x3b0 <_screen_init+0x78> (BP);
+     400:	49 e1 03 00 	P1.H = 0x3;		/* (  3)	P1=0x36192 */
+			402: R_BFIN_HUIMM16	.bss+0x3d918
+     404:	09 e1 18 d9 	P1.L = 0xd918;		/* (-9960)	P1=0x3d918 <_image> */
+			406: R_BFIN_LUIMM16	.bss+0x3d918
+     408:	00 60       	R0 = 0x0 (X);		/*		R0=0x0(  0) */
+     40a:	2a e1 00 32 	P2 = 0x3200 (X);		/*		P2=0x3200(12800) */
+     40e:	b2 e0 02 20 	LSETUP(0x412 <_screen_init+0xda>, 0x412 <_screen_init+0xda>) LC1 = P2;
+     412:	08 92       	[P1++] = R0;
+     414:	4a e1 00 00 	P2.H = 0x0;		/* (  0)	P2=0x3200 */
+			416: R_BFIN_HUIMM16	.bss+0x2c
+     418:	4c e1 00 00 	P4.H = 0x0;		/* (  0)	P4=0x6614 <_shade> */
+			41a: R_BFIN_HUIMM16	_tan_note_serial
+     41c:	0a e1 2c 00 	P2.L = 0x2c;		/* ( 44)	P2=0x2c */
+			41e: R_BFIN_LUIMM16	.bss+0x2c
+     420:	00 68       	P0 = 0x0 (X);		/*		P0=0x0(  0) */
+     422:	0c e1 00 00 	P4.L = 0x0;		/* (  0)	P4=0x0 <_sift> */
+			424: R_BFIN_LUIMM16	_tan_note_serial
+     426:	21 e1 f0 d8 	R1 = -0x2710 (X);		/*		R1=0xffffd8f0(-10000) */
+     42a:	31 68       	P1 = 0x6 (X);		/*		P1=0x6(  6) */
+     42c:	b2 e0 07 10 	LSETUP(0x430 <_screen_init+0xf8>, 0x43a <_screen_init+0x102>) LC1 = P1;
+     430:	44 5f       	P5 = P4 + (P0 << 0x2);
+     432:	28 91       	R0 = [P5];
+     434:	10 93       	[P2] = R0;
+     436:	51 b0       	[P2 + 0x4] = R1;
+     438:	08 6c       	P0 += 0x1;		/* (  1) */
+     43a:	c2 6c       	P2 += 0x18;		/* ( 24) */
+     43c:	40 e1 00 00 	R0.H = 0x0;		/* (  0)	R0=0x0 <_sift>(  0) */
+			43e: R_BFIN_HUIMM16	_ENGINE_tanpura
+     440:	0a 61       	R2 = 0x21 (X);		/*		R2=0x21( 33) */
+     442:	01 60       	R1 = 0x0 (X);		/*		R1=0x0(  0) */
+     444:	00 e1 00 00 	R0.L = 0x0;		/* (  0)	R0=0x0 <_sift>(  0) */
+			446: R_BFIN_LUIMM16	_ENGINE_tanpura
+     448:	ff e3 dc fd 	CALL 0x0 <_sift>;
+			44a: R_BFIN_PCREL24	_op1_engine_knob_steps
+     44c:	40 e1 00 00 	R0.H = 0x0;		/* (  0)	R0=0x0 <_sift>(  0) */
+			44e: R_BFIN_HUIMM16	_ENGINE_tanpura
+     450:	0a 61       	R2 = 0x21 (X);		/*		R2=0x21( 33) */
+     452:	09 60       	R1 = 0x1 (X);		/*		R1=0x1(  1) */
+     454:	00 e1 00 00 	R0.L = 0x0;		/* (  0)	R0=0x0 <_sift>(  0) */
+			456: R_BFIN_LUIMM16	_ENGINE_tanpura
+     458:	ff e3 d4 fd 	CALL 0x0 <_sift>;
+			45a: R_BFIN_PCREL24	_op1_engine_knob_steps
+     45c:	40 e1 00 00 	R0.H = 0x0;		/* (  0)	R0=0x0 <_sift>(  0) */
+			45e: R_BFIN_HUIMM16	_ENGINE_tanpura
+     460:	0a 61       	R2 = 0x21 (X);		/*		R2=0x21( 33) */
+     462:	11 60       	R1 = 0x2 (X);		/*		R1=0x2(  2) */
+     464:	00 e1 00 00 	R0.L = 0x0;		/* (  0)	R0=0x0 <_sift>(  0) */
+			466: R_BFIN_LUIMM16	_ENGINE_tanpura
+     468:	ff e3 cc fd 	CALL 0x0 <_sift>;
+			46a: R_BFIN_PCREL24	_op1_engine_knob_steps
+     46c:	86 6c       	SP += 0x10;		/* ( 16) */
+     46e:	77 90       	FP = [SP++];
+     470:	40 e1 00 00 	R0.H = 0x0;		/* (  0)	R0=0x0 <_sift>(  0) */
+			472: R_BFIN_HUIMM16	_ENGINE_tanpura
+     474:	22 60       	R2 = 0x4 (X);		/*		R2=0x4(  4) */
+     476:	19 60       	R1 = 0x3 (X);		/*		R1=0x3(  3) */
+     478:	27 01       	RETS = [SP++];
+     47a:	00 e1 00 00 	R0.L = 0x0;		/* (  0)	R0=0x0 <_sift>(  0) */
+			47c: R_BFIN_LUIMM16	_ENGINE_tanpura
+     47e:	a3 05       	(R7:4, P5:3) = [SP++];
+     480:	ff e2 c0 fd 	JUMP.L 0x0 <_sift>;
+			482: R_BFIN_PCREL24_JUMP_L	_op1_engine_knob_steps
+
+00000484 <_smooth>:
+     484:	08 30       	R1 = R0;
+     486:	20 e1 ff 7f 	R0 = 0x7fff (X);		/*		R0=0x7fff(32767) */
+     48a:	07 c4 08 42 	R1 = MIN (R1, R0);
+     48e:	00 60       	R0 = 0x0 (X);		/*		R0=0x0(  0) */
+     490:	07 c4 08 02 	R1 = MAX (R1, R0);
+     494:	80 e1 00 c0 	R0 = 0xc000 (Z);		/*		R0=0xc000(49152) */
+     498:	11 30       	R2 = R1;
+     49a:	08 52       	R0 = R0 - R1;
+     49c:	ca 40       	R2 *= R1;
+     49e:	08 4f       	R0 <<= 0x1;
+     4a0:	81 e1 ff ff 	R1 = 0xffff (Z);		/*		R1=0xffff(65535) */
+     4a4:	83 e1 ff ff 	R3 = 0xffff (Z);		/*		R3=0xffff(65535) */
+     4a8:	48 50       	R1 = R0 + R1;
+     4aa:	0b 4f       	R3 <<= 0x1;
+     4ac:	19 0a       	CC = R1 <= R3 (IU);
+     4ae:	7a 4e       	R2 >>= 0xf;
+     4b0:	09 18       	IF CC JUMP 0x4c2 <_smooth+0x3e>;
+     4b2:	c0 42       	R0 = R0.L (Z);
+     4b4:	d0 40       	R0 *= R2;
+     4b6:	78 4e       	R0 >>= 0xf;
+     4b8:	08 32       	P1 = R0;
+     4ba:	02 32       	P0 = R2;
+     4bc:	81 5c       	P2 = P1 + (P0 << 0x1);
+     4be:	42 30       	R0 = P2;
+     4c0:	10 00       	RTS;
+     4c2:	d0 40       	R0 *= R2;
+     4c4:	78 4e       	R0 >>= 0xf;
+     4c6:	10 32       	P2 = R0;
+     4c8:	42 30       	R0 = P2;
+     4ca:	10 00       	RTS;
+
+000004cc <_component>:
+     4cc:	10 32       	P2 = R0;
+     4ce:	49 e1 00 00 	P1.H = 0x0;		/* (  0)	P1=0x6 */
+			4d0: R_BFIN_HUIMM16	.rodata+0x4828
+     4d2:	40 e1 00 00 	R0.H = 0x0;		/* (  0)	R0=0xc000(49152) */
+			4d4: R_BFIN_HUIMM16	.rodata+0x18
+     4d6:	09 e1 28 48 	P1.L = 0x4828;		/* (18472)	P1=0x4828 <_atlas_offsets> */
+			4d8: R_BFIN_LUIMM16	.rodata+0x4828
+     4da:	00 e1 18 00 	R0.L = 0x18;		/* ( 24)	R0=0x18( 24) */
+			4dc: R_BFIN_LUIMM16	.rodata+0x18
+     4de:	91 5e       	P2 = P1 + (P2 << 0x2);
+     4e0:	00 32       	P0 = R0;
+     4e2:	52 91       	P2 = [P2];
+     4e4:	e3 05       	[--SP] = (R7:4, P5:3);
+     4e6:	00 e8 47 00 	LINK 0x11c;		/* (284) */
+     4ea:	49 e1 00 00 	P1.H = 0x0;		/* (  0)	P1=0x4828 <_atlas_offsets> */
+			4ec: R_BFIN_HUIMM16	.bss+0x28
+     4ee:	82 5a       	P2 = P2 + P0;
+     4f0:	52 99       	R2 = B[P2] (X);
+     4f2:	50 43       	R0 = R2.B (Z);
+     4f4:	09 e1 28 00 	P1.L = 0x28;		/* ( 40)	P1=0x28 */
+			4f6: R_BFIN_LUIMM16	.bss+0x28
+     4f8:	52 43       	R2 = R2.B (Z);
+     4fa:	38 32       	FP = R0;
+     4fc:	08 93       	[P1] = R0;
+     4fe:	d0 42       	R0 = R2.L (Z);
+     500:	97 e5 01 00 	R7 = B[P2 + 0x1] (X);
+     504:	6a 30       	R5 = P2;
+     506:	08 4f       	R0 <<= 0x1;
+     508:	4a e1 00 00 	P2.H = 0x0;		/* (  0)	P2=0x2c */
+			50a: R_BFIN_HUIMM16	.bss+0x24
+     50c:	7b 43       	R3 = R7.B (Z);
+     50e:	f0 b1       	[SP + 0x1c] = R0;
+     510:	7f 43       	R7 = R7.B (Z);
+     512:	0a e1 24 00 	P2.L = 0x24;		/* ( 36)	P2=0x24 */
+			514: R_BFIN_LUIMM16	.bss+0x24
+     516:	88 ca 17 21 	R4 = R2.L * R7.L (FU) || [SP + 0x10] = R3 || NOP;
+     51a:	33 b1 00 00 
+     51e:	13 93       	[P2] = R3;
+     520:	f8 42       	R0 = R7.L (Z);
+     522:	f3 a1       	R3 = [SP + 0x1c];
+     524:	1c 32       	P3 = R4;
+     526:	08 4f       	R0 <<= 0x1;
+     528:	0b 64       	R3 += 0x1;		/* (  1) */
+     52a:	73 b2       	[SP + 0x24] = R3;
+     52c:	82 ce 00 c6 	R3 = ROT R0 BY 0x0 || R4 = [SP + 0x24] || NOP;
+     530:	74 a2 00 00 
+     534:	0b 64       	R3 += 0x1;		/* (  1) */
+     536:	dc 40       	R4 *= R3;
+     538:	43 0c       	CC = P3 == 0x0;
+     53a:	82 ce 01 cc 	R6 = ROT R1 BY 0x0 || [SP + 0x20] = R0 || NOP;
+     53e:	30 b2 00 00 
+     542:	15 64       	R5 += 0x2;		/* (  2) */
+     544:	04 34       	I0 = R4;
+     546:	f2 19       	IF CC JUMP 0x92a <_component+0x45e>;
+     548:	48 e1 00 00 	P0.H = 0x0;		/* (  0)	P0=0x0 <_sift> */
+			54a: R_BFIN_HUIMM16	.bss+0x5f82
+     54c:	08 e1 82 5f 	P0.L = 0x5f82;		/* (24450)	P0=0x5f82 <_cells> */
+			54e: R_BFIN_LUIMM16	.bss+0x5f82
+     550:	01 60       	R1 = 0x0 (X);		/*		R1=0x0(  0) */
+     552:	3c 68       	P4 = 0x7 (X);		/*		P4=0x7(  7) */
+     554:	0b 60       	R3 = 0x1 (X);		/*		R3=0x1(  1) */
+     556:	4b 32       	P1 = P3;
+     558:	2a 32       	P5 = R2;
+     55a:	b2 e0 0c 10 	LSETUP(0x55e <_component+0x92>, 0x572 <_component+0xa6>) LC1 = P1;
+     55e:	82 c6 e9 01 	R0 = R1 >>> 0x3;
+     562:	05 50       	R0 = R5 + R0;
+     564:	10 32       	P2 = R0;
+     566:	54 30       	R2 = P4;
+     568:	11 55       	R4 = R1 & R2;
+     56a:	09 64       	R1 += 0x1;		/* (  1) */
+     56c:	10 99       	R0 = B[P2] (Z);
+     56e:	20 40       	R0 >>>= R4;
+     570:	18 54       	R0 = R0 & R3;
+     572:	00 9a       	B[P0++] = R0;
+     574:	43 30       	R0 = P3;
+     576:	38 64       	R0 += 0x7;		/* (  7) */
+     578:	55 30       	R2 = P5;
+     57a:	18 4d       	R0 >>>= 0x3;
+     57c:	45 51       	R5 = R5 + R0;
+     57e:	98 30       	R3 = I0;
+     580:	08 60       	R0 = 0x1 (X);		/*		R0=0x1(  1) */
+     582:	48 e1 00 00 	P0.H = 0x0;		/* (  0)	P0=0x5f82 <_cells> */
+			584: R_BFIN_HUIMM16	.bss+0x5e19
+     586:	07 c4 18 06 	R3 = MAX (R3, R0);
+     58a:	08 e1 19 5e 	P0.L = 0x5e19;		/* (24089)	P0=0x5e19 <_states> */
+			58c: R_BFIN_LUIMM16	.bss+0x5e19
+     58e:	01 60       	R1 = 0x0 (X);		/*		R1=0x0(  0) */
+     590:	1d 68       	P5 = 0x3 (X);		/*		P5=0x3(  3) */
+     592:	1c 60       	R4 = 0x3 (X);		/*		R4=0x3(  3) */
+     594:	0b 32       	P1 = R3;
+     596:	22 32       	P4 = R2;
+     598:	b2 e0 0d 10 	LSETUP(0x59c <_component+0xd0>, 0x5b2 <_component+0xe6>) LC1 = P1;
+     59c:	82 c6 f1 01 	R0 = R1 >>> 0x2;
+     5a0:	05 50       	R0 = R5 + R0;
+     5a2:	10 32       	P2 = R0;
+     5a4:	55 30       	R2 = P5;
+     5a6:	d1 54       	R3 = R1 & R2;
+     5a8:	0b 4f       	R3 <<= 0x1;
+     5aa:	09 64       	R1 += 0x1;		/* (  1) */
+     5ac:	10 99       	R0 = B[P2] (Z);
+     5ae:	18 40       	R0 >>>= R3;
+     5b0:	20 54       	R0 = R0 & R4;
+     5b2:	00 9a       	B[P0++] = R0;
+     5b4:	47 30       	R0 = FP;
+     5b6:	18 4f       	R0 <<= 0x3;
+     5b8:	5f 30       	R3 = FP;
+     5ba:	03 52       	R0 = R3 - R0;
+     5bc:	30 50       	R0 = R0 + R6;
+     5be:	4a e1 00 00 	P2.H = 0x0;		/* (  0)	P2=0x24 */
+			5c0: R_BFIN_HUIMM16	.bss+0x14
+     5c2:	40 4f       	R0 <<= 0x8;
+     5c4:	0a e1 14 00 	P2.L = 0x14;		/* ( 20)	P2=0x14 */
+			5c6: R_BFIN_LUIMM16	.bss+0x14
+     5c8:	10 93       	[P2] = R0;
+     5ca:	b0 b2       	[SP + 0x28] = R0;
+     5cc:	30 a1       	R0 = [SP + 0x10];
+     5ce:	34 a1       	R4 = [SP + 0x10];
+     5d0:	18 4f       	R0 <<= 0x3;
+     5d2:	04 52       	R0 = R4 - R0;
+     5d4:	40 4f       	R0 <<= 0x8;
+     5d6:	21 e1 00 50 	R1 = 0x5000 (X);		/*		R1=0x5000(20480) */
+     5da:	4a e1 00 00 	P2.H = 0x0;		/* (  0)	P2=0x14 */
+			5dc: R_BFIN_HUIMM16	.bss+0x10
+     5de:	48 50       	R1 = R0 + R1;
+     5e0:	0a e1 10 00 	P2.L = 0x10;		/* ( 16)	P2=0x10 */
+			5e2: R_BFIN_LUIMM16	.bss+0x10
+     5e4:	04 0c       	CC = R4 == 0x0;
+     5e6:	54 30       	R2 = P4;
+     5e8:	f1 b2       	[SP + 0x2c] = R1;
+     5ea:	11 93       	[P2] = R1;
+     5ec:	54 18       	IF CC JUMP 0x694 <_component+0x1c8>;
+     5ee:	45 e1 00 00 	R5.H = 0x0;		/* (  0)	R5=0x3333(13107) */
+			5f0: R_BFIN_HUIMM16	.bss+0x5f82
+     5f2:	05 e1 82 5f 	R5.L = 0x5f82;		/* (24450)	R5=0x5f82 <_cells>(24450) */
+			5f4: R_BFIN_LUIMM16	.bss+0x5f82
+     5f6:	08 60       	R0 = 0x1 (X);		/*		R0=0x1(  1) */
+     5f8:	1d 51       	R4 = R5 + R3;
+     5fa:	33 a1       	R3 = [SP + 0x10];
+     5fc:	d8 52       	R3 = R0 - R3;
+     5fe:	13 32       	P2 = R3;
+     600:	47 0c       	CC = FP == 0x0;
+     602:	50 e1 00 00 	I0.H = 0x0;		/* (  0)	I0=0xb918 <_arcs>(47384) */
+			604: R_BFIN_HUIMM16	.bss+0x1c
+     606:	10 e1 1c 00 	I0.L = 0x1c;		/* ( 28)	I0=0x1c( 28) */
+			608: R_BFIN_LUIMM16	.bss+0x1c
+     60a:	80 32       	P0 = I0;
+     60c:	51 44       	P1 = P2 << 0x2;
+     60e:	49 5a       	P1 = P1 << 0x1;
+     610:	11 44       	P1 -= P2;
+     612:	2a e1 50 00 	P2 = 0x50 (X);		/*		P2=0x50( 80) */
+     616:	91 5a       	P2 = P1 + P2;
+     618:	5a 30       	R3 = P2;
+     61a:	10 32       	P2 = R0;
+     61c:	4c e1 00 00 	P4.H = 0x0;		/* (  0)	P4=0x7 */
+			61e: R_BFIN_HUIMM16	.bss+0x1c2
+     620:	4d e1 00 00 	P5.H = 0x0;		/* (  0)	P5=0x3 */
+			622: R_BFIN_HUIMM16	.bss+0xbc
+     624:	1a 34       	I3 = R2;
+     626:	01 91       	R1 = [P0];
+     628:	3a 44       	P2 -= FP;
+     62a:	51 44       	P1 = P2 << 0x2;
+     62c:	49 5a       	P1 = P1 << 0x1;
+     62e:	11 44       	P1 -= P2;
+     630:	41 30       	R0 = P1;
+     632:	b0 51       	R6 = R0 + R6;
+     634:	00 02       	R0 = CC;
+     636:	08 34       	I1 = R0;
+     638:	30 a1       	R0 = [SP + 0x10];
+     63a:	57 30       	R2 = FP;
+     63c:	02 68       	P2 = 0x0 (X);		/*		P2=0x0(  0) */
+     63e:	0c e1 c2 01 	P4.L = 0x1c2;		/* (450)	P4=0x1c2 */
+			640: R_BFIN_LUIMM16	.bss+0x1c2
+     642:	0d e1 bc 00 	P5.L = 0xbc;		/* (188)	P5=0xbc */
+			644: R_BFIN_LUIMM16	.bss+0xbc
+     646:	38 32       	FP = R0;
+     648:	16 34       	I2 = R6;
+     64a:	a2 e0 1d 70 	LSETUP(0x64e <_component+0x182>, 0x684 <_component+0x1b8>) LC0 = FP;
+     64e:	81 30       	R0 = I1;
+     650:	08 02       	CC = R0;
+     652:	17 18       	IF CC JUMP 0x680 <_component+0x1b4>;
+     654:	ac 53       	R6 = R4 - R5;
+     656:	82 30       	R0 = I2;
+     658:	1d 32       	P3 = R5;
+     65a:	0e 32       	P1 = R6;
+     65c:	b2 e0 11 10 	LSETUP(0x660 <_component+0x194>, 0x67e <_component+0x1b2>) LC1 = P1;
+     660:	1e 98       	R6 = B[P3++] (Z);
+     662:	06 0c       	CC = R6 == 0x0;
+     664:	0d 1c       	IF CC JUMP 0x67e <_component+0x1b2> (BP);
+     666:	26 e1 82 00 	R6 = 0x82 (X);		/*		R6=0x82(130) */
+     66a:	31 09       	CC = R1 <= R6;
+     66c:	3e 11       	IF !CC JUMP 0x8e8 <_component+0x41c>;
+     66e:	01 32       	P0 = R1;
+     670:	09 64       	R1 += 0x1;		/* (  1) */
+     672:	80 5a       	P2 = P0 << 0x1;
+     674:	14 5a       	P0 = P4 + P2;
+     676:	95 5a       	P2 = P5 + P2;
+     678:	13 97       	W[P2] = R3;
+     67a:	00 97       	W[P0] = R0;
+     67c:	0a 68       	P2 = 0x1 (X);		/*		P2=0x1(  1) */
+     67e:	70 64       	R0 += 0xe;		/* ( 14) */
+     680:	14 51       	R4 = R4 + R2;
+     682:	55 51       	R5 = R5 + R2;
+     684:	73 64       	R3 += 0xe;		/* ( 14) */
+     686:	5a 30       	R3 = P2;
+     688:	03 48       	CC = !BITTST (R3, 0x0);		/* bit  0 */
+     68a:	3a 32       	FP = R2;
+     68c:	93 30       	R2 = I3;
+     68e:	03 18       	IF CC JUMP 0x694 <_component+0x1c8>;
+     690:	80 32       	P0 = I0;
+     692:	01 93       	[P0] = R1;
+     694:	49 e1 00 00 	P1.H = 0x0;		/* (  0)	P1=0x28 */
+			696: R_BFIN_HUIMM16	.bss+0x58c0
+     698:	09 e1 c0 58 	P1.L = 0x58c0;		/* (22720)	P1=0x58c0 <_seen> */
+			69a: R_BFIN_LUIMM16	.bss+0x58c0
+     69c:	00 60       	R0 = 0x0 (X);		/*		R0=0x0(  0) */
+     69e:	2a e1 59 05 	P2 = 0x559 (X);		/*		P2=0x559(1369) */
+     6a2:	b2 e0 02 20 	LSETUP(0x6a6 <_component+0x1da>, 0x6a6 <_component+0x1da>) LC1 = P2;
+     6a6:	08 9a       	B[P1++] = R0;
+     6a8:	ff 42       	R7 = R7.L (Z);
+     6aa:	03 60       	R3 = 0x0 (X);		/*		R3=0x0(  0) */
+     6ac:	82 c6 17 80 	R0 = R7 << 0x2;
+     6b0:	08 64       	R0 += 0x1;		/* (  1) */
+     6b2:	33 e6 37 00 	[SP + 0xdc] = R3;
+     6b6:	33 e6 39 00 	[SP + 0xe4] = R3;
+     6ba:	33 e6 3c 00 	[SP + 0xf0] = R3;
+     6be:	33 e6 3e 00 	[SP + 0xf8] = R3;
+     6c2:	33 a1       	R3 = [SP + 0x10];
+     6c4:	09 60       	R1 = 0x1 (X);		/*		R1=0x1(  1) */
+     6c6:	30 e6 14 00 	[SP + 0x50] = R0;
+     6ca:	03 0c       	CC = R3 == 0x0;
+     6cc:	f8 63       	R0 = -0x1 (X);		/*		R0=0xffffffff( -1) */
+     6ce:	31 e6 38 00 	[SP + 0xe0] = R1;
+     6d2:	30 e6 3a 00 	[SP + 0xe8] = R0;
+     6d6:	30 e6 3b 00 	[SP + 0xec] = R0;
+     6da:	31 e6 3d 00 	[SP + 0xf4] = R1;
+     6de:	31 e6 3f 00 	[SP + 0xfc] = R1;
+     6e2:	30 e6 40 00 	[SP + 0x100] = R0;
+     6e6:	30 e6 41 00 	[SP + 0x104] = R0;
+     6ea:	31 e6 42 00 	[SP + 0x108] = R1;
+     6ee:	31 e6 43 00 	[SP + 0x10c] = R1;
+     6f2:	31 e6 44 00 	[SP + 0x110] = R1;
+     6f6:	30 e6 45 00 	[SP + 0x114] = R0;
+     6fa:	30 e6 46 00 	[SP + 0x118] = R0;
+     6fe:	14 19       	IF CC JUMP 0x926 <_component+0x45a>;
+     700:	49 e1 00 00 	P1.H = 0x0;		/* (  0)	P1=0x58c0 <_seen> */
+			702: R_BFIN_HUIMM16	.bss+0x8
+     704:	09 e1 08 00 	P1.L = 0x8;		/* (  8)	P1=0x8 */
+			706: R_BFIN_LUIMM16	.bss+0x8
+     708:	d0 42       	R0 = R2.L (Z);
+     70a:	49 91       	P1 = [P1];
+     70c:	48 e1 00 00 	P0.H = 0x0;		/* (  0)	P0=0x5e19 <_states> */
+			70e: R_BFIN_HUIMM16	.bss+0x20
+     710:	08 4f       	R0 <<= 0x1;
+     712:	08 64       	R0 += 0x1;		/* (  1) */
+     714:	08 e1 20 00 	P0.L = 0x20;		/* ( 32)	P0=0x20 */
+			716: R_BFIN_LUIMM16	.bss+0x20
+     718:	0f 4f       	R7 <<= 0x1;
+     71a:	47 0c       	CC = FP == 0x0;
+     71c:	04 91       	R4 = [P0];
+     71e:	0f 64       	R7 += 0x1;		/* (  1) */
+     720:	30 b3       	[SP + 0x30] = R0;
+     722:	0a 68       	P2 = 0x1 (X);		/*		P2=0x1(  1) */
+     724:	03 68       	P3 = 0x0 (X);		/*		P3=0x0(  0) */
+     726:	00 02       	R0 = CC;
+     728:	f4 b3       	[SP + 0x3c] = R4;
+     72a:	71 bf       	[SP + 0x34] = P1;
+     72c:	37 e6 25 00 	[SP + 0x94] = R7;
+     730:	32 e7 15 00 	[SP + 0x54] = P2;
+     734:	33 e7 1b 00 	[SP + 0x6c] = P3;
+     738:	32 e1 00 00 	I2 = 0x0 (X);		/*		I2=0x0 <_sift>(  0) */
+     73c:	b0 e6 ca 00 	B[SP + 0xca] = R0;
+     740:	37 e7 1d 00 	[SP + 0x74] = FP;
+     744:	b0 e4 ca 00 	R0 = B[SP + 0xca] (Z);
+     748:	08 02       	CC = R0;
+     74a:	db 18       	IF CC JUMP 0x900 <_component+0x434>;
+     74c:	48 e1 00 00 	P0.H = 0x0;		/* (  0)	P0=0x20 */
+			74e: R_BFIN_HUIMM16	.bss+0x5f82
+     750:	08 e1 82 5f 	P0.L = 0x5f82;		/* (24450)	P0=0x5f82 <_cells> */
+			752: R_BFIN_LUIMM16	.bss+0x5f82
+     754:	0f 68       	FP = 0x1 (X);		/*		FP=0x1(  1) */
+     756:	31 e5 1b 00 	P1 = [SP + 0x6c];
+     75a:	5f 32       	P3 = FP;
+     75c:	08 5a       	P0 = P0 + P1;
+     75e:	30 e7 1c 00 	[SP + 0x70] = P0;
+     762:	32 e5 1c 00 	P2 = [SP + 0x70];
+     766:	10 98       	R0 = B[P2++] (Z);
+     768:	00 0c       	CC = R0 == 0x0;
+     76a:	32 e7 1c 00 	[SP + 0x70] = P2;
+     76e:	c5 1c       	IF CC JUMP 0x8f8 <_component+0x42c> (BP);
+     770:	04 68       	P4 = 0x0 (X);		/*		P4=0x0(  0) */
+     772:	74 bd       	[SP + 0x14] = P4;
+     774:	33 e7 17 00 	[SP + 0x5c] = P3;
+     778:	07 20       	JUMP.S 0x786 <_component+0x2ba>;
+     77a:	72 ad       	P2 = [SP + 0x14];
+     77c:	83 68       	P3 = 0x10 (X);		/*		P3=0x10( 16) */
+     77e:	22 6c       	P2 += 0x4;		/* (  4) */
+     780:	5a 08       	CC = P2 == P3;
+     782:	72 bd       	[SP + 0x14] = P2;
+     784:	b8 18       	IF CC JUMP 0x8f4 <_component+0x428>;
+     786:	70 ad       	P0 = [SP + 0x14];
+     788:	74 ad       	P4 = [SP + 0x14];
+     78a:	2d e1 dc 00 	P5 = 0xdc (X);		/*		P5=0xdc(220) */
+     78e:	75 5b       	P5 = P5 + SP;
+     790:	2b e1 ec 00 	P3 = 0xec (X);		/*		P3=0xec(236) */
+     794:	85 5a       	P2 = P5 + P0;
+     796:	f3 5a       	P3 = P3 + SP;
+     798:	50 91       	P0 = [P2];
+     79a:	a3 5a       	P2 = P3 + P4;
+     79c:	2b e1 fc 00 	P3 = 0xfc (X);		/*		P3=0xfc(252) */
+     7a0:	31 e5 17 00 	P1 = [SP + 0x5c];
+     7a4:	f3 5a       	P3 = P3 + SP;
+     7a6:	55 91       	P5 = [P2];
+     7a8:	a3 5a       	P2 = P3 + P4;
+     7aa:	54 91       	P4 = [P2];
+     7ac:	01 5a       	P0 = P1 + P0;
+     7ae:	31 e5 15 00 	P1 = [SP + 0x54];
+     7b2:	73 ad       	P3 = [SP + 0x14];
+     7b4:	44 34       	I0 = P4;
+     7b6:	04 5d       	P4 = P4 + (P0 << 0x1);
+     7b8:	44 30       	R0 = P4;
+     7ba:	31 e4 14 00 	R1 = [SP + 0x50];
+     7be:	c1 40       	R1 *= R0;
+     7c0:	69 5b       	P5 = P1 + P5;
+     7c2:	29 e1 0c 01 	P1 = 0x10c (X);		/*		P1=0x10c(268) */
+     7c6:	71 5a       	P1 = P1 + SP;
+     7c8:	99 5a       	P2 = P1 + P3;
+     7ca:	53 91       	P3 = [P2];
+     7cc:	21 32       	P4 = R1;
+     7ce:	49 e1 00 00 	P1.H = 0x0;		/* (  0)	P1=0x10c */
+			7d0: R_BFIN_HUIMM16	.bss+0x58c0
+     7d2:	09 e1 c0 58 	P1.L = 0x58c0;		/* (22720)	P1=0x58c0 <_seen> */
+			7d4: R_BFIN_LUIMM16	.bss+0x58c0
+     7d6:	a9 5c       	P2 = P1 + (P5 << 0x1);
+     7d8:	9a 5a       	P2 = P2 + P3;
+     7da:	a2 5a       	P2 = P2 + P4;
+     7dc:	11 99       	R1 = B[P2] (Z);
+     7de:	01 0c       	CC = R1 == 0x0;
+     7e0:	cd 17       	IF !CC JUMP 0x77a <_component+0x2ae> (BP);
+     7e2:	48 30       	R1 = P0;
+     7e4:	08 52       	R0 = R0 - R1;
+     7e6:	f3 a1       	R3 = [SP + 0x1c];
+     7e8:	5d 5a       	P1 = P5 + P3;
+     7ea:	83 09       	CC = R3 < R0 (IU);
+     7ec:	51 30       	R2 = P1;
+     7ee:	1a 19       	IF CC JUMP 0xa22 <_component+0x556>;
+     7f0:	33 a2       	R3 = [SP + 0x20];
+     7f2:	93 09       	CC = R3 < R2 (IU);
+     7f4:	17 19       	IF CC JUMP 0xa22 <_component+0x556>;
+     7f6:	f6 a1       	R6 = [SP + 0x1c];
+     7f8:	1e 36       	B3 = R6;
+     7fa:	36 a2       	R6 = [SP + 0x20];
+     7fc:	26 34       	M0 = R6;
+     7fe:	76 a2       	R6 = [SP + 0x24];
+     800:	4c e1 00 00 	P4.H = 0x0;		/* (  0)	P4=0x0 <_sift> */
+			802: R_BFIN_HUIMM16	.bss+0x4c78
+     804:	0e 34       	I1 = R6;
+     806:	36 e4 1d 00 	R6 = [SP + 0x74];
+     80a:	0c e1 78 4c 	P4.L = 0x4c78;		/* (19576)	P4=0x4c78 <_loop> */
+			80c: R_BFIN_LUIMM16	.bss+0x4c78
+     80e:	1e 34       	I3 = R6;
+     810:	36 a1       	R6 = [SP + 0x10];
+     812:	34 e7 16 00 	[SP + 0x58] = P4;
+     816:	54 32       	P2 = P4;
+     818:	6b 30       	R5 = P3;
+     81a:	a0 30       	R4 = I0;
+     81c:	4d 30       	R1 = P5;
+     81e:	58 30       	R3 = P0;
+     820:	07 60       	R7 = 0x0 (X);		/*		R7=0x0(  0) */
+     822:	29 e1 0c 02 	P1 = 0x20c (X);		/*		P1=0x20c(524) */
+     826:	37 e5 14 00 	FP = [SP + 0x50];
+     82a:	45 36       	B0 = P5;
+     82c:	53 36       	B2 = P3;
+     82e:	0e 36       	B1 = R6;
+     830:	2a 32       	P5 = R2;
+     832:	c3 50       	R3 = R3 + R0;
+     834:	77 30       	R6 = FP;
+     836:	f3 40       	R3 *= R6;
+     838:	4b e1 00 00 	P3.H = 0x0;		/* (  0)	P3=0xfc */
+			83a: R_BFIN_HUIMM16	.bss+0x58c0
+     83c:	0b e1 c0 58 	P3.L = 0x58c0;		/* (22720)	P3=0x58c0 <_seen> */
+			83e: R_BFIN_LUIMM16	.bss+0x58c0
+     840:	2b 5b       	P4 = P3 + P5;
+     842:	19 32       	P3 = R1;
+     844:	2b 32       	P5 = R3;
+     846:	09 60       	R1 = 0x1 (X);		/*		R1=0x1(  1) */
+     848:	00 48       	CC = !BITTST (R0, 0x0);		/* bit  0 */
+     84a:	1c 5b       	P4 = P4 + P3;
+     84c:	2c 5b       	P4 = P4 + P5;
+     84e:	21 9b       	B[P4] = R1;
+     850:	7c 14       	IF !CC JUMP 0x948 <_component+0x47c> (BP);
+     852:	82 c6 f8 03 	R1 = R0 >>> 0x1;
+     856:	19 32       	P3 = R1;
+     858:	01 0c       	CC = R1 == 0x0;
+     85a:	fb 6f       	P3 += -0x1;		/* ( -1) */
+     85c:	1f 18       	IF CC JUMP 0x89a <_component+0x3ce>;
+     85e:	a3 32       	P4 = I3;
+     860:	5c 09       	CC = P4 <= P3;
+     862:	1c 1c       	IF CC JUMP 0x89a <_component+0x3ce> (BP);
+     864:	22 32       	P4 = R2;
+     866:	fc 6f       	P4 += -0x1;		/* ( -1) */
+     868:	5c 30       	R3 = P4;
+     86a:	fb 4e       	R3 >>= 0x1f;
+     86c:	2b 32       	P5 = R3;
+     86e:	65 5b       	P5 = P5 + P4;
+     870:	75 30       	R6 = P5;
+     872:	0e 4d       	R6 >>>= 0x1;
+     874:	2e 32       	P5 = R6;
+     876:	e1 32       	P4 = B1;
+     878:	6c 09       	CC = P4 <= P5;
+     87a:	10 1c       	IF CC JUMP 0x89a <_component+0x3ce> (BP);
+     87c:	9b 30       	R3 = I3;
+     87e:	de 40       	R6 *= R3;
+     880:	2e 32       	P5 = R6;
+     882:	4c e1 00 00 	P4.H = 0x0;		/* (  0)	P4=0x4c78 <_loop> */
+			884: R_BFIN_HUIMM16	.bss+0x5f82
+     886:	0c e1 82 5f 	P4.L = 0x5f82;		/* (24450)	P4=0x5f82 <_cells> */
+			888: R_BFIN_LUIMM16	.bss+0x5f82
+     88a:	dc 5a       	P3 = P4 + P3;
+     88c:	2b 5b       	P4 = P3 + P5;
+     88e:	23 99       	R3 = B[P4] (Z);
+     890:	03 0c       	CC = R3 == 0x0;
+     892:	04 1c       	IF CC JUMP 0x89a <_component+0x3ce> (BP);
+     894:	9b 30       	R3 = I3;
+     896:	0b 09       	CC = R3 <= R1;
+     898:	a6 10       	IF !CC JUMP 0x9e4 <_component+0x518>;
+     89a:	a4 43       	R4 = -R4;
+     89c:	11 60       	R1 = 0x2 (X);		/*		R1=0x2(  2) */
+     89e:	27 32       	P4 = R7;
+     8a0:	91 e6 04 00 	B[P2 + 0x4] = R1;
+     8a4:	48 30       	R1 = P0;
+     8a6:	01 08       	CC = R1 == R0;
+     8a8:	10 97       	W[P2] = R0;
+     8aa:	0c 6c       	P4 += 0x1;		/* (  1) */
+     8ac:	52 b4       	W[P2 + 0x2] = R2;
+     8ae:	72 18       	IF CC JUMP 0x992 <_component+0x4c6>;
+     8b0:	c4 51       	R7 = R4 + R0;
+     8b2:	95 51       	R6 = R5 + R2;
+     8b4:	f9 6f       	P1 += -0x1;		/* ( -1) */
+     8b6:	41 0c       	CC = P1 == 0x0;
+     8b8:	3b 10       	IF !CC JUMP 0x92e <_component+0x462>;
+     8ba:	82 30       	R0 = I2;
+     8bc:	00 48       	CC = !BITTST (R0, 0x0);		/* bit  0 */
+     8be:	0d 1c       	IF CC JUMP 0x8d8 <_component+0x40c> (BP);
+     8c0:	72 af       	P2 = [SP + 0x34];
+     8c2:	48 e1 00 00 	P0.H = 0x0;		/* (  0)	P0=0x5f82 <_cells> */
+			8c4: R_BFIN_HUIMM16	.bss+0x20
+     8c6:	49 e1 00 00 	P1.H = 0x0;		/* (  0)	P1=0x20c */
+			8c8: R_BFIN_HUIMM16	.bss+0x8
+     8ca:	f2 a3       	R2 = [SP + 0x3c];
+     8cc:	08 e1 20 00 	P0.L = 0x20;		/* ( 32)	P0=0x20 */
+			8ce: R_BFIN_LUIMM16	.bss+0x20
+     8d0:	09 e1 08 00 	P1.L = 0x8;		/* (  8)	P1=0x8 */
+			8d2: R_BFIN_LUIMM16	.bss+0x8
+     8d4:	02 93       	[P0] = R2;
+     8d6:	4a 93       	[P1] = P2;
+     8d8:	00 60       	R0 = 0x0 (X);		/*		R0=0x0(  0) */
+     8da:	29 e1 1c 01 	P1 = 0x11c (X);		/*		P1=0x11c(284) */
+     8de:	8e 5b       	SP = SP + P1;
+     8e0:	77 90       	FP = [SP++];
+     8e2:	27 01       	RETS = [SP++];
+     8e4:	a3 05       	(R7:4, P5:3) = [SP++];
+     8e6:	10 00       	RTS;
+     8e8:	42 30       	R0 = P2;
+     8ea:	00 48       	CC = !BITTST (R0, 0x0);		/* bit  0 */
+     8ec:	f6 1b       	IF CC JUMP 0x8d8 <_component+0x40c>;
+     8ee:	80 32       	P0 = I0;
+     8f0:	01 93       	[P0] = R1;
+     8f2:	f3 2f       	JUMP.S 0x8d8 <_component+0x40c>;
+     8f4:	33 e5 17 00 	P3 = [SP + 0x5c];
+     8f8:	34 af       	P4 = [SP + 0x30];
+     8fa:	13 6c       	P3 += 0x2;		/* (  2) */
+     8fc:	5c 08       	CC = P4 == P3;
+     8fe:	32 17       	IF !CC JUMP 0x762 <_component+0x296> (BP);
+     900:	31 e5 15 00 	P1 = [SP + 0x54];
+     904:	35 e5 1b 00 	P5 = [SP + 0x6c];
+     908:	30 e5 1d 00 	P0 = [SP + 0x74];
+     90c:	32 e5 25 00 	P2 = [SP + 0x94];
+     910:	11 6c       	P1 += 0x2;		/* (  2) */
+     912:	31 e7 15 00 	[SP + 0x54] = P1;
+     916:	45 5b       	P5 = P5 + P0;
+     918:	4a 08       	CC = P2 == P1;
+     91a:	35 e7 1b 00 	[SP + 0x6c] = P5;
+     91e:	13 17       	IF !CC JUMP 0x744 <_component+0x278> (BP);
+     920:	8a 30       	R1 = I2;
+     922:	01 48       	CC = !BITTST (R1, 0x0);		/* bit  0 */
+     924:	8f 10       	IF !CC JUMP 0xa42 <_component+0x576>;
+     926:	08 60       	R0 = 0x1 (X);		/*		R0=0x1(  1) */
+     928:	d9 2f       	JUMP.S 0x8da <_component+0x40e>;
+     92a:	00 60       	R0 = 0x0 (X);		/*		R0=0x0(  0) */
+     92c:	28 2e       	JUMP.S 0x57c <_component+0xb0>;
+     92e:	cb 30       	R1 = B3;
+     930:	b9 09       	CC = R1 < R7 (IU);
+     932:	68 18       	IF CC JUMP 0xa02 <_component+0x536>;
+     934:	18 30       	R3 = R0;
+     936:	84 30       	R0 = M0;
+     938:	b0 09       	CC = R0 < R6 (IU);
+     93a:	32 6c       	P2 += 0x6;		/* (  6) */
+     93c:	0a 30       	R1 = R2;
+     93e:	5e 18       	IF CC JUMP 0x9fa <_component+0x52e>;
+     940:	07 30       	R0 = R7;
+     942:	16 30       	R2 = R6;
+     944:	7c 30       	R7 = P4;
+     946:	75 2f       	JUMP.S 0x830 <_component+0x364>;
+     948:	82 c6 fa 03 	R1 = R2 >>> 0x1;
+     94c:	29 32       	P5 = R1;
+     94e:	01 0c       	CC = R1 == 0x0;
+     950:	fd 6f       	P5 += -0x1;		/* ( -1) */
+     952:	1d 18       	IF CC JUMP 0x98c <_component+0x4c0>;
+     954:	30 30       	R6 = R0;
+     956:	fe 67       	R6 += -0x1;		/* ( -1) */
+     958:	0e 4d       	R6 >>>= 0x1;
+     95a:	9b 30       	R3 = I3;
+     95c:	33 09       	CC = R3 <= R6;
+     95e:	2e 34       	M1 = R6;
+     960:	16 1c       	IF CC JUMP 0x98c <_component+0x4c0> (BP);
+     962:	d9 32       	P3 = B1;
+     964:	6b 09       	CC = P3 <= P5;
+     966:	13 1c       	IF CC JUMP 0x98c <_component+0x4c0> (BP);
+     968:	5d 30       	R3 = P5;
+     96a:	b3 30       	R6 = I3;
+     96c:	f3 40       	R3 *= R6;
+     96e:	4b e1 00 00 	P3.H = 0x0;		/* (  0)	P3=0x58c0 <_seen> */
+			970: R_BFIN_HUIMM16	.bss+0x5f82
+     972:	0b e1 82 5f 	P3.L = 0x5f82;		/* (24450)	P3=0x5f82 <_cells> */
+			974: R_BFIN_LUIMM16	.bss+0x5f82
+     976:	ad 32       	P5 = M1;
+     978:	2b 5b       	P4 = P3 + P5;
+     97a:	1b 32       	P3 = R3;
+     97c:	1c 5b       	P4 = P4 + P3;
+     97e:	26 99       	R6 = B[P4] (Z);
+     980:	26 32       	P4 = R6;
+     982:	44 0c       	CC = P4 == 0x0;
+     984:	04 1c       	IF CC JUMP 0x98c <_component+0x4c0> (BP);
+     986:	f1 30       	R6 = B1;
+     988:	0e 09       	CC = R6 <= R1;
+     98a:	0f 10       	IF !CC JUMP 0x9a8 <_component+0x4dc>;
+     98c:	ad 43       	R5 = -R5;
+     98e:	09 60       	R1 = 0x1 (X);		/*		R1=0x1(  1) */
+     990:	87 2f       	JUMP.S 0x89e <_component+0x3d2>;
+     992:	d8 30       	R3 = B0;
+     994:	13 08       	CC = R3 == R2;
+     996:	8d 17       	IF !CC JUMP 0x8b0 <_component+0x3e4> (BP);
+     998:	b0 30       	R6 = I0;
+     99a:	34 08       	CC = R4 == R6;
+     99c:	8a 17       	IF !CC JUMP 0x8b0 <_component+0x3e4> (BP);
+     99e:	ca 30       	R1 = B2;
+     9a0:	0d 08       	CC = R5 == R1;
+     9a2:	5e 18       	IF CC JUMP 0xa5e <_component+0x592>;
+     9a4:	a0 30       	R4 = I0;
+     9a6:	85 2f       	JUMP.S 0x8b0 <_component+0x3e4>;
+     9a8:	4b e1 00 00 	P3.H = 0x0;		/* (  0)	P3=0x5f82 <_cells> */
+			9aa: R_BFIN_HUIMM16	.bss+0x5f82
+     9ac:	0b e1 82 5f 	P3.L = 0x5f82;		/* (24450)	P3=0x5f82 <_cells> */
+			9ae: R_BFIN_LUIMM16	.bss+0x5f82
+     9b0:	a3 32       	P4 = I3;
+     9b2:	63 5b       	P5 = P3 + P4;
+     9b4:	9d 32       	P3 = M1;
+     9b6:	5d 5b       	P5 = P5 + P3;
+     9b8:	1b 32       	P3 = R3;
+     9ba:	1d 5b       	P4 = P5 + P3;
+     9bc:	21 99       	R1 = B[P4] (Z);
+     9be:	01 0c       	CC = R1 == 0x0;
+     9c0:	e6 1f       	IF CC JUMP 0x98c <_component+0x4c0> (BP);
+     9c2:	18 32       	P3 = R0;
+     9c4:	89 30       	R1 = I1;
+     9c6:	d1 40       	R1 *= R2;
+     9c8:	4d e1 00 00 	P5.H = 0x0;		/* (  0)	P5=0xdc */
+			9ca: R_BFIN_HUIMM16	.bss+0x5e19
+     9cc:	0d e1 19 5e 	P5.L = 0x5e19;		/* (24089)	P5=0x5e19 <_states> */
+			9ce: R_BFIN_LUIMM16	.bss+0x5e19
+     9d0:	1d 5b       	P4 = P5 + P3;
+     9d2:	29 32       	P5 = R1;
+     9d4:	2c 5b       	P4 = P4 + P5;
+     9d6:	61 99       	R1 = B[P4] (X);
+     9d8:	4b 43       	R3 = R1.B (Z);
+     9da:	0b 0c       	CC = R3 == 0x1;
+     9dc:	d8 1b       	IF CC JUMP 0x98c <_component+0x4c0>;
+     9de:	13 0c       	CC = R3 == 0x2;
+     9e0:	5f 17       	IF !CC JUMP 0x89e <_component+0x3d2> (BP);
+     9e2:	5c 2f       	JUMP.S 0x89a <_component+0x3ce>;
+     9e4:	46 e1 00 00 	R6.H = 0x0;		/* (  0)	R6=0x82(130) */
+			9e6: R_BFIN_HUIMM16	.bss+0x5f82
+     9e8:	06 e1 82 5f 	R6.L = 0x5f82;		/* (24450)	R6=0x5f82 <_cells>(24450) */
+			9ea: R_BFIN_LUIMM16	.bss+0x5f82
+     9ec:	4e 50       	R1 = R6 + R1;
+     9ee:	19 32       	P3 = R1;
+     9f0:	2b 5b       	P4 = P3 + P5;
+     9f2:	21 99       	R1 = B[P4] (Z);
+     9f4:	01 0c       	CC = R1 == 0x0;
+     9f6:	e6 17       	IF !CC JUMP 0x9c2 <_component+0x4f6> (BP);
+     9f8:	51 2f       	JUMP.S 0x89a <_component+0x3ce>;
+     9fa:	8a 30       	R1 = I2;
+     9fc:	01 48       	CC = !BITTST (R1, 0x0);		/* bit  0 */
+     9fe:	6d 1f       	IF CC JUMP 0x8d8 <_component+0x40c> (BP);
+     a00:	60 2f       	JUMP.S 0x8c0 <_component+0x3f4>;
+     a02:	92 30       	R2 = I2;
+     a04:	02 48       	CC = !BITTST (R2, 0x0);		/* bit  0 */
+     a06:	69 1f       	IF CC JUMP 0x8d8 <_component+0x40c> (BP);
+     a08:	72 af       	P2 = [SP + 0x34];
+     a0a:	48 e1 00 00 	P0.H = 0x0;		/* (  0)	P0=0x20 */
+			a0c: R_BFIN_HUIMM16	.bss+0x20
+     a0e:	49 e1 00 00 	P1.H = 0x0;		/* (  0)	P1=0x11c */
+			a10: R_BFIN_HUIMM16	.bss+0x8
+     a12:	f3 a3       	R3 = [SP + 0x3c];
+     a14:	08 e1 20 00 	P0.L = 0x20;		/* ( 32)	P0=0x20 */
+			a16: R_BFIN_LUIMM16	.bss+0x20
+     a18:	09 e1 08 00 	P1.L = 0x8;		/* (  8)	P1=0x8 */
+			a1a: R_BFIN_LUIMM16	.bss+0x8
+     a1c:	03 93       	[P0] = R3;
+     a1e:	4a 93       	[P1] = P2;
+     a20:	5c 2f       	JUMP.S 0x8d8 <_component+0x40c>;
+     a22:	a2 30       	R4 = I2;
+     a24:	04 48       	CC = !BITTST (R4, 0x0);		/* bit  0 */
+     a26:	59 1f       	IF CC JUMP 0x8d8 <_component+0x40c> (BP);
+     a28:	f6 a3       	R6 = [SP + 0x3c];
+     a2a:	48 e1 00 00 	P0.H = 0x0;		/* (  0)	P0=0x20 */
+			a2c: R_BFIN_HUIMM16	.bss+0x20
+     a2e:	08 e1 20 00 	P0.L = 0x20;		/* ( 32)	P0=0x20 */
+			a30: R_BFIN_LUIMM16	.bss+0x20
+     a32:	06 93       	[P0] = R6;
+     a34:	72 af       	P2 = [SP + 0x34];
+     a36:	49 e1 00 00 	P1.H = 0x0;		/* (  0)	P1=0x8 */
+			a38: R_BFIN_HUIMM16	.bss+0x8
+     a3a:	09 e1 08 00 	P1.L = 0x8;		/* (  8)	P1=0x8 */
+			a3c: R_BFIN_LUIMM16	.bss+0x8
+     a3e:	4a 93       	[P1] = P2;
+     a40:	4c 2f       	JUMP.S 0x8d8 <_component+0x40c>;
+     a42:	72 af       	P2 = [SP + 0x34];
+     a44:	48 e1 00 00 	P0.H = 0x0;		/* (  0)	P0=0x20 */
+			a46: R_BFIN_HUIMM16	.bss+0x20
+     a48:	49 e1 00 00 	P1.H = 0x0;		/* (  0)	P1=0x8 */
+			a4a: R_BFIN_HUIMM16	.bss+0x8
+     a4c:	f2 a3       	R2 = [SP + 0x3c];
+     a4e:	08 e1 20 00 	P0.L = 0x20;		/* ( 32)	P0=0x20 */
+			a50: R_BFIN_LUIMM16	.bss+0x20
+     a52:	09 e1 08 00 	P1.L = 0x8;		/* (  8)	P1=0x8 */
+			a54: R_BFIN_LUIMM16	.bss+0x8
+     a56:	02 93       	[P0] = R2;
+     a58:	4a 93       	[P1] = P2;
+     a5a:	08 60       	R0 = 0x1 (X);		/*		R0=0x1(  1) */
+     a5c:	3f 2f       	JUMP.S 0x8da <_component+0x40e>;
+     a5e:	48 e1 00 00 	P0.H = 0x0;		/* (  0)	P0=0x20 */
+			a60: R_BFIN_HUIMM16	.bss+0x18
+     a62:	08 e1 18 00 	P0.L = 0x18;		/* ( 24)	P0=0x18 */
+			a64: R_BFIN_LUIMM16	.bss+0x18
+     a66:	40 91       	P0 = [P0];
+     a68:	23 e1 bf 00 	R3 = 0xbf (X);		/*		R3=0xbf(191) */
+     a6c:	50 30       	R2 = P0;
+     a6e:	1a 09       	CC = R2 <= R3;
+     a70:	30 e7 20 00 	[SP + 0x80] = P0;
+     a74:	d7 13       	IF !CC JUMP 0xa22 <_component+0x556>;
+     a76:	f2 a3       	R2 = [SP + 0x3c];
+     a78:	02 30       	R0 = R2;
+     a7a:	18 4f       	R0 <<= 0x3;
+     a7c:	41 e1 00 00 	R1.H = 0x0;		/* (  0)	R1=0x1(  1) */
+			a7e: R_BFIN_HUIMM16	.bss+0x2c8
+     a80:	50 41       	R0 = (R0 + R2) << 0x2;
+     a82:	33 e5 20 00 	P3 = [SP + 0x80];
+     a86:	01 e1 c8 02 	R1.L = 0x2c8;		/* (712)	R1=0x2c8(712) */
+			a88: R_BFIN_LUIMM16	.bss+0x2c8
+     a8a:	48 50       	R1 = R0 + R1;
+     a8c:	02 30       	R0 = R2;
+     a8e:	4a e1 00 00 	P2.H = 0x0;		/* (  0)	P2=0x1 */
+			a90: R_BFIN_HUIMM16	.bss+0xc
+     a92:	08 64       	R0 += 0x1;		/* (  1) */
+     a94:	0a e1 0c 00 	P2.L = 0xc;		/* ( 12)	P2=0xc */
+			a96: R_BFIN_LUIMM16	.bss+0xc
+     a98:	38 50       	R0 = R0 + R7;
+     a9a:	00 cc 24 c8 	R4 = R4 -|- R4 || [P2] = P3 || NOP;
+     a9e:	53 93 00 00 
+     aa2:	32 e6 34 00 	[SP + 0xd0] = R2;
+     aa6:	31 e6 1a 00 	[SP + 0x68] = R1;
+     aaa:	30 e6 36 00 	[SP + 0xd8] = R0;
+     aae:	74 b3       	[SP + 0x34] = R4;
+     ab0:	34 e7 2d 00 	[SP + 0xb4] = P4;
+     ab4:	f6 a3       	R6 = [SP + 0x3c];
+     ab6:	20 e1 0b 02 	R0 = 0x20b (X);		/*		R0=0x20b(523) */
+     aba:	06 09       	CC = R6 <= R0;
+     abc:	02 1c       	IF CC JUMP 0xac0 <_component+0x5f4> (BP);
+     abe:	c9 22       	JUMP.S 0x1050 <_component+0xb84>;
+     ac0:	f4 a3       	R4 = [SP + 0x3c];
+     ac2:	0c 68       	P4 = 0x1 (X);		/*		P4=0x1(  1) */
+     ac4:	32 e4 2d 00 	R2 = [SP + 0xb4];
+     ac8:	33 e4 34 00 	R3 = [SP + 0xd0];
+     acc:	1a 52       	R0 = R2 - R3;
+     ace:	f8 67       	R0 += -0x1;		/* ( -1) */
+     ad0:	0a 30       	R1 = R2;
+     ad2:	20 50       	R0 = R0 + R4;
+     ad4:	ff e3 96 fa 	CALL 0x0 <_sift>;
+			ad6: R_BFIN_PCREL24	___modsi3
+     ad8:	18 32       	P3 = R0;
+     ada:	31 e5 16 00 	P1 = [SP + 0x58];
+     ade:	32 e4 34 00 	R2 = [SP + 0xd0];
+     ae2:	4c 30       	R1 = P4;
+     ae4:	f3 a3       	R3 = [SP + 0x3c];
+     ae6:	11 52       	R0 = R1 - R2;
+     ae8:	48 e1 00 00 	P0.H = 0x0;		/* (  0)	P0=0x18 */
+			aea: R_BFIN_HUIMM16	.bss+0x4c78
+     aec:	08 e1 78 4c 	P0.L = 0x4c78;		/* (19576)	P0=0x4c78 <_loop> */
+			aee: R_BFIN_LUIMM16	.bss+0x4c78
+     af0:	31 e4 2d 00 	R1 = [SP + 0xb4];
+     af4:	18 50       	R0 = R0 + R3;
+     af6:	db 5c       	P3 = P3 + (P3 << 0x1);
+     af8:	4d 95       	R5 = W[P1] (X);
+     afa:	4c a8       	R4 = W[P1 + 0x2] (X);
+     afc:	d8 5c       	P3 = P0 + (P3 << 0x1);
+     afe:	8f e5 04 00 	R7 = B[P1 + 0x4] (X);
+     b02:	ff e3 7f fa 	CALL 0x0 <_sift>;
+			b04: R_BFIN_PCREL24	___modsi3
+     b06:	10 32       	P2 = R0;
+     b08:	21 e1 00 07 	R1 = 0x700 (X);		/*		R1=0x700(1792) */
+     b0c:	a0 42       	R0 = R4.L (X);
+     b0e:	aa 42       	R2 = R5.L (X);
+     b10:	0c cb a9 00 	R3 = R5.L * R1.L (IS) || R6 = W[P3 + 0x2] (X) || NOP;
+     b14:	5e a8 00 00 
+     b18:	08 32       	P1 = R0;
+     b1a:	0c cb 21 00 	R1 = R4.L * R1.L (IS) || R0 = W[P3] (X) || NOP;
+     b1e:	58 95 00 00 
+     b22:	f4 a3       	R4 = [SP + 0x3c];
+     b24:	48 e1 00 00 	P0.H = 0x0;		/* (  0)	P0=0x4c78 <_loop> */
+			b26: R_BFIN_HUIMM16	.bss+0x4c78
+     b28:	10 50       	R0 = R0 + R2;
+     b2a:	08 e1 78 4c 	P0.L = 0x4c78;		/* (19576)	P0=0x4c78 <_loop> */
+			b2c: R_BFIN_LUIMM16	.bss+0x4c78
+     b2e:	0c 64       	R4 += 0x1;		/* (  1) */
+     b30:	92 5c       	P2 = P2 + (P2 << 0x1);
+     b32:	90 5c       	P2 = P0 + (P2 << 0x1);
+     b34:	f4 b3       	[SP + 0x3c] = R4;
+     b36:	30 e5 1a 00 	P0 = [SP + 0x68];
+     b3a:	82 c6 18 88 	R4 = R0 << 0x3;
+     b3e:	04 53       	R4 = R4 - R0;
+     b40:	3c 4f       	R4 <<= 0x7;
+     b42:	b0 a2       	R0 = [SP + 0x28];
+     b44:	20 50       	R0 = R0 + R4;
+     b46:	30 e6 23 00 	[SP + 0x8c] = R0;
+     b4a:	00 93       	[P0] = R0;
+     b4c:	b0 42       	R0 = R6.L (X);
+     b4e:	71 30       	R6 = P1;
+     b50:	30 50       	R0 = R0 + R6;
+     b52:	82 c6 18 8c 	R6 = R0 << 0x3;
+     b56:	86 53       	R6 = R6 - R0;
+     b58:	3e 4f       	R6 <<= 0x7;
+     b5a:	f0 a2       	R0 = [SP + 0x2c];
+     b5c:	30 50       	R0 = R0 + R6;
+     b5e:	30 e6 24 00 	[SP + 0x90] = R0;
+     b62:	40 b0       	[P0 + 0x4] = R0;
+     b64:	50 95       	R0 = W[P2] (X);
+     b66:	10 50       	R0 = R0 + R2;
+     b68:	82 ce 18 8a 	R5 = R0 << 0x3 || R2 = [SP + 0x28] || NOP;
+     b6c:	b2 a2 00 00 
+     b70:	45 53       	R5 = R5 - R0;
+     b72:	3d 4f       	R5 <<= 0x7;
+     b74:	aa 50       	R2 = R2 + R5;
+     b76:	32 e6 27 00 	[SP + 0x9c] = R2;
+     b7a:	82 b1       	[P0 + 0x18] = R2;
+     b7c:	41 30       	R0 = P1;
+     b7e:	52 a8       	R2 = W[P2 + 0x2] (X);
+     b80:	82 50       	R2 = R2 + R0;
+     b82:	82 c6 1a 80 	R0 = R2 << 0x3;
+     b86:	10 52       	R0 = R0 - R2;
+     b88:	38 4f       	R0 <<= 0x7;
+     b8a:	f2 a2       	R2 = [SP + 0x2c];
+     b8c:	82 50       	R2 = R2 + R0;
+     b8e:	23 53       	R4 = R3 - R4;
+     b90:	32 e6 28 00 	[SP + 0xa0] = R2;
+     b94:	c2 b1       	[P0 + 0x1c] = R2;
+     b96:	82 c6 1c 84 	R2 = R4 << 0x3;
+     b9a:	a2 50       	R2 = R2 + R4;
+     b9c:	32 4f       	R2 <<= 0x6;
+     b9e:	52 4d       	R2 >>>= 0xa;
+     ba0:	b1 53       	R6 = R1 - R6;
+     ba2:	32 e6 2e 00 	[SP + 0xb8] = R2;
+     ba6:	34 e4 23 00 	R4 = [SP + 0x8c];
+     baa:	14 51       	R4 = R4 + R2;
+     bac:	82 ce 1e 84 	R2 = R6 << 0x3 || [P0 + 0x8] = R4 || NOP;
+     bb0:	84 b0 00 00 
+     bb4:	41 52       	R1 = R1 - R0;
+     bb6:	b2 50       	R2 = R2 + R6;
+     bb8:	82 c6 19 80 	R0 = R1 << 0x3;
+     bbc:	32 4f       	R2 <<= 0x6;
+     bbe:	52 4d       	R2 >>>= 0xa;
+     bc0:	08 50       	R0 = R0 + R1;
+     bc2:	36 e4 24 00 	R6 = [SP + 0x90];
+     bc6:	96 51       	R6 = R6 + R2;
+     bc8:	30 4f       	R0 <<= 0x6;
+     bca:	7f 43       	R7 = R7.B (Z);
+     bcc:	50 4d       	R0 >>>= 0xa;
+     bce:	34 e6 29 00 	[SP + 0xa4] = R4;
+     bd2:	36 e6 2a 00 	[SP + 0xa8] = R6;
+     bd6:	c6 b0       	[P0 + 0xc] = R6;
+     bd8:	34 e4 28 00 	R4 = [SP + 0xa0];
+     bdc:	b6 e5 80 00 	R6 = B[SP + 0x80] (X);
+     be0:	04 51       	R4 = R4 + R0;
+     be2:	30 e6 31 00 	[SP + 0xc4] = R0;
+     be6:	71 43       	R1 = R6.B (Z);
+     be8:	b8 43       	R0 = -R7;
+     bea:	41 4f       	R1 <<= 0x8;
+     bec:	f8 4e       	R0 >>= 0x1f;
+     bee:	eb 52       	R3 = R3 - R5;
+     bf0:	08 56       	R0 = R0 | R1;
+     bf2:	07 0c       	CC = R7 == 0x0;
+     bf4:	32 e6 2f 00 	[SP + 0xbc] = R2;
+     bf8:	40 e6 10 00 	W[P0 + 0x20] = R0;
+     bfc:	82 ce 1b 84 	R2 = R3 << 0x3 || [P0 + 0x14] = R4 || NOP;
+     c00:	44 b1 00 00 
+     c04:	60 60       	R0 = 0xc (X);		/*		R0=0xc( 12) */
+     c06:	44 07       	IF CC R0 = P4;
+     c08:	9a 50       	R2 = R2 + R3;
+     c0a:	34 e5 24 00 	P4 = [SP + 0x90];
+     c0e:	32 4f       	R2 <<= 0x6;
+     c10:	52 4d       	R2 >>>= 0xa;
+     c12:	33 e4 27 00 	R3 = [SP + 0x9c];
+     c16:	30 e6 33 00 	[SP + 0xcc] = R0;
+     c1a:	08 64       	R0 += 0x1;		/* (  1) */
+     c1c:	32 e6 30 00 	[SP + 0xc0] = R2;
+     c20:	34 e6 2c 00 	[SP + 0xb0] = R4;
+     c24:	93 50       	R2 = R3 + R2;
+     c26:	50 4f       	R0 <<= 0xa;
+     c28:	73 a3       	R3 = [SP + 0x34];
+     c2a:	24 e1 00 04 	R4 = 0x400 (X);		/*		R4=0x400(1024) */
+     c2e:	37 e6 26 00 	[SP + 0x98] = R7;
+     c32:	32 e6 2b 00 	[SP + 0xac] = R2;
+     c36:	82 ce 03 ce 	R7 = ROT R3 BY 0x0 || [P0 + 0x10] = R2 || NOP;
+     c3a:	02 b1 00 00 
+     c3e:	b6 e6 cb 00 	B[SP + 0xcb] = R6;
+     c42:	30 e6 35 00 	[SP + 0xd4] = R0;
+     c46:	35 e4 23 00 	R5 = [SP + 0x8c];
+     c4a:	34 e6 1e 00 	[SP + 0x78] = R4;
+     c4e:	5c 30       	R3 = P4;
+     c50:	36 e4 26 00 	R6 = [SP + 0x98];
+     c54:	06 0c       	CC = R6 == 0x0;
+     c56:	ca 1d       	IF CC JUMP 0xfea <_component+0xb1e> (BP);
+     c58:	31 e4 33 00 	R1 = [SP + 0xcc];
+     c5c:	30 e4 1e 00 	R0 = [SP + 0x78];
+     c60:	f3 b0       	[SP + 0xc] = R3;
+     c62:	ff e3 cf f9 	CALL 0x0 <_sift>;
+			c64: R_BFIN_PCREL24	___divsi3
+     c66:	82 ce 00 c2 	R1 = ROT R0 BY 0x0 || R3 = [SP + 0xc] || NOP;
+     c6a:	f3 a0 00 00 
+     c6e:	30 e4 2e 00 	R0 = [SP + 0xb8];
+     c72:	c8 40       	R0 *= R1;
+     c74:	32 e4 23 00 	R2 = [SP + 0x8c];
+     c78:	50 4d       	R0 >>>= 0xa;
+     c7a:	10 50       	R0 = R0 + R2;
+     c7c:	34 e4 2b 00 	R4 = [SP + 0xac];
+     c80:	32 e4 29 00 	R2 = [SP + 0xa4];
+     c84:	94 53       	R6 = R4 - R2;
+     c86:	16 30       	R2 = R6;
+     c88:	ca 40       	R2 *= R1;
+     c8a:	34 e4 29 00 	R4 = [SP + 0xa4];
+     c8e:	52 4d       	R2 >>>= 0xa;
+     c90:	a2 50       	R2 = R2 + R4;
+     c92:	02 53       	R4 = R2 - R0;
+     c94:	cc 40       	R4 *= R1;
+     c96:	54 4d       	R4 >>>= 0xa;
+     c98:	04 51       	R4 = R4 + R0;
+     c9a:	30 e4 30 00 	R0 = [SP + 0xc0];
+     c9e:	86 43       	R6 = -R0;
+     ca0:	06 30       	R0 = R6;
+     ca2:	c8 40       	R0 *= R1;
+     ca4:	82 c6 b0 0d 	R6 = R0 >>> 0xa;
+     ca8:	30 e4 2b 00 	R0 = [SP + 0xac];
+     cac:	86 51       	R6 = R6 + R0;
+     cae:	16 52       	R0 = R6 - R2;
+     cb0:	c8 40       	R0 *= R1;
+     cb2:	50 4d       	R0 >>>= 0xa;
+     cb4:	10 50       	R0 = R0 + R2;
+     cb6:	20 52       	R0 = R0 - R4;
+     cb8:	c8 40       	R0 *= R1;
+     cba:	50 4d       	R0 >>>= 0xa;
+     cbc:	20 50       	R0 = R0 + R4;
+     cbe:	30 e6 21 00 	[SP + 0x84] = R0;
+     cc2:	30 e4 2f 00 	R0 = [SP + 0xbc];
+     cc6:	c8 40       	R0 *= R1;
+     cc8:	32 e4 24 00 	R2 = [SP + 0x90];
+     ccc:	50 4d       	R0 >>>= 0xa;
+     cce:	10 50       	R0 = R0 + R2;
+     cd0:	34 e4 2c 00 	R4 = [SP + 0xb0];
+     cd4:	32 e4 2a 00 	R2 = [SP + 0xa8];
+     cd8:	94 53       	R6 = R4 - R2;
+     cda:	16 30       	R2 = R6;
+     cdc:	ca 40       	R2 *= R1;
+     cde:	34 e4 2a 00 	R4 = [SP + 0xa8];
+     ce2:	52 4d       	R2 >>>= 0xa;
+     ce4:	a2 50       	R2 = R2 + R4;
+     ce6:	02 53       	R4 = R2 - R0;
+     ce8:	cc 40       	R4 *= R1;
+     cea:	54 4d       	R4 >>>= 0xa;
+     cec:	04 51       	R4 = R4 + R0;
+     cee:	30 e4 31 00 	R0 = [SP + 0xc4];
+     cf2:	86 43       	R6 = -R0;
+     cf4:	06 30       	R0 = R6;
+     cf6:	c8 40       	R0 *= R1;
+     cf8:	82 c6 b0 0d 	R6 = R0 >>> 0xa;
+     cfc:	30 e4 2c 00 	R0 = [SP + 0xb0];
+     d00:	86 51       	R6 = R6 + R0;
+     d02:	16 52       	R0 = R6 - R2;
+     d04:	c8 40       	R0 *= R1;
+     d06:	50 4d       	R0 >>>= 0xa;
+     d08:	10 50       	R0 = R0 + R2;
+     d0a:	20 52       	R0 = R0 - R4;
+     d0c:	c8 40       	R0 *= R1;
+     d0e:	50 4d       	R0 >>>= 0xa;
+     d10:	20 50       	R0 = R0 + R4;
+     d12:	30 e6 22 00 	[SP + 0x88] = R0;
+     d16:	36 e4 21 00 	R6 = [SP + 0x84];
+     d1a:	ae 53       	R6 = R6 - R5;
+     d1c:	30 e4 22 00 	R0 = [SP + 0x88];
+     d20:	18 52       	R0 = R0 - R3;
+     d22:	0e 30       	R1 = R6;
+     d24:	f1 40       	R1 *= R6;
+     d26:	38 32       	FP = R0;
+     d28:	c0 40       	R0 *= R0;
+     d2a:	fa 63       	R2 = -0x1 (X);		/*		R2=0xffffffff( -1) */
+     d2c:	41 50       	R1 = R1 + R0;
+     d2e:	42 e1 ff 3f 	R2.H = 0x3fff;		/* (16383)	R2=0x3fffffff(1073741823) */
+     d32:	08 60       	R0 = 0x1 (X);		/*		R0=0x1(  1) */
+     d34:	11 09       	CC = R1 <= R2;
+     d36:	26 32       	P4 = R6;
+     d38:	f0 4f       	R0 <<= 0x1e;
+     d3a:	06 10       	IF !CC JUMP 0xd46 <_component+0x87a>;
+     d3c:	10 4e       	R0 >>= 0x2;
+     d3e:	81 09       	CC = R1 < R0 (IU);
+     d40:	fe 1f       	IF CC JUMP 0xd3c <_component+0x870> (BP);
+     d42:	00 0c       	CC = R0 == 0x0;
+     d44:	38 19       	IF CC JUMP 0xfb4 <_component+0xae8>;
+     d46:	03 68       	P3 = 0x0 (X);		/*		P3=0x0(  0) */
+     d48:	63 30       	R4 = P3;
+     d4a:	a0 50       	R2 = R0 + R4;
+     d4c:	0a 0a       	CC = R2 <= R1 (IU);
+     d4e:	1b 45       	P3 = P3 >> 0x1;
+     d50:	04 14       	IF !CC JUMP 0xd58 <_component+0x88c> (BP);
+     d52:	00 32       	P0 = R0;
+     d54:	51 52       	R1 = R1 - R2;
+     d56:	c3 5a       	P3 = P3 + P0;
+     d58:	10 4e       	R0 >>= 0x2;
+     d5a:	00 0c       	CC = R0 == 0x0;
+     d5c:	f6 17       	IF !CC JUMP 0xd48 <_component+0x87c> (BP);
+     d5e:	57 30       	R2 = FP;
+     d60:	4c 30       	R1 = P4;
+     d62:	07 cc 08 80 	R0 = ABS R1 || [SP + 0xc] = R3 || NOP;
+     d66:	f3 b0 00 00 
+     d6a:	07 c4 10 82 	R1 = ABS R2;
+     d6e:	07 c4 01 00 	R0 = MAX (R0, R1);
+     d72:	21 e1 60 00 	R1 = 0x60 (X);		/*		R1=0x60( 96) */
+     d76:	ff e3 45 f9 	CALL 0x0 <_sift>;
+			d78: R_BFIN_PCREL24	___divsi3
+     d7a:	20 30       	R4 = R0;
+     d7c:	0c 64       	R4 += 0x1;		/* (  1) */
+     d7e:	0c 30       	R1 = R4;
+     d80:	30 30       	R6 = R0;
+     d82:	43 30       	R0 = P3;
+     d84:	ff e3 3e f9 	CALL 0x0 <_sift>;
+			d86: R_BFIN_PCREL24	___divsi3
+     d88:	b0 b1       	[SP + 0x18] = R0;
+     d8a:	0c 30       	R1 = R4;
+     d8c:	43 30       	R0 = P3;
+     d8e:	ff e3 39 f9 	CALL 0x0 <_sift>;
+			d90: R_BFIN_PCREL24	___modsi3
+     d92:	70 af       	P0 = [SP + 0x34];
+     d94:	b0 b3       	[SP + 0x38] = R0;
+     d96:	f3 a0       	R3 = [SP + 0xc];
+     d98:	18 5a       	P0 = P0 + P3;
+     d9a:	70 bf       	[SP + 0x34] = P0;
+     d9c:	82 ce 04 c2 	R1 = ROT R4 BY 0x0 || [SP + 0xc] = R3 || NOP;
+     da0:	f3 b0 00 00 
+     da4:	44 30       	R0 = P4;
+     da6:	ff e3 2d f9 	CALL 0x0 <_sift>;
+			da8: R_BFIN_PCREL24	___divsi3
+     daa:	30 e6 10 00 	[SP + 0x40] = R0;
+     dae:	0c 30       	R1 = R4;
+     db0:	47 30       	R0 = FP;
+     db2:	ff e3 27 f9 	CALL 0x0 <_sift>;
+			db4: R_BFIN_PCREL24	___divsi3
+     db6:	30 e6 11 00 	[SP + 0x44] = R0;
+     dba:	0c 30       	R1 = R4;
+     dbc:	44 30       	R0 = P4;
+     dbe:	ff e3 21 f9 	CALL 0x0 <_sift>;
+			dc0: R_BFIN_PCREL24	___modsi3
+     dc2:	07 c4 00 80 	R0 = ABS R0;
+     dc6:	30 e6 12 00 	[SP + 0x48] = R0;
+     dca:	0c 30       	R1 = R4;
+     dcc:	47 30       	R0 = FP;
+     dce:	ff e3 19 f9 	CALL 0x0 <_sift>;
+			dd0: R_BFIN_PCREL24	___modsi3
+     dd2:	07 cc 00 80 	R0 = ABS R0 || R3 = [SP + 0xc] || NOP;
+     dd6:	f3 a0 00 00 
+     dda:	c4 0c       	CC = P4 < 0x0;
+     ddc:	09 60       	R1 = 0x1 (X);		/*		R1=0x1(  1) */
+     dde:	30 e6 13 00 	[SP + 0x4c] = R0;
+     de2:	f8 63       	R0 = -0x1 (X);		/*		R0=0xffffffff( -1) */
+     de4:	01 06       	IF !CC R0 = R1;
+     de6:	16 64       	R6 += 0x2;		/* (  2) */
+     de8:	c7 0c       	CC = FP < 0x0;
+     dea:	fa 63       	R2 = -0x1 (X);		/*		R2=0xffffffff( -1) */
+     dec:	11 06       	IF !CC R2 = R1;
+     dee:	36 34       	M2 = R6;
+     df0:	b6 e5 cb 00 	R6 = B[SP + 0xcb] (X);
+     df4:	30 e6 19 00 	[SP + 0x64] = R0;
+     df8:	32 e6 18 00 	[SP + 0x60] = R2;
+     dfc:	39 e1 00 00 	B1 = 0x0 (X);		/*		B1=0x0 <_sift>(  0) */
+     e00:	38 e1 00 00 	B0 = 0x0 (X);		/*		B0=0x0 <_sift>(  0) */
+     e04:	33 e1 00 00 	I3 = 0x0 (X);		/*		I3=0x0 <_sift>(  0) */
+     e08:	2e 34       	M1 = R6;
+     e0a:	3d 32       	FP = R5;
+     e0c:	03 34       	I0 = R3;
+     e0e:	1f 32       	P3 = R7;
+     e10:	0c 34       	I1 = R4;
+     e12:	a0 30       	R4 = I0;
+     e14:	44 4d       	R4 >>>= 0x8;
+     e16:	1c 30       	R3 = R4;
+     e18:	47 30       	R0 = FP;
+     e1a:	fb 67       	R3 += -0x1;		/* ( -1) */
+     e1c:	40 4d       	R0 >>>= 0x8;
+     e1e:	0b 32       	P1 = R3;
+     e20:	20 32       	P4 = R0;
+     e22:	57 34       	I2 = FP;
+     e24:	a8 32       	P5 = I0;
+     e26:	14 64       	R4 += 0x2;		/* (  2) */
+     e28:	09 5e       	P0 = P1 + (P1 << 0x2);
+     e2a:	49 e1 00 00 	P1.H = 0x0;		/* (  0)	P1=0x8 */
+			e2c: R_BFIN_HUIMM16	.bss+0xb918
+     e2e:	54 32       	P2 = P4;
+     e30:	09 e1 18 b9 	P1.L = 0xb918;		/* (-18152)	P1=0xb918 <_arcs> */
+			e32: R_BFIN_LUIMM16	.bss+0xb918
+     e34:	61 5c       	P1 = P1 + (P4 << 0x1);
+     e36:	fa 6f       	P2 += -0x1;		/* ( -1) */
+     e38:	61 34       	M0 = P1;
+     e3a:	5a 36       	B3 = P2;
+     e3c:	29 e1 80 ff 	P1 = -0x80 (X);		/*		P1=0xffffff80(-128) */
+     e40:	4a e1 04 00 	P2.H = 0x4;		/* (  4)	P2=0x4000c */
+			e42: R_BFIN_HUIMM16	.bss+0x4a118
+     e44:	40 30       	R0 = P0;
+     e46:	0a e1 18 a1 	P2.L = 0xa118;		/* (-24296)	P2=0x4a118 <_base> */
+			e48: R_BFIN_LUIMM16	.bss+0x4a118
+     e4a:	79 34       	M3 = P1;
+     e4c:	30 4f       	R0 <<= 0x6;
+     e4e:	7c 30       	R7 = P4;
+     e50:	6e 9e       	I2 += M3;
+     e52:	22 5b       	P4 = P2 + P4;
+     e54:	8a 30       	R1 = I2;
+     e56:	00 32       	P0 = R0;
+     e58:	4d 5b       	P5 = P5 + P1;
+     e5a:	44 30       	R0 = P4;
+     e5c:	14 34       	I2 = R4;
+     e5e:	a4 32       	P4 = M0;
+     e60:	17 64       	R7 += 0x2;		/* (  2) */
+     e62:	67 34       	M0 = FP;
+     e64:	55 36       	B2 = P5;
+     e66:	21 30       	R4 = R1;
+     e68:	38 32       	FP = R0;
+     e6a:	ca 30       	R1 = B2;
+     e6c:	82 c6 43 84 	R2 = R3 << 0x8;
+     e70:	20 e1 9f 00 	R0 = 0x9f (X);		/*		R0=0x9f(159) */
+     e74:	91 52       	R2 = R1 - R2;
+     e76:	03 0a       	CC = R3 <= R0 (IU);
+     e78:	07 c4 10 84 	R2 = ABS R2;
+     e7c:	cb 30       	R1 = B3;
+     e7e:	44 5c       	P1 = P4 + (P0 << 0x1);
+     e80:	87 5a       	P2 = FP + P0;
+     e82:	05 02       	R5 = CC;
+     e84:	20 e1 3f 01 	R0 = 0x13f (X);		/*		R0=0x13f(319) */
+     e88:	01 0a       	CC = R1 <= R0 (IU);
+     e8a:	41 10       	IF !CC JUMP 0xf0c <_component+0xa40>;
+     e8c:	0d 02       	CC = R5;
+     e8e:	3f 10       	IF !CC JUMP 0xf0c <_component+0xa40>;
+     e90:	82 c6 41 80 	R0 = R1 << 0x8;
+     e94:	04 52       	R0 = R4 - R0;
+     e96:	07 c4 00 80 	R0 = ABS R0;
+     e9a:	07 c4 02 4c 	R6 = MIN (R0, R2);
+     e9e:	2e 32       	P5 = R6;
+     ea0:	6d 5d       	P5 = P5 + (P5 << 0x1);
+     ea2:	75 30       	R6 = P5;
+     ea4:	86 0c       	CC = R6 < 0x0;
+     ea6:	7d 34       	M3 = P5;
+     ea8:	03 14       	IF !CC JUMP 0xeae <_component+0x9e2> (BP);
+     eaa:	3e 64       	R6 += 0x7;		/* (  7) */
+     eac:	3e 34       	M3 = R6;
+     eae:	b7 30       	R6 = M3;
+     eb0:	1e 4d       	R6 >>>= 0x3;
+     eb2:	3e 34       	M3 = R6;
+     eb4:	07 c4 02 00 	R0 = MAX (R0, R2);
+     eb8:	26 e1 00 01 	R6 = 0x100 (X);		/*		R6=0x100(256) */
+     ebc:	06 52       	R0 = R6 - R0;
+     ebe:	b7 30       	R6 = M3;
+     ec0:	30 52       	R0 = R0 - R6;
+     ec2:	26 e1 ff 00 	R6 = 0xff (X);		/*		R6=0xff(255) */
+     ec6:	07 c4 06 40 	R0 = MIN (R0, R6);
+     eca:	06 60       	R6 = 0x0 (X);		/*		R6=0x0(  0) */
+     ecc:	07 c4 06 00 	R0 = MAX (R0, R6);
+     ed0:	96 e4 ff ff 	R6 = B[P2 + -0x1] (Z);
+     ed4:	30 09       	CC = R0 <= R6;
+     ed6:	1b 1c       	IF CC JUMP 0xf0c <_component+0xa40> (BP);
+     ed8:	4d e1 02 00 	P5.H = 0x2;		/* (  2)	P5=0x25e19 */
+			eda: R_BFIN_HUIMM16	.bss+0x24918
+     edc:	0d e1 18 49 	P5.L = 0x4918;		/* (18712)	P5=0x24918 <_owner> */
+			ede: R_BFIN_LUIMM16	.bss+0x24918
+     ee0:	68 5b       	P5 = P0 + P5;
+     ee2:	75 30       	R6 = P5;
+     ee4:	90 e6 ff ff 	B[P2 + -0x1] = R0;
+     ee8:	0e 50       	R0 = R6 + R1;
+     eea:	28 32       	P5 = R0;
+     eec:	b5 30       	R6 = M1;
+     eee:	2e 9b       	B[P5] = R6;
+     ef0:	0d 6a       	P5 = -0x3f (X);		/*		P5=0xffffffc1(-63) */
+     ef2:	eb 08       	CC = P3 < P5;
+     ef4:	79 1c       	IF CC JUMP 0xfe6 <_component+0xb1a> (BP);
+     ef6:	c3 0c       	CC = P3 < 0x0;
+     ef8:	43 30       	R0 = P3;
+     efa:	02 14       	IF !CC JUMP 0xefe <_component+0xa32> (BP);
+     efc:	f8 65       	R0 += 0x3f;		/* ( 63) */
+     efe:	30 4d       	R0 >>>= 0x6;
+     f00:	86 e1 ff ff 	R6 = 0xffff (Z);		/*		R6=0xffff(65535) */
+     f04:	07 c4 06 40 	R0 = MIN (R0, R6);
+     f08:	48 e6 ff ff 	W[P1 + -0x2] = R0;
+     f0c:	09 64       	R1 += 0x1;		/* (  1) */
+     f0e:	39 08       	CC = R1 == R7;
+     f10:	11 6c       	P1 += 0x2;		/* (  2) */
+     f12:	0a 6c       	P2 += 0x1;		/* (  1) */
+     f14:	b8 17       	IF !CC JUMP 0xe84 <_component+0x9b8> (BP);
+     f16:	0b 64       	R3 += 0x1;		/* (  1) */
+     f18:	82 30       	R0 = I2;
+     f1a:	29 e1 40 01 	P1 = 0x140 (X);		/*		P1=0x140(320) */
+     f1e:	03 08       	CC = R3 == R0;
+     f20:	08 5a       	P0 = P0 + P1;
+     f22:	a4 17       	IF !CC JUMP 0xe6a <_component+0x99e> (BP);
+     f24:	30 e4 11 00 	R0 = [SP + 0x44];
+     f28:	bc 32       	FP = M0;
+     f2a:	20 34       	M0 = R0;
+     f2c:	30 e5 10 00 	P0 = [SP + 0x40];
+     f30:	30 e4 12 00 	R0 = [SP + 0x48];
+     f34:	b1 af       	P1 = [SP + 0x38];
+     f36:	c8 30       	R1 = B0;
+     f38:	60 9e       	I0 += M0;
+     f3a:	20 34       	M0 = R0;
+     f3c:	c7 5b       	FP = FP + P0;
+     f3e:	b0 ad       	P0 = [SP + 0x18];
+     f40:	32 e4 13 00 	R2 = [SP + 0x4c];
+     f44:	51 50       	R1 = R1 + R2;
+     f46:	63 9e       	I3 += M0;
+     f48:	c3 5a       	P3 = P3 + P0;
+     f4a:	01 36       	B0 = R1;
+     f4c:	c1 32       	P0 = B1;
+     f4e:	83 30       	R0 = I3;
+     f50:	89 30       	R1 = I1;
+     f52:	08 5a       	P0 = P0 + P1;
+     f54:	88 08       	CC = R0 < R1;
+     f56:	48 36       	B1 = P0;
+     f58:	06 1c       	IF CC JUMP 0xf64 <_component+0xa98> (BP);
+     f5a:	30 e5 19 00 	P0 = [SP + 0x64];
+     f5e:	08 52       	R0 = R0 - R1;
+     f60:	18 34       	I3 = R0;
+     f62:	c7 5b       	FP = FP + P0;
+     f64:	c0 30       	R0 = B0;
+     f66:	89 30       	R1 = I1;
+     f68:	88 08       	CC = R0 < R1;
+     f6a:	08 1c       	IF CC JUMP 0xf7a <_component+0xaae> (BP);
+     f6c:	30 e4 18 00 	R0 = [SP + 0x60];
+     f70:	20 34       	M0 = R0;
+     f72:	d0 30       	R2 = B0;
+     f74:	8a 52       	R2 = R2 - R1;
+     f76:	02 36       	B0 = R2;
+     f78:	60 9e       	I0 += M0;
+     f7a:	d9 30       	R3 = B1;
+     f7c:	a1 30       	R4 = I1;
+     f7e:	a3 08       	CC = R3 < R4;
+     f80:	04 1c       	IF CC JUMP 0xf88 <_component+0xabc> (BP);
+     f82:	e3 52       	R3 = R3 - R4;
+     f84:	0b 6c       	P3 += 0x1;		/* (  1) */
+     f86:	0b 36       	B1 = R3;
+     f88:	b6 30       	R6 = M2;
+     f8a:	fe 67       	R6 += -0x1;		/* ( -1) */
+     f8c:	36 34       	M2 = R6;
+     f8e:	06 0c       	CC = R6 == 0x0;
+     f90:	41 17       	IF !CC JUMP 0xe12 <_component+0x946> (BP);
+     f92:	32 e4 1e 00 	R2 = [SP + 0x78];
+     f96:	23 e1 00 04 	R3 = 0x400 (X);		/*		R3=0x400(1024) */
+     f9a:	9a 50       	R2 = R2 + R3;
+     f9c:	34 e4 35 00 	R4 = [SP + 0xd4];
+     fa0:	14 08       	CC = R4 == R2;
+     fa2:	32 e6 1e 00 	[SP + 0x78] = R2;
+     fa6:	2b 18       	IF CC JUMP 0xffc <_component+0xb30>;
+     fa8:	77 a3       	R7 = [SP + 0x34];
+     faa:	33 e4 22 00 	R3 = [SP + 0x88];
+     fae:	35 e4 21 00 	R5 = [SP + 0x84];
+     fb2:	4f 2e       	JUMP.S 0xc50 <_component+0x784>;
+     fb4:	64 30       	R4 = P4;
+     fb6:	77 30       	R6 = FP;
+     fb8:	07 cc 30 82 	R1 = ABS R6 || [SP + 0xc] = R3 || NOP;
+     fbc:	f3 b0 00 00 
+     fc0:	07 c4 20 80 	R0 = ABS R4;
+     fc4:	07 c4 01 00 	R0 = MAX (R0, R1);
+     fc8:	21 e1 60 00 	R1 = 0x60 (X);		/*		R1=0x60( 96) */
+     fcc:	ff e3 1a f8 	CALL 0x0 <_sift>;
+			fce: R_BFIN_PCREL24	___divsi3
+     fd0:	82 ce 00 c8 	R4 = ROT R0 BY 0x0 || R3 = [SP + 0xc] || NOP;
+     fd4:	f3 a0 00 00 
+     fd8:	00 68       	P0 = 0x0 (X);		/*		P0=0x0(  0) */
+     fda:	01 68       	P1 = 0x0 (X);		/*		P1=0x0(  0) */
+     fdc:	30 30       	R6 = R0;
+     fde:	0c 64       	R4 += 0x1;		/* (  1) */
+     fe0:	b0 bf       	[SP + 0x38] = P0;
+     fe2:	b1 bd       	[SP + 0x18] = P1;
+     fe4:	dc 2e       	JUMP.S 0xd9c <_component+0x8d0>;
+     fe6:	00 60       	R0 = 0x0 (X);		/*		R0=0x0(  0) */
+     fe8:	90 2f       	JUMP.S 0xf08 <_component+0xa3c>;
+     fea:	32 e4 28 00 	R2 = [SP + 0xa0];
+     fee:	34 e4 27 00 	R4 = [SP + 0x9c];
+     ff2:	32 e6 22 00 	[SP + 0x88] = R2;
+     ff6:	34 e6 21 00 	[SP + 0x84] = R4;
+     ffa:	8e 2e       	JUMP.S 0xd16 <_component+0x84a>;
+     ffc:	30 e5 16 00 	P0 = [SP + 0x58];
+    1000:	31 e5 1a 00 	P1 = [SP + 0x68];
+    1004:	f2 a3       	R2 = [SP + 0x3c];
+    1006:	33 e4 36 00 	R3 = [SP + 0xd8];
+    100a:	30 6c       	P0 += 0x6;		/* (  6) */
+    100c:	21 6d       	P1 += 0x24;		/* ( 36) */
+    100e:	1a 08       	CC = R2 == R3;
+    1010:	30 e7 16 00 	[SP + 0x58] = P0;
+    1014:	31 e7 1a 00 	[SP + 0x68] = P1;
+    1018:	32 e1 01 00 	I2 = 0x1 (X);		/*		I2=0x1(  1) */
+    101c:	02 18       	IF CC JUMP 0x1020 <_component+0xb54>;
+    101e:	4b 2d       	JUMP.S 0xab4 <_component+0x5e8>;
+    1020:	30 e4 20 00 	R0 = [SP + 0x80];
+    1024:	48 e1 00 00 	P0.H = 0x0;		/* (  0)	P0=0x0 <_sift> */
+			1026: R_BFIN_HUIMM16	.bss+0x18
+    1028:	31 e5 20 00 	P1 = [SP + 0x80];
+    102c:	08 64       	R0 += 0x1;		/* (  1) */
+    102e:	08 e1 18 00 	P0.L = 0x18;		/* ( 24)	P0=0x18 */
+			1030: R_BFIN_LUIMM16	.bss+0x18
+    1032:	00 93       	[P0] = R0;
+    1034:	4a e1 00 00 	P2.H = 0x0;		/* (  0)	P2=0xa118 */
+			1036: R_BFIN_HUIMM16	.bss+0xb798
+    1038:	70 a3       	R0 = [SP + 0x34];
+    103a:	0a e1 98 b7 	P2.L = 0xb798;		/* (-18536)	P2=0xb798 <_lengths> */
+			103c: R_BFIN_LUIMM16	.bss+0xb798
+    103e:	80 0c       	CC = R0 < 0x0;
+    1040:	8a 5c       	P2 = P2 + (P1 << 0x1);
+    1042:	02 14       	IF !CC JUMP 0x1046 <_component+0xb7a> (BP);
+    1044:	f8 65       	R0 += 0x3f;		/* ( 63) */
+    1046:	30 4d       	R0 >>>= 0x6;
+    1048:	10 97       	W[P2] = R0;
+    104a:	32 e1 01 00 	I2 = 0x1 (X);		/*		I2=0x1(  1) */
+    104e:	96 2b       	JUMP.S 0x77a <_component+0x2ae>;
+    1050:	8a 30       	R1 = I2;
+    1052:	01 48       	CC = !BITTST (R1, 0x0);		/* bit  0 */
+    1054:	02 10       	IF !CC JUMP 0x1058 <_component+0xb8c>;
+    1056:	ef 2c       	JUMP.S 0xa34 <_component+0x568>;
+    1058:	e9 2c       	JUMP.S 0xa2a <_component+0x55e>;
+	...
+
+0000105c <_screen_update>:
+    105c:	e3 05       	[--SP] = (R7:4, P5:3);
+    105e:	4a e1 df 01 	P2.H = 0x1df;		/* (479)	P2=0x1dfb798 */
+    1062:	00 e8 24 00 	LINK 0x90;		/* (144) */
+    1066:	0a e1 38 4e 	P2.L = 0x4e38;		/* (20024)	P2=0x1df4e38 */
+    106a:	17 91       	R7 = [P2];
+    106c:	4a e1 a2 01 	P2.H = 0x1a2;		/* (418)	P2=0x1a24e38 */
+    1070:	30 e6 2d 00 	[SP + 0xb4] = R0;
+    1074:	0a e1 10 82 	P2.L = 0x8210;		/* (-32240)	P2=0x1a28210 */
+    1078:	07 30       	R0 = R7;
+    107a:	62 00       	CALL (P2);
+    107c:	08 32       	P1 = R0;
+    107e:	38 60       	R0 = 0x7 (X);		/*		R0=0x7(  7) */
+    1080:	07 54       	R0 = R7 & R0;
+    1082:	41 e1 80 ff 	R1.H = 0xff80;		/* (-128)	R1=0xff800060(-8388512) */
+    1086:	20 4f       	R0 <<= 0x4;
+    1088:	8b ac       	P3 = [P1 + 0x8];
+    108a:	49 ac       	P1 = [P1 + 0x4];
+    108c:	01 e1 c4 13 	R1.L = 0x13c4;		/* (5060)	R1=0xff8013c4(-8383548) */
+    1090:	28 e1 5c 00 	P0 = 0x5c (X);		/*		P0=0x5c( 92) */
+    1094:	48 50       	R1 = R0 + R1;
+    1096:	41 0c       	CC = P1 == 0x0;
+    1098:	06 5b       	P4 = SP + P0;
+    109a:	11 32       	P2 = R1;
+    109c:	05 68       	P5 = 0x0 (X);		/*		P5=0x0(  0) */
+    109e:	07 02       	R7 = CC;
+    10a0:	23 e1 81 ff 	R3 = -0x7f (X);		/*		R3=0xffffff81(-127) */
+    10a4:	20 68       	P0 = 0x4 (X);		/*		P0=0x4(  4) */
+    10a6:	0f 02       	CC = R7;
+    10a8:	d5 18       	IF CC JUMP 0x1252 <_screen_update+0x1f6>;
+    10aa:	4b 0a       	CC = P3 <= P1 (IU);
+    10ac:	d3 1c       	IF CC JUMP 0x1252 <_screen_update+0x1f6> (BP);
+    10ae:	08 91       	R0 = [P1];
+    10b0:	00 0d       	CC = R0 <= 0x0;
+    10b2:	c8 18       	IF CC JUMP 0x1242 <_screen_update+0x1e6>;
+    10b4:	82 c6 48 85 	R2 = R0 >> 0x17;
+    10b8:	9a 50       	R2 = R2 + R3;
+    10ba:	82 0c       	CC = R2 < 0x0;
+    10bc:	02 1c       	IF CC JUMP 0x10c0 <_screen_update+0x64> (BP);
+    10be:	53 22       	JUMP.S 0x1564 <_screen_update+0x508>;
+    10c0:	41 60       	R1 = 0x8 (X);		/*		R1=0x8(  8) */
+    10c2:	51 52       	R1 = R1 - R2;
+    10c4:	fa 60       	R2 = 0x1f (X);		/*		R2=0x1f( 31) */
+    10c6:	11 09       	CC = R1 <= R2;
+    10c8:	bd 10       	IF !CC JUMP 0x1242 <_screen_update+0x1e6>;
+    10ca:	fa 63       	R2 = -0x1 (X);		/*		R2=0xffffffff( -1) */
+    10cc:	42 e1 7f 00 	R2.H = 0x7f;		/* (127)	R2=0x7fffff(8388607) */
+    10d0:	10 54       	R0 = R0 & R2;
+    10d2:	b8 4a       	BITSET (R0, 0x17);		/* bit 23 */
+    10d4:	48 40       	R0 >>= R1;
+    10d6:	20 96       	W[P4++] = R0;
+    10d8:	15 6c       	P5 += 0x2;		/* (  2) */
+    10da:	21 6c       	P1 += 0x4;		/* (  4) */
+    10dc:	f8 6f       	P0 += -0x1;		/* ( -1) */
+    10de:	40 0c       	CC = P0 == 0x0;
+    10e0:	e3 13       	IF !CC JUMP 0x10a6 <_screen_update+0x4a>;
+    10e2:	4a e1 00 00 	P2.H = 0x0;		/* (  0)	P2=0x8210 */
+			10e4: R_BFIN_HUIMM16	_tan_controls
+    10e6:	0a e1 00 00 	P2.L = 0x0;		/* (  0)	P2=0x0 <_sift> */
+			10e8: R_BFIN_LUIMM16	_tan_controls
+    10ea:	70 e5 2e 00 	R0 = W[SP + 0x5c] (X);
+    10ee:	72 e5 31 00 	R2 = W[SP + 0x62] (X);
+    10f2:	75 e5 2f 00 	R5 = W[SP + 0x5e] (X);
+    10f6:	76 e5 30 00 	R6 = W[SP + 0x60] (X);
+    10fa:	48 e1 00 00 	P0.H = 0x0;		/* (  0)	P0=0x4 */
+			10fc: R_BFIN_HUIMM16	_tan_frames
+    10fe:	49 e1 00 00 	P1.H = 0x0;		/* (  0)	P1=0x0 <_sift> */
+			1100: R_BFIN_HUIMM16	.bss
+    1102:	10 97       	W[P2] = R0;
+    1104:	08 e1 00 00 	P0.L = 0x0;		/* (  0)	P0=0x0 <_sift> */
+			1106: R_BFIN_LUIMM16	_tan_frames
+    1108:	55 b4       	W[P2 + 0x2] = R5;
+    110a:	09 e1 00 00 	P1.L = 0x0;		/* (  0)	P1=0x0 <_sift> */
+			110c: R_BFIN_LUIMM16	.bss
+    110e:	96 b4       	W[P2 + 0x4] = R6;
+    1110:	d2 b4       	W[P2 + 0x6] = R2;
+    1112:	03 91       	R3 = [P0];
+    1114:	09 91       	R1 = [P1];
+    1116:	4b 52       	R1 = R3 - R1;
+    1118:	11 32       	P2 = R1;
+    111a:	0b 93       	[P1] = R3;
+    111c:	43 e1 4d 4a 	R3.H = 0x4a4d;		/* (19021)	R3=0x4a4dff81(1246625665) */
+    1120:	03 e1 6f c9 	R3.L = 0xc96f;		/* (-13969)	R3=0x4a4dc96f(1246611823) */
+    1124:	92 42       	R2 = R2.L (X);
+    1126:	92 5e       	P2 = P2 + (P2 << 0x2);
+    1128:	4a 30       	R1 = P2;
+    112a:	09 4f       	R1 <<= 0x1;
+    112c:	80 c0 0b 18 	A1 = R1.L * R3.L (FU);
+    1130:	83 c6 80 51 	A1 = A1 >> 0x10;
+    1134:	81 c0 0b 86 	A1 += R1.H * R3.L, A0 = R1.H * R3.H (FU);
+    1138:	81 c0 19 98 	A1 += R3.H * R1.L (FU);
+    113c:	6a 4d       	R2 >>>= 0xd;
+    113e:	83 c6 80 51 	A1 = A1 >> 0x10;
+    1142:	2a 32       	P5 = R2;
+    1144:	0b c4 3f 80 	A0 += A1;
+    1148:	08 c4 3f e0 	A1 = A0;
+    114c:	48 e1 00 00 	P0.H = 0x0;		/* (  0)	P0=0x0 <_sift> */
+			114e: R_BFIN_HUIMM16	.bss+0x4
+    1150:	08 e1 04 00 	P0.L = 0x4;		/* (  4)	P0=0x4 */
+			1152: R_BFIN_LUIMM16	.bss+0x4
+    1154:	8f c8 80 19 	R7 = A1 (FU) || R1 = [P0] || NOP;
+    1158:	01 91 00 00 
+    115c:	3f 4e       	R7 >>= 0x7;
+    115e:	cf 51       	R7 = R7 + R1;
+    1160:	5d 0c       	CC = P5 == 0x3;
+    1162:	12 60       	R2 = 0x2 (X);		/*		R2=0x2(  2) */
+    1164:	19 60       	R1 = 0x3 (X);		/*		R1=0x3(  3) */
+    1166:	0a 07       	IF CC R1 = R2;
+    1168:	80 42       	R0 = R0.L (X);
+    116a:	22 e1 ff 3f 	R2 = 0x3fff (X);		/*		R2=0x3fff(16383) */
+    116e:	10 09       	CC = R0 <= R2;
+    1170:	07 93       	[P0] = R7;
+    1172:	73 14       	IF !CC JUMP 0x1258 <_screen_update+0x1fc> (BP);
+    1174:	21 e1 00 10 	R1 = 0x1000 (X);		/*		R1=0x1000(4096) */
+    1178:	08 50       	R0 = R0 + R1;
+    117a:	80 0c       	CC = R0 < 0x0;
+    117c:	f7 19       	IF CC JUMP 0x156a <_screen_update+0x50e>;
+    117e:	68 4d       	R0 >>>= 0xd;
+    1180:	00 32       	P0 = R0;
+    1182:	6d 5d       	P5 = P5 + (P5 << 0x1);
+    1184:	28 60       	R0 = 0x5 (X);		/*		R0=0x5(  5) */
+    1186:	08 c3 28 20 	R0 = R5.L * R0.L (IS);
+    118a:	78 4d       	R0 >>>= 0xf;
+    118c:	a8 5c       	P2 = P0 + (P5 << 0x1);
+    118e:	92 5e       	P2 = P2 + (P2 << 0x2);
+    1190:	4a 30       	R1 = P2;
+    1192:	41 51       	R5 = R1 + R0;
+    1194:	b0 42       	R0 = R6.L (X);
+    1196:	21 e1 ff 3f 	R1 = 0x3fff (X);		/*		R1=0x3fff(16383) */
+    119a:	28 4f       	R0 <<= 0x5;
+    119c:	08 50       	R0 = R0 + R1;
+    119e:	21 e1 ff 7f 	R1 = 0x7fff (X);		/*		R1=0x7fff(32767) */
+    11a2:	ff e3 2f f7 	CALL 0x0 <_sift>;
+			11a4: R_BFIN_PCREL24	___divsi3
+    11a6:	08 30       	R1 = R0;
+    11a8:	82 c6 2d 80 	R0 = R5 << 0x5;
+    11ac:	28 50       	R0 = R0 + R5;
+    11ae:	08 41       	R0 = (R0 + R1) << 0x1;
+    11b0:	10 32       	P2 = R0;
+    11b2:	40 e1 00 00 	R0.H = 0x0;		/* (  0)	R0=0x5(  5) */
+			11b4: R_BFIN_HUIMM16	.rodata+0x53c0
+    11b6:	00 e1 c0 53 	R0.L = 0x53c0;		/* (21440)	R0=0x53c0 <_atlas_index>(21440) */
+			11b8: R_BFIN_LUIMM16	.rodata+0x53c0
+    11ba:	00 32       	P0 = R0;
+    11bc:	4d e1 00 00 	P5.H = 0x0;		/* (  0)	P5=0x0 <_sift> */
+			11be: R_BFIN_HUIMM16	.data+0x8
+    11c0:	0d e1 08 00 	P5.L = 0x8;		/* (  8)	P5=0x8 */
+			11c2: R_BFIN_LUIMM16	.data+0x8
+    11c4:	90 5a       	P2 = P0 + P2;
+    11c6:	13 95       	R3 = W[P2] (Z);
+    11c8:	0b 32       	P1 = R3;
+    11ca:	68 91       	P0 = [P5];
+    11cc:	f3 b2       	[SP + 0x2c] = R3;
+    11ce:	48 08       	CC = P0 == P1;
+    11d0:	70 be       	[SP + 0x24] = P0;
+    11d2:	ac 10       	IF !CC JUMP 0x132a <_screen_update+0x2ce>;
+    11d4:	4a e1 a3 01 	P2.H = 0x1a3;		/* (419)	P2=0x1a30000 */
+    11d8:	0a e1 90 b4 	P2.L = 0xb490;		/* (-19312)	P2=0x1a3b490 */
+    11dc:	62 00       	CALL (P2);
+    11de:	2a e1 6c 00 	P2 = 0x6c (X);		/*		P2=0x6c(108) */
+    11e2:	49 e1 de 01 	P1.H = 0x1de;		/* (478)	P1=0x1de0000 */
+    11e6:	96 5a       	P2 = SP + P2;
+    11e8:	09 e1 68 5e 	P1.L = 0x5e68;		/* (24168)	P1=0x1de5e68 */
+    11ec:	b2 bd       	[SP + 0x18] = P2;
+    11ee:	42 32       	P0 = P2;
+    11f0:	11 44       	P1 -= P2;
+    11f2:	f0 b3       	[SP + 0x3c] = R0;
+    11f4:	4a 68       	P2 = 0x9 (X);		/*		P2=0x9(  9) */
+    11f6:	b2 e0 04 20 	LSETUP(0x11fa <_screen_update+0x19e>, 0x11fe <_screen_update+0x1a2>) LC1 = P2;
+    11fa:	41 5b       	P5 = P1 + P0;
+    11fc:	28 91       	R0 = [P5];
+    11fe:	00 92       	[P0++] = R0;
+    1200:	32 e5 1e 00 	P2 = [SP + 0x78];
+    1204:	f4 af       	P4 = [SP + 0x3c];
+    1206:	32 e4 22 00 	R2 = [SP + 0x88];
+    120a:	31 e4 1b 00 	R1 = [SP + 0x6c];
+    120e:	5a 30       	R3 = P2;
+    1210:	9f 43       	R7 = -R3;
+    1212:	33 e4 1c 00 	R3 = [SP + 0x70];
+    1216:	3b 08       	CC = R3 == R7;
+    1218:	e0 a0       	R0 = [P4 + 0xc];
+    121a:	ac 19       	IF CC JUMP 0x1572 <_screen_update+0x516>;
+    121c:	25 e1 40 01 	R5 = 0x140 (X);		/*		R5=0x140(320) */
+    1220:	28 08       	CC = R0 == R5;
+    1222:	d6 19       	IF CC JUMP 0x15ce <_screen_update+0x572>;
+    1224:	21 e1 78 01 	R1 = 0x178 (X);		/*		R1=0x178(376) */
+    1228:	08 08       	CC = R0 == R1;
+    122a:	e5 19       	IF CC JUMP 0x15f4 <_screen_update+0x598>;
+    122c:	22 e1 90 01 	R2 = 0x190 (X);		/*		R2=0x190(400) */
+    1230:	10 08       	CC = R0 == R2;
+    1232:	75 10       	IF !CC JUMP 0x131c <_screen_update+0x2c0>;
+    1234:	23 e1 90 01 	R3 = 0x190 (X);		/*		R3=0x190(400) */
+    1238:	73 b2       	[SP + 0x24] = R3;
+    123a:	23 32       	P4 = R3;
+    123c:	20 e1 c6 00 	R0 = 0xc6 (X);		/*		R0=0xc6(198) */
+    1240:	e0 21       	JUMP.S 0x1600 <_screen_update+0x5a4>;
+    1242:	00 60       	R0 = 0x0 (X);		/*		R0=0x0(  0) */
+    1244:	20 96       	W[P4++] = R0;
+    1246:	15 6c       	P5 += 0x2;		/* (  2) */
+    1248:	21 6c       	P1 += 0x4;		/* (  4) */
+    124a:	f8 6f       	P0 += -0x1;		/* ( -1) */
+    124c:	40 0c       	CC = P0 == 0x0;
+    124e:	2c 13       	IF !CC JUMP 0x10a6 <_screen_update+0x4a>;
+    1250:	49 2f       	JUMP.S 0x10e2 <_screen_update+0x86>;
+    1252:	ea 5b       	FP = P2 + P5;
+    1254:	78 95       	R0 = W[FP] (X);
+    1256:	f7 2f       	JUMP.S 0x1244 <_screen_update+0x1e8>;
+    1258:	22 e1 00 c0 	R2 = -0x4000 (X);		/*		R2=0xffffc000(-16384) */
+    125c:	10 50       	R0 = R0 + R2;
+    125e:	c8 40       	R0 *= R1;
+    1260:	21 e1 ff 1f 	R1 = 0x1fff (X);		/*		R1=0x1fff(8191) */
+    1264:	08 50       	R0 = R0 + R1;
+    1266:	21 e1 ff 3f 	R1 = 0x3fff (X);		/*		R1=0x3fff(16383) */
+    126a:	ff e3 cb f6 	CALL 0x0 <_sift>;
+			126c: R_BFIN_PCREL24	___divsi3
+    126e:	10 64       	R0 += 0x2;		/* (  2) */
+    1270:	88 2f       	JUMP.S 0x1180 <_screen_update+0x124>;
+    1272:	49 e1 00 00 	P1.H = 0x0;		/* (  0)	P1=0x5e68 */
+			1274: R_BFIN_HUIMM16	.data
+    1276:	09 e1 00 00 	P1.L = 0x0;		/* (  0)	P1=0x0 <_sift> */
+			1278: R_BFIN_LUIMM16	.data
+    127a:	08 91       	R0 = [P1];
+    127c:	73 a3       	R3 = [SP + 0x34];
+    127e:	03 52       	R0 = R3 - R0;
+    1280:	a1 62       	R1 = -0x2c (X);		/*		R1=0xffffffd4(-44) */
+    1282:	4d e1 00 00 	P5.H = 0x0;		/* (  0)	P5=0x8 */
+			1284: R_BFIN_HUIMM16	.bss+0x5fe8
+    1286:	0d e1 e8 5f 	P5.L = 0x5fe8;		/* (24552)	P5=0x5fe8 <_active_trails> */
+			1288: R_BFIN_LUIMM16	.bss+0x5fe8
+    128a:	88 08       	CC = R0 < R1;
+    128c:	34 e5 12 00 	P4 = [SP + 0x48];
+    1290:	b1 be       	[SP + 0x28] = P1;
+    1292:	2d 93       	[P5] = R5;
+    1294:	02 10       	IF !CC JUMP 0x1298 <_screen_update+0x23c>;
+    1296:	d2 25       	JUMP.S 0x1e3a <_screen_update+0xdde>;
+    1298:	05 0c       	CC = R5 == 0x0;
+    129a:	02 18       	IF CC JUMP 0x129e <_screen_update+0x242>;
+    129c:	cf 25       	JUMP.S 0x1e3a <_screen_update+0xdde>;
+    129e:	22 e1 cf 02 	R2 = 0x2cf (X);		/*		R2=0x2cf(719) */
+    12a2:	10 09       	CC = R0 <= R2;
+    12a4:	02 14       	IF !CC JUMP 0x12a8 <_screen_update+0x24c> (BP);
+    12a6:	ca 25       	JUMP.S 0x1e3a <_screen_update+0xdde>;
+    12a8:	06 60       	R6 = 0x0 (X);		/*		R6=0x0(  0) */
+    12aa:	f7 a2       	R7 = [SP + 0x2c];
+    12ac:	0f 64       	R7 += 0x1;		/* (  1) */
+    12ae:	0f 30       	R1 = R7;
+    12b0:	30 e4 2d 00 	R0 = [SP + 0xb4];
+    12b4:	ff e3 a6 f6 	CALL 0x0 <_sift>;
+			12b6: R_BFIN_PCREL24	_op1_screen_hash
+    12b8:	71 a2       	R1 = [SP + 0x24];
+    12ba:	30 e4 2d 00 	R0 = [SP + 0xb4];
+    12be:	ff e3 a1 f6 	CALL 0x0 <_sift>;
+			12c0: R_BFIN_PCREL24	_op1_screen_hash
+    12c2:	0e 30       	R1 = R6;
+    12c4:	30 e4 2d 00 	R0 = [SP + 0xb4];
+    12c8:	ff e3 9c f6 	CALL 0x0 <_sift>;
+			12ca: R_BFIN_PCREL24	_op1_screen_hash
+    12cc:	b1 ae       	P1 = [SP + 0x28];
+    12ce:	48 e1 00 00 	P0.H = 0x0;		/* (  0)	P0=0x4 */
+			12d0: R_BFIN_HUIMM16	.bss+0x4
+    12d2:	08 e1 04 00 	P0.L = 0x4;		/* (  4)	P0=0x4 */
+			12d4: R_BFIN_LUIMM16	.bss+0x4
+    12d6:	00 91       	R0 = [P0];
+    12d8:	09 91       	R1 = [P1];
+    12da:	08 52       	R0 = R0 - R1;
+    12dc:	a1 62       	R1 = -0x2c (X);		/*		R1=0xffffffd4(-44) */
+    12de:	88 08       	CC = R0 < R1;
+    12e0:	02 10       	IF !CC JUMP 0x12e4 <_screen_update+0x288>;
+    12e2:	aa 25       	JUMP.S 0x1e36 <_screen_update+0xdda>;
+    12e4:	69 61       	R1 = 0x2d (X);		/*		R1=0x2d( 45) */
+    12e6:	ff e3 8d f6 	CALL 0x0 <_sift>;
+			12e8: R_BFIN_PCREL24	___divsi3
+    12ea:	81 60       	R1 = 0x10 (X);		/*		R1=0x10( 16) */
+    12ec:	07 c4 01 40 	R0 = MIN (R0, R1);
+    12f0:	08 30       	R1 = R0;
+    12f2:	30 e4 2d 00 	R0 = [SP + 0xb4];
+    12f6:	ff e3 85 f6 	CALL 0x0 <_sift>;
+			12f8: R_BFIN_PCREL24	_op1_screen_hash
+    12fa:	f0 af       	P0 = [SP + 0x3c];
+    12fc:	4a e1 d0 01 	P2.H = 0x1d0;		/* (464)	P2=0x1d00009 */
+    1300:	0a e1 20 85 	P2.L = 0x8520;		/* (-31456)	P2=0x1d08520 */
+    1304:	11 91       	R1 = [P2];
+    1306:	00 91       	R0 = [P0];
+    1308:	01 08       	CC = R1 == R0;
+    130a:	02 10       	IF !CC JUMP 0x130e <_screen_update+0x2b2>;
+    130c:	38 23       	JUMP.S 0x197c <_screen_update+0x920>;
+    130e:	4a e1 00 00 	P2.H = 0x0;		/* (  0)	P2=0x8520 */
+			1310: R_BFIN_HUIMM16	.bss+0x5fd8
+    1312:	0a e1 d8 5f 	P2.L = 0x5fd8;		/* (24536)	P2=0x5fd8 <_record_skips> */
+			1314: R_BFIN_LUIMM16	.bss+0x5fd8
+    1316:	10 91       	R0 = [P2];
+    1318:	08 64       	R0 += 0x1;		/* (  1) */
+    131a:	10 93       	[P2] = R0;
+    131c:	29 e1 90 00 	P1 = 0x90 (X);		/*		P1=0x90(144) */
+    1320:	8e 5b       	SP = SP + P1;
+    1322:	77 90       	FP = [SP++];
+    1324:	27 01       	RETS = [SP++];
+    1326:	a3 05       	(R7:4, P5:3) = [SP++];
+    1328:	10 00       	RTS;
+    132a:	4a e1 00 00 	P2.H = 0x0;		/* (  0)	P2=0x5fd8 <_record_skips> */
+			132c: R_BFIN_HUIMM16	.data
+    132e:	0a e1 00 00 	P2.L = 0x0;		/* (  0)	P2=0x0 <_sift> */
+			1330: R_BFIN_LUIMM16	.data
+    1332:	10 91       	R0 = [P2];
+    1334:	07 52       	R0 = R7 - R0;
+    1336:	a1 62       	R1 = -0x2c (X);		/*		R1=0xffffffd4(-44) */
+    1338:	88 08       	CC = R0 < R1;
+    133a:	b2 be       	[SP + 0x28] = P2;
+    133c:	12 1d       	IF CC JUMP 0x1560 <_screen_update+0x504> (BP);
+    133e:	69 61       	R1 = 0x2d (X);		/*		R1=0x2d( 45) */
+    1340:	ff e3 60 f6 	CALL 0x0 <_sift>;
+			1342: R_BFIN_PCREL24	___divsi3
+    1344:	18 30       	R3 = R0;
+    1346:	80 60       	R0 = 0x10 (X);		/*		R0=0x10( 16) */
+    1348:	07 c4 18 46 	R3 = MIN (R3, R0);
+    134c:	80 60       	R0 = 0x10 (X);		/*		R0=0x10( 16) */
+    134e:	52 e1 03 00 	I2.H = 0x3;		/* (  3)	I2=0x30001(196609) */
+			1350: R_BFIN_HUIMM16	.bss+0x3d918
+    1352:	03 08       	CC = R3 == R0;
+    1354:	12 e1 18 d9 	I2.L = 0xd918;		/* (-9960)	I2=0x3d918 <_image>(252184) */
+			1356: R_BFIN_LUIMM16	.bss+0x3d918
+    1358:	4f e1 03 00 	FP.H = 0x3;		/* (  3)	FP=0x30001 */
+			135a: R_BFIN_HUIMM16	.bss+0x31118
+    135c:	00 02       	R0 = CC;
+    135e:	51 e1 00 00 	I1.H = 0x0;		/* (  0)	I1=0x0 <_sift>(  0) */
+			1360: R_BFIN_HUIMM16	.rodata+0x8
+    1362:	0f e1 18 11 	FP.L = 0x1118;		/* (4376)	FP=0x31118 <_old> */
+			1364: R_BFIN_LUIMM16	.bss+0x31118
+    1366:	b2 30       	R6 = I2;
+    1368:	a2 30       	R4 = I2;
+    136a:	05 60       	R5 = 0x0 (X);		/*		R5=0x0(  0) */
+    136c:	1a 60       	R2 = 0x3 (X);		/*		R2=0x3(  3) */
+    136e:	18 34       	I3 = R0;
+    1370:	11 e1 08 00 	I1.L = 0x8;		/* (  8)	I1=0x8(  8) */
+			1372: R_BFIN_LUIMM16	.rodata+0x8
+    1374:	2b e1 40 01 	P3 = 0x140 (X);		/*		P3=0x140(320) */
+    1378:	2c e1 a0 00 	P4 = 0xa0 (X);		/*		P4=0xa0(160) */
+    137c:	55 54       	R1 = R5 & R2;
+    137e:	01 32       	P0 = R1;
+    1380:	89 32       	P1 = I1;
+    1382:	00 60       	R0 = 0x0 (X);		/*		R0=0x0(  0) */
+    1384:	01 5e       	P0 = P1 + (P0 << 0x2);
+    1386:	8b 30       	R1 = I3;
+    1388:	09 02       	CC = R1;
+    138a:	d8 18       	IF CC JUMP 0x153a <_screen_update+0x4de>;
+    138c:	10 32       	P2 = R0;
+    138e:	29 e1 40 01 	P1 = 0x140 (X);		/*		P1=0x140(320) */
+    1392:	11 44       	P1 -= P2;
+    1394:	b2 e0 08 10 	LSETUP(0x1398 <_screen_update+0x33c>, 0x13a4 <_screen_update+0x348>) LC1 = P1;
+    1398:	50 54       	R1 = R0 & R2;
+    139a:	11 32       	P2 = R1;
+    139c:	90 5a       	P2 = P0 + P2;
+    139e:	11 99       	R1 = B[P2] (Z);
+    13a0:	0b 09       	CC = R3 <= R1;
+    13a2:	cc 14       	IF !CC JUMP 0x153a <_screen_update+0x4de> (BP);
+    13a4:	08 64       	R0 += 0x1;		/* (  1) */
+    13a6:	43 30       	R0 = P3;
+    13a8:	0d 64       	R5 += 0x1;		/* (  1) */
+    13aa:	04 51       	R4 = R4 + R0;
+    13ac:	df 5b       	FP = FP + P3;
+    13ae:	fc 6f       	P4 += -0x1;		/* ( -1) */
+    13b0:	44 0c       	CC = P4 == 0x0;
+    13b2:	e5 13       	IF !CC JUMP 0x137c <_screen_update+0x320>;
+    13b4:	4b e1 04 00 	P3.H = 0x4;		/* (  4)	P3=0x40140 */
+			13b6: R_BFIN_HUIMM16	.bss+0x4a118
+    13b8:	0b e1 18 a1 	P3.L = 0xa118;		/* (-24296)	P3=0x4a118 <_base> */
+			13ba: R_BFIN_LUIMM16	.bss+0x4a118
+    13bc:	49 e1 00 00 	P1.H = 0x0;		/* (  0)	P1=0x140 */
+			13be: R_BFIN_HUIMM16	.bss+0xb918
+    13c0:	4f e1 02 00 	FP.H = 0x2;		/* (  2)	FP=0x21118 */
+			13c2: R_BFIN_HUIMM16	.bss+0x24918
+    13c4:	40 e1 00 00 	R0.H = 0x0;		/* (  0)	R0=0x0 <_sift>(  0) */
+    13c8:	09 e1 18 b9 	P1.L = 0xb918;		/* (-18152)	P1=0xb918 <_arcs> */
+			13ca: R_BFIN_LUIMM16	.bss+0xb918
+    13cc:	0f e1 18 49 	FP.L = 0x4918;		/* (18712)	FP=0x24918 <_owner> */
+			13ce: R_BFIN_LUIMM16	.bss+0x24918
+    13d0:	63 30       	R4 = P3;
+    13d2:	63 32       	P4 = P3;
+    13d4:	01 60       	R1 = 0x0 (X);		/*		R1=0x0(  0) */
+    13d6:	fa 63       	R2 = -0x1 (X);		/*		R2=0xffffffff( -1) */
+    13d8:	00 e1 00 00 	R0.L = 0x0;		/* (  0)	R0=0x0 <_sift>(  0) */
+    13dc:	28 e1 00 32 	P0 = 0x3200 (X);		/*		P0=0x3200(12800) */
+    13e0:	92 32       	P2 = I2;
+    13e2:	b2 e0 08 00 	LSETUP(0x13e6 <_screen_update+0x38a>, 0x13f2 <_screen_update+0x396>) LC1 = P0;
+    13e6:	21 92       	[P4++] = R1;
+    13e8:	41 6c       	P1 += 0x8;		/* (  8) */
+    13ea:	11 92       	[P2++] = R1;
+    13ec:	3a 92       	[FP++] = R2;
+    13ee:	08 e6 fe ff 	[P1 + -0x8] = R0;
+    13f2:	08 e6 ff ff 	[P1 + -0x4] = R0;
+    13f6:	f2 ae       	P2 = [SP + 0x2c];
+    13f8:	49 e1 00 00 	P1.H = 0x0;		/* (  0)	P1=0xb918 <_arcs> */
+			13fa: R_BFIN_HUIMM16	.bss+0x18
+    13fc:	09 e1 18 00 	P1.L = 0x18;		/* ( 24)	P1=0x18 */
+			13fe: R_BFIN_LUIMM16	.bss+0x18
+    1400:	09 93       	[P1] = R1;
+    1402:	49 e1 00 00 	P1.H = 0x0;		/* (  0)	P1=0x18 */
+			1404: R_BFIN_HUIMM16	.rodata+0x4ba4
+    1406:	09 e1 a4 4b 	P1.L = 0x4ba4;		/* (19364)	P1=0x4ba4 <_atlas_parts> */
+			1408: R_BFIN_LUIMM16	.rodata+0x4ba4
+    140a:	4f e1 00 00 	FP.H = 0x0;		/* (  0)	FP=0x4918 */
+			140c: R_BFIN_HUIMM16	.bss+0x1c
+    140e:	4c e1 00 00 	P4.H = 0x0;		/* (  0)	P4=0xa0 */
+			1410: R_BFIN_HUIMM16	.bss+0x20
+    1412:	11 5e       	P0 = P1 + (P2 << 0x2);
+    1414:	0f e1 1c 00 	FP.L = 0x1c;		/* ( 28)	FP=0x1c */
+			1416: R_BFIN_LUIMM16	.bss+0x1c
+    1418:	0c e1 20 00 	P4.L = 0x20;		/* ( 32)	P4=0x20 */
+			141a: R_BFIN_LUIMM16	.bss+0x20
+    141c:	39 93       	[FP] = R1;
+    141e:	21 93       	[P4] = R1;
+    1420:	00 95       	R0 = W[P0] (Z);
+    1422:	21 e1 a0 00 	R1 = 0xa0 (X);		/*		R1=0xa0(160) */
+    1426:	45 a8       	R5 = W[P0 + 0x2] (X);
+    1428:	ff e3 52 f8 	CALL 0x4cc <_component>;
+    142c:	00 0c       	CC = R0 == 0x0;
+    142e:	77 1b       	IF CC JUMP 0x131c <_screen_update+0x2c0>;
+    1430:	ed 42       	R5 = R5.L (Z);
+    1432:	80 e1 ff ff 	R0 = 0xffff (Z);		/*		R0=0xffff(65535) */
+    1436:	05 08       	CC = R5 == R0;
+    1438:	02 1c       	IF CC JUMP 0x143c <_screen_update+0x3e0> (BP);
+    143a:	09 25       	JUMP.S 0x1e4c <_screen_update+0xdf0>;
+    143c:	42 e1 06 2f 	R2.H = 0x2f06;		/* (12038)	R2=0x2f06ffff(788987903) */
+    1440:	51 e1 6c 84 	I1.H = 0x846c;		/* (-31636)	I1=0x846c0008(-2073296888) */
+    1444:	45 e1 eb 7f 	R5.H = 0x7feb;		/* (32747)	R5=0x7feb0000(2146107392) */
+    1448:	49 e1 00 00 	P1.H = 0x0;		/* (  0)	P1=0x4ba4 <_atlas_parts> */
+    144c:	02 e1 41 18 	R2.L = 0x1841;		/* (6209)	R2=0x2f061841(788928577) */
+    1450:	11 e1 8b a6 	I1.L = 0xa68b;		/* (-22901)	I1=0x846ca68b(-2073254261) */
+    1454:	30 e1 4f 00 	I0 = 0x4f (X);		/*		I0=0x4f( 79) */
+    1458:	28 e1 b0 00 	P0 = 0xb0 (X);		/*		P0=0xb0(176) */
+    145c:	05 e1 2d 35 	R5.L = 0x352d;		/* (13613)	R5=0x7feb352d(2146121005) */
+    1460:	09 e1 00 c8 	P1.L = 0xc800;		/* (-14336)	P1=0xc800 */
+    1464:	b2 e0 15 10 	LSETUP(0x1468 <_screen_update+0x40c>, 0x148e <_screen_update+0x432>) LC1 = P1;
+    1468:	1b 98       	R3 = B[P3++] (Z);
+    146a:	03 0c       	CC = R3 == 0x0;
+    146c:	11 1c       	IF CC JUMP 0x148e <_screen_update+0x432> (BP);
+    146e:	82 c6 8a 83 	R1 = R2 >> 0xf;
+    1472:	81 30       	R0 = I1;
+    1474:	51 58       	R1 = R1 ^ R2;
+    1476:	c1 40       	R1 *= R0;
+    1478:	82 c6 81 81 	R0 = R1 >> 0x10;
+    147c:	08 58       	R0 = R0 ^ R1;
+    147e:	88 30       	R1 = I0;
+    1480:	08 54       	R0 = R0 & R1;
+    1482:	48 30       	R1 = P0;
+    1484:	08 50       	R0 = R0 + R1;
+    1486:	d8 40       	R0 *= R3;
+    1488:	40 4e       	R0 >>= 0x8;
+    148a:	98 e6 ff ff 	B[P3 + -0x1] = R0;
+    148e:	aa 50       	R2 = R2 + R5;
+    1490:	ff e3 0e f6 	CALL 0xac <_index_grains>;
+    1494:	00 0c       	CC = R0 == 0x0;
+    1496:	43 1b       	IF CC JUMP 0x131c <_screen_update+0x2c0>;
+    1498:	4a e1 00 00 	P2.H = 0x0;		/* (  0)	P2=0x0 <_sift> */
+			149a: R_BFIN_HUIMM16	.bss+0x7614
+    149c:	0a e1 14 76 	P2.L = 0x7614;		/* (30228)	P2=0x7614 <_grain_count> */
+			149e: R_BFIN_LUIMM16	.bss+0x7614
+    14a0:	10 95       	R0 = W[P2] (Z);
+    14a2:	00 0c       	CC = R0 == 0x0;
+    14a4:	1a 18       	IF CC JUMP 0x14d8 <_screen_update+0x47c>;
+    14a6:	08 4f       	R0 <<= 0x1;
+    14a8:	10 32       	P2 = R0;
+    14aa:	48 e1 00 00 	P0.H = 0x0;		/* (  0)	P0=0xb0 */
+			14ac: R_BFIN_HUIMM16	.bss+0x7798
+    14ae:	41 e1 00 00 	R1.H = 0x0;		/* (  0)	R1=0xa0(160) */
+			14b0: R_BFIN_HUIMM16	.bss+0x6614
+    14b2:	08 e1 98 77 	P0.L = 0x7798;		/* (30616)	P0=0x7798 <_grain_index> */
+			14b4: R_BFIN_LUIMM16	.bss+0x7798
+    14b6:	01 e1 14 66 	R1.L = 0x6614;		/* (26132)	R1=0x6614 <_shade>(26132) */
+			14b8: R_BFIN_LUIMM16	.bss+0x6614
+    14ba:	f2 6f       	P2 += -0x2;		/* ( -2) */
+    14bc:	12 45       	P2 = P2 >> 0x1;
+    14be:	0a 6c       	P2 += 0x1;		/* (  1) */
+    14c0:	b2 e0 0b 20 	LSETUP(0x14c4 <_screen_update+0x468>, 0x14d6 <_screen_update+0x47a>) LC1 = P2;
+    14c4:	00 94       	R0 = W[P0++] (Z);
+    14c6:	86 50       	R2 = R6 + R0;
+    14c8:	04 50       	R0 = R4 + R0;
+    14ca:	08 32       	P1 = R0;
+    14cc:	1a 32       	P3 = R2;
+    14ce:	08 99       	R0 = B[P1] (Z);
+    14d0:	01 50       	R0 = R1 + R0;
+    14d2:	08 32       	P1 = R0;
+    14d4:	48 99       	R0 = B[P1] (X);
+    14d6:	18 9b       	B[P3] = R0;
+    14d8:	39 91       	R1 = [FP];
+    14da:	01 0d       	CC = R1 <= 0x0;
+    14dc:	1d 18       	IF CC JUMP 0x1516 <_screen_update+0x4ba>;
+    14de:	19 32       	P3 = R1;
+    14e0:	4f e1 00 00 	FP.H = 0x0;		/* (  0)	FP=0x1c */
+			14e2: R_BFIN_HUIMM16	.bss+0xbc
+    14e4:	48 e1 00 00 	P0.H = 0x0;		/* (  0)	P0=0x7798 <_grain_index> */
+			14e6: R_BFIN_HUIMM16	.bss+0x1c2
+    14e8:	0f e1 bc 00 	FP.L = 0xbc;		/* (188)	FP=0xbc */
+			14ea: R_BFIN_LUIMM16	.bss+0xbc
+    14ec:	08 e1 c2 01 	P0.L = 0x1c2;		/* (450)	P0=0x1c2 */
+			14ee: R_BFIN_LUIMM16	.bss+0x1c2
+    14f0:	9b 5a       	P2 = P3 << 0x1;
+    14f2:	f2 6f       	P2 += -0x2;		/* ( -2) */
+    14f4:	12 45       	P2 = P2 >> 0x1;
+    14f6:	23 e1 40 01 	R3 = 0x140 (X);		/*		R3=0x140(320) */
+    14fa:	fa 63       	R2 = -0x1 (X);		/*		R2=0xffffffff( -1) */
+    14fc:	0a 6c       	P2 += 0x1;		/* (  1) */
+    14fe:	b2 e0 0b 20 	LSETUP(0x1502 <_screen_update+0x4a6>, 0x1514 <_screen_update+0x4b8>) LC1 = P2;
+    1502:	78 94       	R0 = W[FP++] (X);
+    1504:	08 cb 03 20 	R0 = R0.L * R3.L (IS) || R5 = W[P0++] (X) || NOP;
+    1508:	45 94 00 00 
+    150c:	06 50       	R0 = R6 + R0;
+    150e:	0d 32       	P1 = R5;
+    1510:	18 32       	P3 = R0;
+    1512:	4b 5a       	P1 = P3 + P1;
+    1514:	0a 9b       	B[P1] = R2;
+    1516:	72 ae       	P2 = [SP + 0x24];
+    1518:	c2 0c       	CC = P2 < 0x0;
+    151a:	03 18       	IF CC JUMP 0x1520 <_screen_update+0x4c4>;
+    151c:	b0 ae       	P0 = [SP + 0x28];
+    151e:	07 93       	[P0] = R7;
+    1520:	4a e1 00 00 	P2.H = 0x0;		/* (  0)	P2=0x7614 <_grain_count> */
+			1522: R_BFIN_HUIMM16	.data+0xc
+    1524:	f8 63       	R0 = -0x1 (X);		/*		R0=0xffffffff( -1) */
+    1526:	0a e1 0c 00 	P2.L = 0xc;		/* ( 12)	P2=0xc */
+			1528: R_BFIN_LUIMM16	.data+0xc
+    152a:	10 93       	[P2] = R0;
+    152c:	11 4f       	R1 <<= 0x2;
+    152e:	20 91       	R0 = [P4];
+    1530:	01 08       	CC = R1 == R0;
+    1532:	f5 12       	IF !CC JUMP 0x131c <_screen_update+0x2c0>;
+    1534:	f1 ae       	P1 = [SP + 0x2c];
+    1536:	69 93       	[P5] = P1;
+    1538:	4e 2e       	JUMP.S 0x11d4 <_screen_update+0x178>;
+    153a:	08 32       	P1 = R0;
+    153c:	44 50       	R1 = R4 + R0;
+    153e:	08 64       	R0 += 0x1;		/* (  1) */
+    1540:	8f 5a       	P2 = FP + P1;
+    1542:	09 32       	P1 = R1;
+    1544:	49 99       	R1 = B[P1] (X);
+    1546:	11 9b       	B[P2] = R1;
+    1548:	21 e1 40 01 	R1 = 0x140 (X);		/*		R1=0x140(320) */
+    154c:	08 08       	CC = R0 == R1;
+    154e:	1c 17       	IF !CC JUMP 0x1386 <_screen_update+0x32a> (BP);
+    1550:	43 30       	R0 = P3;
+    1552:	0d 64       	R5 += 0x1;		/* (  1) */
+    1554:	04 51       	R4 = R4 + R0;
+    1556:	df 5b       	FP = FP + P3;
+    1558:	fc 6f       	P4 += -0x1;		/* ( -1) */
+    155a:	44 0c       	CC = P4 == 0x0;
+    155c:	10 13       	IF !CC JUMP 0x137c <_screen_update+0x320>;
+    155e:	2b 2f       	JUMP.S 0x13b4 <_screen_update+0x358>;
+    1560:	03 60       	R3 = 0x0 (X);		/*		R3=0x0(  0) */
+    1562:	f5 2e       	JUMP.S 0x134c <_screen_update+0x2f0>;
+    1564:	20 e1 ff 7f 	R0 = 0x7fff (X);		/*		R0=0x7fff(32767) */
+    1568:	6e 2e       	JUMP.S 0x1244 <_screen_update+0x1e8>;
+    156a:	21 e1 ff 1f 	R1 = 0x1fff (X);		/*		R1=0x1fff(8191) */
+    156e:	08 50       	R0 = R0 + R1;
+    1570:	07 2e       	JUMP.S 0x117e <_screen_update+0x122>;
+    1572:	33 e4 1d 00 	R3 = [SP + 0x74];
+    1576:	59 56       	R1 = R1 | R3;
+    1578:	33 e4 1f 00 	R3 = [SP + 0x7c];
+    157c:	59 56       	R1 = R1 | R3;
+    157e:	33 e4 20 00 	R3 = [SP + 0x80];
+    1582:	59 56       	R1 = R1 | R3;
+    1584:	33 e4 21 00 	R3 = [SP + 0x84];
+    1588:	59 56       	R1 = R1 | R3;
+    158a:	01 0c       	CC = R1 == 0x0;
+    158c:	48 16       	IF !CC JUMP 0x121c <_screen_update+0x1c0> (BP);
+    158e:	31 e4 23 00 	R1 = [SP + 0x8c];
+    1592:	25 e1 00 04 	R5 = 0x400 (X);		/*		R5=0x400(1024) */
+    1596:	29 08       	CC = R1 == R5;
+    1598:	42 16       	IF !CC JUMP 0x121c <_screen_update+0x1c0> (BP);
+    159a:	92 5e       	P2 = P2 + (P2 << 0x2);
+    159c:	4a 30       	R1 = P2;
+    159e:	31 4f       	R1 <<= 0x6;
+    15a0:	0a 08       	CC = R2 == R1;
+    15a2:	3d 16       	IF !CC JUMP 0x121c <_screen_update+0x1c0> (BP);
+    15a4:	21 e1 ff 03 	R1 = 0x3ff (X);		/*		R1=0x3ff(1023) */
+    15a8:	4a 50       	R1 = R2 + R1;
+    15aa:	51 4d       	R1 >>>= 0xa;
+    15ac:	22 e1 90 01 	R2 = 0x190 (X);		/*		R2=0x190(400) */
+    15b0:	11 08       	CC = R1 == R2;
+    15b2:	15 18       	IF CC JUMP 0x15dc <_screen_update+0x580>;
+    15b4:	23 e1 78 01 	R3 = 0x178 (X);		/*		R3=0x178(376) */
+    15b8:	19 08       	CC = R1 == R3;
+    15ba:	02 14       	IF !CC JUMP 0x15be <_screen_update+0x562> (BP);
+    15bc:	c3 24       	JUMP.S 0x1f42 <_screen_update+0xee6>;
+    15be:	25 e1 40 01 	R5 = 0x140 (X);		/*		R5=0x140(320) */
+    15c2:	29 08       	CC = R1 == R5;
+    15c4:	2c 16       	IF !CC JUMP 0x121c <_screen_update+0x1c0> (BP);
+    15c6:	21 e1 3f 01 	R1 = 0x13f (X);		/*		R1=0x13f(319) */
+    15ca:	08 0a       	CC = R0 <= R1 (IU);
+    15cc:	a8 1e       	IF CC JUMP 0x131c <_screen_update+0x2c0> (BP);
+    15ce:	23 e1 40 01 	R3 = 0x140 (X);		/*		R3=0x140(320) */
+    15d2:	73 b2       	[SP + 0x24] = R3;
+    15d4:	23 32       	P4 = R3;
+    15d6:	20 e1 9c 00 	R0 = 0x9c (X);		/*		R0=0x9c(156) */
+    15da:	13 20       	JUMP.S 0x1600 <_screen_update+0x5a4>;
+    15dc:	21 e1 8f 01 	R1 = 0x18f (X);		/*		R1=0x18f(399) */
+    15e0:	08 0a       	CC = R0 <= R1 (IU);
+    15e2:	29 12       	IF !CC JUMP 0x1234 <_screen_update+0x1d8>;
+    15e4:	25 e1 40 01 	R5 = 0x140 (X);		/*		R5=0x140(320) */
+    15e8:	28 08       	CC = R0 == R5;
+    15ea:	f2 1b       	IF CC JUMP 0x15ce <_screen_update+0x572>;
+    15ec:	21 e1 78 01 	R1 = 0x178 (X);		/*		R1=0x178(376) */
+    15f0:	08 08       	CC = R0 == R1;
+    15f2:	95 12       	IF !CC JUMP 0x131c <_screen_update+0x2c0>;
+    15f4:	23 e1 78 01 	R3 = 0x178 (X);		/*		R3=0x178(376) */
+    15f8:	73 b2       	[SP + 0x24] = R3;
+    15fa:	23 32       	P4 = R3;
+    15fc:	20 e1 bc 00 	R0 = 0xbc (X);		/*		R0=0xbc(188) */
+    1600:	4a e1 00 00 	P2.H = 0x0;		/* (  0)	P2=0xc */
+			1602: R_BFIN_HUIMM16	.data+0x4
+    1604:	0a e1 04 00 	P2.L = 0x4;		/* (  4)	P2=0x4 */
+			1606: R_BFIN_LUIMM16	.data+0x4
+    1608:	10 93       	[P2] = R0;
+    160a:	4a e1 00 00 	P2.H = 0x0;		/* (  0)	P2=0x4 */
+			160c: R_BFIN_HUIMM16	.bss+0x18
+    160e:	0a e1 18 00 	P2.L = 0x18;		/* ( 24)	P2=0x18 */
+			1610: R_BFIN_LUIMM16	.bss+0x18
+    1612:	52 91       	P2 = [P2];
+    1614:	48 e1 00 00 	P0.H = 0x0;		/* (  0)	P0=0x1c2 */
+			1616: R_BFIN_HUIMM16	.bss+0x4
+    1618:	08 e1 04 00 	P0.L = 0x4;		/* (  4)	P0=0x4 */
+			161a: R_BFIN_LUIMM16	.bss+0x4
+    161c:	03 91       	R3 = [P0];
+    161e:	4d e1 00 00 	P5.H = 0x0;		/* (  0)	P5=0x5fe8 <_active_trails> */
+			1620: R_BFIN_HUIMM16	.bss+0x2c
+    1622:	01 68       	P1 = 0x0 (X);		/*		P1=0x0(  0) */
+    1624:	73 b3       	[SP + 0x34] = R3;
+    1626:	32 bf       	[SP + 0x30] = P2;
+    1628:	0d e1 2c 00 	P5.L = 0x2c;		/* ( 44)	P5=0x2c */
+			162a: R_BFIN_LUIMM16	.bss+0x2c
+    162c:	00 cc 2d ca 	R5 = R5 -|- R5 || [SP + 0x28] = P1 || NOP;
+    1630:	b1 be 00 00 
+    1634:	34 e7 12 00 	[SP + 0x48] = P4;
+    1638:	f9 20       	JUMP.S 0x182a <_screen_update+0x7ce>;
+    163a:	b0 ae       	P0 = [SP + 0x28];
+    163c:	49 e1 00 00 	P1.H = 0x0;		/* (  0)	P1=0x0 <_sift> */
+			163e: R_BFIN_HUIMM16	_tan_note_midi
+    1640:	09 e1 00 00 	P1.L = 0x0;		/* (  0)	P1=0x0 <_sift> */
+			1642: R_BFIN_LUIMM16	_tan_note_midi
+    1644:	73 a3       	R3 = [SP + 0x34];
+    1646:	81 5c       	P2 = P1 + (P0 << 0x1);
+    1648:	6b b0       	[P5 + 0x4] = R3;
+    164a:	50 95       	R0 = W[P2] (X);
+    164c:	33 a3       	R3 = [SP + 0x30];
+    164e:	26 e1 78 05 	R6 = 0x578 (X);		/*		R6=0x578(1400) */
+    1652:	87 42       	R7 = R0.L (X);
+    1654:	03 0c       	CC = R3 == 0x0;
+    1656:	2c 93       	[P5] = R4;
+    1658:	ae b0       	[P5 + 0x8] = R6;
+    165a:	ef b0       	[P5 + 0xc] = R7;
+    165c:	45 1d       	IF CC JUMP 0x18e6 <_screen_update+0x88a> (BP);
+    165e:	39 60       	R1 = 0x7 (X);		/*		R1=0x7(  7) */
+    1660:	08 c3 01 20 	R0 = R0.L * R1.L (IS);
+    1664:	0b 30       	R1 = R3;
+    1666:	ff e3 cd f4 	CALL 0x0 <_sift>;
+			1668: R_BFIN_PCREL24	___modsi3
+    166a:	28 b1       	[P5 + 0x10] = R0;
+    166c:	80 e1 37 9e 	R0 = 0x9e37 (Z);		/*		R0=0x9e37(40503) */
+    1670:	f8 40       	R0 *= R7;
+    1672:	04 0c       	CC = R4 == 0x0;
+    1674:	c0 42       	R0 = R0.L (Z);
+    1676:	68 b1       	[P5 + 0x14] = R0;
+    1678:	d1 18       	IF CC JUMP 0x181a <_screen_update+0x7be>;
+    167a:	49 e1 00 00 	P1.H = 0x0;		/* (  0)	P1=0x0 <_sift> */
+			167c: R_BFIN_HUIMM16	_tan_voice_frame
+    167e:	48 e1 00 00 	P0.H = 0x0;		/* (  0)	P0=0x4 */
+			1680: R_BFIN_HUIMM16	_tan_frames
+    1682:	09 e1 00 00 	P1.L = 0x0;		/* (  0)	P1=0x0 <_sift> */
+			1684: R_BFIN_LUIMM16	_tan_voice_frame
+    1686:	08 e1 00 00 	P0.L = 0x0;		/* (  0)	P0=0x0 <_sift> */
+			1688: R_BFIN_LUIMM16	_tan_frames
+    168a:	d9 5a       	P3 = P1 + P3;
+    168c:	00 91       	R0 = [P0];
+    168e:	19 91       	R1 = [P3];
+    1690:	08 52       	R0 = R0 - R1;
+    1692:	21 e1 74 22 	R1 = 0x2274 (X);		/*		R1=0x2274(8820) */
+    1696:	08 0a       	CC = R0 <= R1 (IU);
+    1698:	04 68       	P4 = 0x0 (X);		/*		P4=0x0(  0) */
+    169a:	f6 1c       	IF CC JUMP 0x1886 <_screen_update+0x82a> (BP);
+    169c:	44 30       	R0 = P4;
+    169e:	5c 30       	R3 = P4;
+    16a0:	78 4f       	R0 <<= 0xf;
+    16a2:	18 52       	R0 = R0 - R3;
+    16a4:	21 e1 dc 00 	R1 = 0xdc (X);		/*		R1=0xdc(220) */
+    16a8:	ac bc       	[P5 + 0x8] = P4;
+    16aa:	ff e3 ab f4 	CALL 0x0 <_sift>;
+			16ac: R_BFIN_PCREL24	___divsi3
+    16ae:	ff e3 eb f6 	CALL 0x484 <_smooth>;
+    16b2:	38 30       	R7 = R0;
+    16b4:	07 68       	FP = 0x0 (X);		/*		FP=0x0(  0) */
+    16b6:	06 60       	R6 = 0x0 (X);		/*		R6=0x0(  0) */
+    16b8:	06 30       	R0 = R6;
+    16ba:	ff e3 e5 f6 	CALL 0x484 <_smooth>;
+    16be:	5c 32       	P3 = P4;
+    16c0:	28 e1 db 00 	P0 = 0xdb (X);		/*		P0=0xdb(219) */
+    16c4:	26 e1 ff 7f 	R6 = 0x7fff (X);		/*		R6=0x7fff(32767) */
+    16c8:	43 09       	CC = P3 <= P0;
+    16ca:	20 30       	R4 = R0;
+    16cc:	86 53       	R6 = R6 - R0;
+    16ce:	ff 14       	IF !CC JUMP 0x18cc <_screen_update+0x870> (BP);
+    16d0:	4b 30       	R1 = P3;
+    16d2:	f9 4d       	R1 >>>= 0x1f;
+    16d4:	f3 bd       	[SP + 0x1c] = P3;
+    16d6:	31 b2       	[SP + 0x20] = R1;
+    16d8:	53 30       	R2 = P3;
+    16da:	f0 a1       	R0 = [SP + 0x1c];
+    16dc:	03 68       	P3 = 0x0 (X);		/*		P3=0x0(  0) */
+    16de:	f1 b0       	[SP + 0xc] = R1;
+    16e0:	31 a2       	R1 = [SP + 0x20];
+    16e2:	ff e3 8f f4 	CALL 0x0 <_sift>;
+			16e4: R_BFIN_PCREL24	___muldi3
+    16e6:	f3 bc       	[SP + 0xc] = P3;
+    16e8:	22 e1 c0 00 	R2 = 0xc0 (X);		/*		R2=0xc0(192) */
+    16ec:	f0 b1       	[SP + 0x1c] = R0;
+    16ee:	31 b2       	[SP + 0x20] = R1;
+    16f0:	ff e3 88 f4 	CALL 0x0 <_sift>;
+			16f2: R_BFIN_PCREL24	___muldi3
+    16f4:	22 e1 db 1a 	R2 = 0x1adb (X);		/*		R2=0x1adb(6875) */
+    16f8:	f3 bc       	[SP + 0xc] = P3;
+    16fa:	32 4f       	R2 <<= 0x6;
+    16fc:	f0 b1       	[SP + 0x1c] = R0;
+    16fe:	31 b2       	[SP + 0x20] = R1;
+    1700:	ff e3 80 f4 	CALL 0x0 <_sift>;
+			1702: R_BFIN_PCREL24	___divdi3
+    1704:	18 32       	P3 = R0;
+    1706:	31 a3       	R1 = [SP + 0x30];
+    1708:	28 a1       	R0 = [P5 + 0x10];
+    170a:	ff e3 7b f4 	CALL 0x0 <_sift>;
+			170c: R_BFIN_PCREL24	___modsi3
+    170e:	20 32       	P4 = R0;
+    1710:	4a e1 00 00 	P2.H = 0x0;		/* (  0)	P2=0x18 */
+			1712: R_BFIN_HUIMM16	.bss+0xb798
+    1714:	0a e1 98 b7 	P2.L = 0xb798;		/* (-18536)	P2=0xb798 <_lengths> */
+			1716: R_BFIN_LUIMM16	.bss+0xb798
+    1718:	62 5c       	P1 = P2 + (P4 << 0x1);
+    171a:	4b 95       	R3 = W[P1] (X);
+    171c:	d8 42       	R0 = R3.L (Z);
+    171e:	00 0c       	CC = R0 == 0x0;
+    1720:	f0 b1       	[SP + 0x1c] = R0;
+    1722:	7c 18       	IF CC JUMP 0x181a <_screen_update+0x7be>;
+    1724:	00 00       	NOP;
+    1726:	00 00       	NOP;
+    1728:	00 00       	NOP;
+    172a:	68 a1       	R0 = [P5 + 0x14];
+    172c:	82 ce 00 c4 	R2 = ROT R0 BY 0x0 || [SP + 0x14] = R3 || NOP;
+    1730:	73 b1 00 00 
+    1734:	fa 4d       	R2 >>>= 0x1f;
+    1736:	30 e6 10 00 	[SP + 0x40] = R0;
+    173a:	32 e6 11 00 	[SP + 0x44] = R2;
+    173e:	d8 42       	R0 = R3.L (Z);
+    1740:	01 60       	R1 = 0x0 (X);		/*		R1=0x0(  0) */
+    1742:	01 60       	R1 = 0x0 (X);		/*		R1=0x0(  0) */
+    1744:	82 ce 00 c4 	R2 = ROT R0 BY 0x0 || [SP + 0xc] = R1 || NOP;
+    1748:	f1 b0 00 00 
+    174c:	30 e4 10 00 	R0 = [SP + 0x40];
+    1750:	31 e4 11 00 	R1 = [SP + 0x44];
+    1754:	ff e3 56 f4 	CALL 0x0 <_sift>;
+			1756: R_BFIN_PCREL24	___muldi3
+    1758:	11 30       	R2 = R1;
+    175a:	82 4f       	R2 <<= 0x10;
+    175c:	fb 5b       	FP = P3 + FP;
+    175e:	82 c6 80 83 	R1 = R0 >> 0x10;
+    1762:	4a 56       	R1 = R2 | R1;
+    1764:	47 30       	R0 = FP;
+    1766:	08 50       	R0 = R0 + R1;
+    1768:	f1 a1       	R1 = [SP + 0x1c];
+    176a:	ff e3 4b f4 	CALL 0x0 <_sift>;
+			176c: R_BFIN_PCREL24	___modsi3
+    176e:	18 32       	P3 = R0;
+    1770:	73 a1       	R3 = [SP + 0x14];
+    1772:	68 61       	R0 = 0x2d (X);		/*		R0=0x2d( 45) */
+    1774:	88 c2 18 20 	R0 = R3.L * R0.L (FU);
+    1778:	21 e1 64 00 	R1 = 0x64 (X);		/*		R1=0x64(100) */
+    177c:	ff e3 42 f4 	CALL 0x0 <_sift>;
+			177e: R_BFIN_PCREL24	___divsi3
+    1780:	83 e1 ff bf 	R3 = 0xbfff (Z);		/*		R3=0xbfff(49151) */
+    1784:	0b 4f       	R3 <<= 0x1;
+    1786:	81 e1 ff ff 	R1 = 0xffff (Z);		/*		R1=0xffff(65535) */
+    178a:	23 53       	R4 = R3 - R4;
+    178c:	09 4f       	R1 <<= 0x1;
+    178e:	22 e1 d0 00 	R2 = 0xd0 (X);		/*		R2=0xd0(208) */
+    1792:	0c 0a       	CC = R4 <= R1 (IU);
+    1794:	07 c4 02 40 	R0 = MIN (R0, R2);
+    1798:	de 18       	IF CC JUMP 0x1954 <_screen_update+0x8f8>;
+    179a:	f3 42       	R3 = R6.L (Z);
+    179c:	0b 30       	R1 = R3;
+    179e:	c1 40       	R1 *= R0;
+    17a0:	86 4d       	R6 >>>= 0x10;
+    17a2:	f0 40       	R0 *= R6;
+    17a4:	79 4e       	R1 >>= 0xf;
+    17a6:	00 32       	P0 = R0;
+    17a8:	09 32       	P1 = R1;
+    17aa:	10 60       	R0 = 0x2 (X);		/*		R0=0x2(  2) */
+    17ac:	81 e1 ff ff 	R1 = 0xffff (Z);		/*		R1=0xffff(65535) */
+    17b0:	09 4f       	R1 <<= 0x1;
+    17b2:	01 5c       	P0 = P1 + (P0 << 0x1);
+    17b4:	50 30       	R2 = P0;
+    17b6:	07 c4 10 04 	R2 = MAX (R2, R0);
+    17ba:	80 e1 ff ff 	R0 = 0xffff (Z);		/*		R0=0xffff(65535) */
+    17be:	07 50       	R0 = R7 + R0;
+    17c0:	08 0a       	CC = R0 <= R1 (IU);
+    17c2:	02 14       	IF !CC JUMP 0x17c6 <_screen_update+0x76a> (BP);
+    17c4:	a1 23       	JUMP.S 0x1f06 <_screen_update+0xeaa>;
+    17c6:	82 c6 87 01 	R0 = R7 >>> 0x10;
+    17ca:	26 30       	R4 = R6;
+    17cc:	ff 42       	R7 = R7.L (Z);
+    17ce:	0b 30       	R1 = R3;
+    17d0:	fc 40       	R4 *= R7;
+    17d2:	c1 40       	R1 *= R0;
+    17d4:	c6 40       	R6 *= R0;
+    17d6:	df 40       	R7 *= R3;
+    17d8:	61 50       	R1 = R1 + R4;
+    17da:	86 4f       	R6 <<= 0x10;
+    17dc:	31 41       	R1 = (R1 + R6) << 0x1;
+    17de:	7f 4e       	R7 >>= 0xf;
+    17e0:	f9 51       	R7 = R1 + R7;
+    17e2:	0f 32       	P1 = R7;
+    17e4:	15 32       	P2 = R5;
+    17e6:	0d 64       	R5 += 0x1;		/* (  1) */
+    17e8:	50 44       	P0 = P2 << 0x2;
+    17ea:	4a e1 00 00 	P2.H = 0x0;		/* (  0)	P2=0xb798 <_lengths> */
+			17ec: R_BFIN_HUIMM16	.bss+0x6034
+    17ee:	0a e1 34 60 	P2.L = 0x6034;		/* (24628)	P2=0x6034 <_heads> */
+			17f0: R_BFIN_LUIMM16	.bss+0x6034
+    17f2:	c2 5b       	FP = P2 + P0;
+    17f4:	4a e1 00 00 	P2.H = 0x0;		/* (  0)	P2=0x6034 <_heads> */
+			17f6: R_BFIN_HUIMM16	.bss+0x601c
+    17f8:	0a e1 1c 60 	P2.L = 0x601c;		/* (24604)	P2=0x601c <_tails> */
+			17fa: R_BFIN_LUIMM16	.bss+0x601c
+    17fc:	7b 93       	[FP] = P3;
+    17fe:	c2 5a       	P3 = P2 + P0;
+    1800:	4a e1 00 00 	P2.H = 0x0;		/* (  0)	P2=0x601c <_tails> */
+			1802: R_BFIN_HUIMM16	.bss+0x6004
+    1804:	0a e1 04 60 	P2.L = 0x6004;		/* (24580)	P2=0x6004 <_strengths> */
+			1806: R_BFIN_LUIMM16	.bss+0x6004
+    1808:	1a 93       	[P3] = R2;
+    180a:	c2 5a       	P3 = P2 + P0;
+    180c:	59 93       	[P3] = P1;
+    180e:	4b e1 00 00 	P3.H = 0x0;		/* (  0)	P3=0x0 <_sift> */
+			1810: R_BFIN_HUIMM16	.bss+0x5fec
+    1812:	0b e1 ec 5f 	P3.L = 0x5fec;		/* (24556)	P3=0x5fec <_trail_paths> */
+			1814: R_BFIN_LUIMM16	.bss+0x5fec
+    1816:	03 5a       	P0 = P3 + P0;
+    1818:	44 93       	[P0] = P4;
+    181a:	b4 ae       	P4 = [SP + 0x28];
+    181c:	30 68       	P0 = 0x6 (X);		/*		P0=0x6(  6) */
+    181e:	c5 6c       	P5 += 0x18;		/* ( 24) */
+    1820:	0c 6c       	P4 += 0x1;		/* (  1) */
+    1822:	44 08       	CC = P4 == P0;
+    1824:	b4 be       	[SP + 0x28] = P4;
+    1826:	02 14       	IF !CC JUMP 0x182a <_screen_update+0x7ce> (BP);
+    1828:	25 2d       	JUMP.S 0x1272 <_screen_update+0x216>;
+    182a:	b2 ae       	P2 = [SP + 0x28];
+    182c:	4c e1 00 00 	P4.H = 0x0;		/* (  0)	P4=0x0 <_sift> */
+			182e: R_BFIN_HUIMM16	_tan_note_serial
+    1830:	0c e1 00 00 	P4.L = 0x0;		/* (  0)	P4=0x0 <_sift> */
+			1832: R_BFIN_LUIMM16	_tan_note_serial
+    1834:	28 91       	R0 = [P5];
+    1836:	53 44       	P3 = P2 << 0x2;
+    1838:	9c 5a       	P2 = P4 + P3;
+    183a:	14 91       	R4 = [P2];
+    183c:	04 08       	CC = R4 == R0;
+    183e:	fe 16       	IF !CC JUMP 0x163a <_screen_update+0x5de> (BP);
+    1840:	00 0c       	CC = R0 == 0x0;
+    1842:	ec 1b       	IF CC JUMP 0x181a <_screen_update+0x7be>;
+    1844:	00 00       	NOP;
+    1846:	73 a3       	R3 = [SP + 0x34];
+    1848:	21 e1 07 07 	R1 = 0x707 (X);		/*		R1=0x707(1799) */
+    184c:	6a a0       	R2 = [P5 + 0x4];
+    184e:	ae a0       	R6 = [P5 + 0x8];
+    1850:	d3 52       	R3 = R3 - R2;
+    1852:	0e 50       	R0 = R6 + R1;
+    1854:	03 09       	CC = R3 <= R0;
+    1856:	23 32       	P4 = R3;
+    1858:	e1 17       	IF !CC JUMP 0x181a <_screen_update+0x7be> (BP);
+    185a:	33 a3       	R3 = [SP + 0x30];
+    185c:	03 0c       	CC = R3 == 0x0;
+    185e:	de 1b       	IF CC JUMP 0x181a <_screen_update+0x7be>;
+    1860:	4a e1 00 00 	P2.H = 0x0;		/* (  0)	P2=0x6004 <_strengths> */
+			1862: R_BFIN_HUIMM16	_tan_voice_frame
+    1864:	48 e1 00 00 	P0.H = 0x0;		/* (  0)	P0=0x6 */
+			1866: R_BFIN_HUIMM16	_tan_frames
+    1868:	0a e1 00 00 	P2.L = 0x0;		/* (  0)	P2=0x0 <_sift> */
+			186a: R_BFIN_LUIMM16	_tan_voice_frame
+    186c:	08 e1 00 00 	P0.L = 0x0;		/* (  0)	P0=0x0 <_sift> */
+			186e: R_BFIN_LUIMM16	_tan_frames
+    1870:	9a 5a       	P2 = P2 + P3;
+    1872:	00 91       	R0 = [P0];
+    1874:	11 91       	R1 = [P2];
+    1876:	08 52       	R0 = R0 - R1;
+    1878:	21 e1 74 22 	R1 = 0x2274 (X);		/*		R1=0x2274(8820) */
+    187c:	08 0a       	CC = R0 <= R1 (IU);
+    187e:	04 1c       	IF CC JUMP 0x1886 <_screen_update+0x82a> (BP);
+    1880:	54 30       	R2 = P4;
+    1882:	b2 08       	CC = R2 < R6;
+    1884:	0c 1b       	IF CC JUMP 0x169c <_screen_update+0x640>;
+    1886:	44 30       	R0 = P4;
+    1888:	07 c4 30 40 	R0 = MIN (R6, R0);
+    188c:	18 32       	P3 = R0;
+    188e:	78 4f       	R0 <<= 0xf;
+    1890:	4b 30       	R1 = P3;
+    1892:	08 52       	R0 = R0 - R1;
+    1894:	21 e1 dc 00 	R1 = 0xdc (X);		/*		R1=0xdc(220) */
+    1898:	ff e3 b4 f3 	CALL 0x0 <_sift>;
+			189a: R_BFIN_PCREL24	___divsi3
+    189c:	ff e3 f4 f5 	CALL 0x484 <_smooth>;
+    18a0:	54 30       	R2 = P4;
+    18a2:	b2 53       	R6 = R2 - R6;
+    18a4:	38 30       	R7 = R0;
+    18a6:	82 c6 7e 80 	R0 = R6 << 0xf;
+    18aa:	30 52       	R0 = R0 - R6;
+    18ac:	23 e1 f9 f8 	R3 = -0x707 (X);		/*		R3=0xfffff8f9(-1799) */
+    18b0:	98 08       	CC = R0 < R3;
+    18b2:	22 10       	IF !CC JUMP 0x18f6 <_screen_update+0x89a>;
+    18b4:	00 60       	R0 = 0x0 (X);		/*		R0=0x0(  0) */
+    18b6:	ff e3 e7 f5 	CALL 0x484 <_smooth>;
+    18ba:	28 e1 db 00 	P0 = 0xdb (X);		/*		P0=0xdb(219) */
+    18be:	26 e1 ff 7f 	R6 = 0x7fff (X);		/*		R6=0x7fff(32767) */
+    18c2:	43 09       	CC = P3 <= P0;
+    18c4:	20 30       	R4 = R0;
+    18c6:	86 53       	R6 = R6 - R0;
+    18c8:	07 68       	FP = 0x0 (X);		/*		FP=0x0(  0) */
+    18ca:	03 1f       	IF CC JUMP 0x16d0 <_screen_update+0x674> (BP);
+    18cc:	20 e1 92 ff 	R0 = -0x6e (X);		/*		R0=0xffffff92(-110) */
+    18d0:	00 32       	P0 = R0;
+    18d2:	21 e1 e8 03 	R1 = 0x3e8 (X);		/*		R1=0x3e8(1000) */
+    18d6:	c3 5a       	P3 = P3 + P0;
+    18d8:	db 5c       	P3 = P3 + (P3 << 0x1);
+    18da:	43 30       	R0 = P3;
+    18dc:	30 4f       	R0 <<= 0x6;
+    18de:	ff e3 91 f3 	CALL 0x0 <_sift>;
+			18e0: R_BFIN_PCREL24	___divsi3
+    18e2:	18 32       	P3 = R0;
+    18e4:	11 2f       	JUMP.S 0x1706 <_screen_update+0x6aa>;
+    18e6:	00 60       	R0 = 0x0 (X);		/*		R0=0x0(  0) */
+    18e8:	28 b1       	[P5 + 0x10] = R0;
+    18ea:	80 e1 37 9e 	R0 = 0x9e37 (Z);		/*		R0=0x9e37(40503) */
+    18ee:	f8 40       	R0 *= R7;
+    18f0:	c0 42       	R0 = R0.L (Z);
+    18f2:	68 b1       	[P5 + 0x14] = R0;
+    18f4:	93 2f       	JUMP.S 0x181a <_screen_update+0x7be>;
+    18f6:	21 e1 08 07 	R1 = 0x708 (X);		/*		R1=0x708(1800) */
+    18fa:	ff e3 83 f3 	CALL 0x0 <_sift>;
+			18fc: R_BFIN_PCREL24	___divsi3
+    18fe:	30 30       	R6 = R0;
+    1900:	20 e1 ff 7f 	R0 = 0x7fff (X);		/*		R0=0x7fff(32767) */
+    1904:	07 c4 30 4c 	R6 = MIN (R6, R0);
+    1908:	06 30       	R0 = R6;
+    190a:	f0 40       	R0 *= R6;
+    190c:	78 4e       	R0 >>= 0xf;
+    190e:	f0 40       	R0 *= R6;
+    1910:	0e 30       	R1 = R6;
+    1912:	78 4e       	R0 >>= 0xf;
+    1914:	c1 40       	R1 *= R0;
+    1916:	06 52       	R0 = R6 - R0;
+    1918:	81 4e       	R1 >>= 0x10;
+    191a:	01 50       	R0 = R1 + R0;
+    191c:	82 ce 00 c4 	R2 = ROT R0 BY 0x0 || [SP + 0x1c] = R0 || NOP;
+    1920:	f0 b1 00 00 
+    1924:	fa 4d       	R2 >>>= 0x1f;
+    1926:	32 b2       	[SP + 0x20] = R2;
+    1928:	00 cc 24 c8 	R4 = R4 -|- R4 || R0 = [SP + 0x1c] || NOP;
+    192c:	f0 a1 00 00 
+    1930:	22 e1 a3 02 	R2 = 0x2a3 (X);		/*		R2=0x2a3(675) */
+    1934:	4a 4f       	R2 <<= 0x9;
+    1936:	31 a2       	R1 = [SP + 0x20];
+    1938:	f4 b0       	[SP + 0xc] = R4;
+    193a:	ff e3 63 f3 	CALL 0x0 <_sift>;
+			193c: R_BFIN_PCREL24	___muldi3
+    193e:	22 e1 7d 00 	R2 = 0x7d (X);		/*		R2=0x7d(125) */
+    1942:	f4 b0       	[SP + 0xc] = R4;
+    1944:	92 4f       	R2 <<= 0x12;
+    1946:	f0 b1       	[SP + 0x1c] = R0;
+    1948:	31 b2       	[SP + 0x20] = R1;
+    194a:	ff e3 5b f3 	CALL 0x0 <_sift>;
+			194c: R_BFIN_PCREL24	___divdi3
+    194e:	38 32       	FP = R0;
+    1950:	63 32       	P4 = P3;
+    1952:	b3 2e       	JUMP.S 0x16b8 <_screen_update+0x65c>;
+    1954:	07 c4 30 84 	R2 = ABS R6;
+    1958:	f9 42       	R1 = R7.L (Z);
+    195a:	d1 40       	R1 *= R2;
+    195c:	86 0c       	CC = R6 < 0x0;
+    195e:	82 c6 89 87 	R3 = R1 >> 0xf;
+    1962:	02 14       	IF !CC JUMP 0x1966 <_screen_update+0x90a> (BP);
+    1964:	e5 22       	JUMP.S 0x1f2e <_screen_update+0xed2>;
+    1966:	c2 40       	R2 *= R0;
+    1968:	10 60       	R0 = 0x2 (X);		/*		R0=0x2(  2) */
+    196a:	7a 4e       	R2 >>= 0xf;
+    196c:	07 c4 10 04 	R2 = MAX (R2, R0);
+    1970:	87 4d       	R7 >>>= 0x10;
+    1972:	f7 40       	R7 *= R6;
+    1974:	03 32       	P0 = R3;
+    1976:	0f 32       	P1 = R7;
+    1978:	48 5c       	P1 = P0 + (P1 << 0x1);
+    197a:	35 2f       	JUMP.S 0x17e4 <_screen_update+0x788>;
+    197c:	4a e1 00 00 	P2.H = 0x0;		/* (  0)	P2=0x0 <_sift> */
+			197e: R_BFIN_HUIMM16	.bss+0x7614
+    1980:	0a e1 14 76 	P2.L = 0x7614;		/* (30228)	P2=0x7614 <_grain_count> */
+			1982: R_BFIN_LUIMM16	.bss+0x7614
+    1984:	82 ce 2f 80 	R0 = R7 << 0x5 || R3 = W[P2] (Z) || NOP;
+    1988:	13 95 00 00 
+    198c:	38 52       	R0 = R0 - R7;
+    198e:	4c 30       	R1 = P4;
+    1990:	4a e1 00 00 	P2.H = 0x0;		/* (  0)	P2=0x7614 <_grain_count> */
+			1992: R_BFIN_HUIMM16	.bss+0x1c
+    1994:	08 50       	R0 = R0 + R1;
+    1996:	0a e1 1c 00 	P2.L = 0x1c;		/* ( 28)	P2=0x1c */
+			1998: R_BFIN_LUIMM16	.bss+0x1c
+    199a:	28 50       	R0 = R0 + R5;
+    199c:	52 91       	P2 = [P2];
+    199e:	48 e1 00 00 	P0.H = 0x0;		/* (  0)	P0=0xdb */
+			19a0: R_BFIN_HUIMM16	.data+0xc
+    19a2:	70 b3       	[SP + 0x34] = R0;
+    19a4:	08 e1 0c 00 	P0.L = 0xc;		/* ( 12)	P0=0xc */
+			19a6: R_BFIN_LUIMM16	.data+0xc
+    19a8:	00 91       	R0 = [P0];
+    19aa:	72 a3       	R2 = [SP + 0x34];
+    19ac:	10 08       	CC = R0 == R2;
+    19ae:	33 b3       	[SP + 0x30] = R3;
+    19b0:	f2 be       	[SP + 0x2c] = P2;
+    19b2:	6d 1d       	IF CC JUMP 0x1c8c <_screen_update+0xc30> (BP);
+    19b4:	48 e1 00 00 	P0.H = 0x0;		/* (  0)	P0=0xc */
+			19b6: R_BFIN_HUIMM16	.bss+0x5fe4
+    19b8:	4a e1 00 00 	P2.H = 0x0;		/* (  0)	P2=0x1c */
+			19ba: R_BFIN_HUIMM16	.bss+0x5fd4
+    19bc:	00 60       	R0 = 0x0 (X);		/*		R0=0x0(  0) */
+    19be:	0a e1 d4 5f 	P2.L = 0x5fd4;		/* (24532)	P2=0x5fd4 <_paint_calls> */
+			19c0: R_BFIN_LUIMM16	.bss+0x5fd4
+    19c2:	08 e1 e4 5f 	P0.L = 0x5fe4;		/* (24548)	P0=0x5fe4 <_visited_grains> */
+			19c4: R_BFIN_LUIMM16	.bss+0x5fe4
+    19c6:	00 93       	[P0] = R0;
+    19c8:	10 91       	R0 = [P2];
+    19ca:	08 64       	R0 += 0x1;		/* (  1) */
+    19cc:	03 0c       	CC = R3 == 0x0;
+    19ce:	10 93       	[P2] = R0;
+    19d0:	22 18       	IF CC JUMP 0x1a14 <_screen_update+0x9b8>;
+    19d2:	31 af       	P1 = [SP + 0x30];
+    19d4:	48 e1 00 00 	P0.H = 0x0;		/* (  0)	P0=0x5fe4 <_visited_grains> */
+			19d6: R_BFIN_HUIMM16	.bss+0x7798
+    19d8:	46 e1 03 00 	R6.H = 0x3;		/* (  3)	R6=0x37fff(229375) */
+			19da: R_BFIN_HUIMM16	.bss+0x3d918
+    19dc:	44 e1 04 00 	R4.H = 0x4;		/* (  4)	R4=0x40400(263168) */
+			19de: R_BFIN_HUIMM16	.bss+0x4a118
+    19e0:	89 5a       	P2 = P1 << 0x1;
+    19e2:	f2 6f       	P2 += -0x2;		/* ( -2) */
+    19e4:	41 e1 00 00 	R1.H = 0x0;		/* (  0)	R1=0x708(1800) */
+			19e6: R_BFIN_HUIMM16	.bss+0x6614
+    19e8:	12 45       	P2 = P2 >> 0x1;
+    19ea:	08 e1 98 77 	P0.L = 0x7798;		/* (30616)	P0=0x7798 <_grain_index> */
+			19ec: R_BFIN_LUIMM16	.bss+0x7798
+    19ee:	06 e1 18 d9 	R6.L = 0xd918;		/* (-9960)	R6=0x3d918 <_image>(252184) */
+			19f0: R_BFIN_LUIMM16	.bss+0x3d918
+    19f2:	04 e1 18 a1 	R4.L = 0xa118;		/* (-24296)	R4=0x4a118 <_base>(303384) */
+			19f4: R_BFIN_LUIMM16	.bss+0x4a118
+    19f6:	01 e1 14 66 	R1.L = 0x6614;		/* (26132)	R1=0x6614 <_shade>(26132) */
+			19f8: R_BFIN_LUIMM16	.bss+0x6614
+    19fa:	0a 6c       	P2 += 0x1;		/* (  1) */
+    19fc:	b2 e0 0b 20 	LSETUP(0x1a00 <_screen_update+0x9a4>, 0x1a12 <_screen_update+0x9b6>) LC1 = P2;
+    1a00:	00 94       	R0 = W[P0++] (Z);
+    1a02:	86 50       	R2 = R6 + R0;
+    1a04:	04 50       	R0 = R4 + R0;
+    1a06:	08 32       	P1 = R0;
+    1a08:	1a 32       	P3 = R2;
+    1a0a:	08 99       	R0 = B[P1] (Z);
+    1a0c:	01 50       	R0 = R1 + R0;
+    1a0e:	08 32       	P1 = R0;
+    1a10:	48 99       	R0 = B[P1] (X);
+    1a12:	18 9b       	B[P3] = R0;
+    1a14:	6a 91       	P2 = [P5];
+    1a16:	42 0d       	CC = P2 <= 0x0;
+    1a18:	11 19       	IF CC JUMP 0x1c3a <_screen_update+0xbde>;
+    1a1a:	46 e1 00 00 	R6.H = 0x0;		/* (  0)	R6=0xd918(55576) */
+			1a1c: R_BFIN_HUIMM16	.bss+0x5fec
+    1a1e:	06 e1 ec 5f 	R6.L = 0x5fec;		/* (24556)	R6=0x5fec <_trail_paths>(24556) */
+			1a20: R_BFIN_LUIMM16	.bss+0x5fec
+    1a22:	0e 32       	P1 = R6;
+    1a24:	4b e1 00 00 	P3.H = 0x0;		/* (  0)	P3=0x5fec <_trail_paths> */
+			1a26: R_BFIN_HUIMM16	.bss+0x6034
+    1a28:	48 e1 00 00 	P0.H = 0x0;		/* (  0)	P0=0x7798 <_grain_index> */
+			1a2a: R_BFIN_HUIMM16	.bss+0x6004
+    1a2c:	0b e1 34 60 	P3.L = 0x6034;		/* (24628)	P3=0x6034 <_heads> */
+			1a2e: R_BFIN_LUIMM16	.bss+0x6034
+    1a30:	08 e1 04 60 	P0.L = 0x6004;		/* (24580)	P0=0x6004 <_strengths> */
+			1a32: R_BFIN_LUIMM16	.bss+0x6004
+    1a34:	4d e1 00 00 	P5.H = 0x0;		/* (  0)	P5=0x2c */
+			1a36: R_BFIN_HUIMM16	.bss+0x601c
+    1a38:	33 e7 12 00 	[SP + 0x48] = P3;
+    1a3c:	0d e1 1c 60 	P5.L = 0x601c;		/* (24604)	P5=0x601c <_tails> */
+			1a3e: R_BFIN_LUIMM16	.bss+0x601c
+    1a40:	b0 bf       	[SP + 0x38] = P0;
+    1a42:	51 5e       	P1 = P1 + (P2 << 0x2);
+    1a44:	02 60       	R2 = 0x0 (X);		/*		R2=0x0(  0) */
+    1a46:	00 68       	P0 = 0x0 (X);		/*		P0=0x0(  0) */
+    1a48:	4b e1 00 00 	P3.H = 0x0;		/* (  0)	P3=0x6034 <_heads> */
+			1a4a: R_BFIN_HUIMM16	.bss+0xb918
+    1a4c:	4f e1 00 00 	FP.H = 0x0;		/* (  0)	FP=0x0 <_sift> */
+			1a4e: R_BFIN_HUIMM16	.bss+0x7798
+    1a50:	35 e7 10 00 	[SP + 0x40] = P5;
+    1a54:	31 e7 14 00 	[SP + 0x50] = P1;
+    1a58:	b2 e6 1c 00 	B[SP + 0x1c] = R2;
+    1a5c:	70 be       	[SP + 0x24] = P0;
+    1a5e:	0b e1 18 b9 	P3.L = 0xb918;		/* (-18152)	P3=0xb918 <_arcs> */
+			1a60: R_BFIN_LUIMM16	.bss+0xb918
+    1a62:	0f e1 98 77 	FP.L = 0x7798;		/* (30616)	FP=0x7798 <_grain_index> */
+			1a64: R_BFIN_LUIMM16	.bss+0x7798
+    1a66:	34 e7 16 00 	[SP + 0x58] = P4;
+    1a6a:	0e 32       	P1 = R6;
+    1a6c:	35 e5 10 00 	P5 = [SP + 0x40];
+    1a70:	32 e5 12 00 	P2 = [SP + 0x48];
+    1a74:	48 e1 00 00 	P0.H = 0x0;		/* (  0)	P0=0x0 <_sift> */
+			1a76: R_BFIN_HUIMM16	.bss+0xb798
+    1a78:	08 e1 98 b7 	P0.L = 0xb798;		/* (-18536)	P0=0xb798 <_lengths> */
+			1a7a: R_BFIN_LUIMM16	.bss+0xb798
+    1a7c:	4c 90       	P4 = [P1++];
+    1a7e:	2f 90       	R7 = [P5++];
+    1a80:	14 90       	R4 = [P2++];
+    1a82:	35 e7 10 00 	[SP + 0x40] = P5;
+    1a86:	64 5b       	P5 = P4 << 0x1;
+    1a88:	32 e7 12 00 	[SP + 0x48] = P2;
+    1a8c:	3c 52       	R0 = R4 - R7;
+    1a8e:	a8 5a       	P2 = P0 + P5;
+    1a90:	13 95       	R3 = W[P2] (Z);
+    1a92:	08 64       	R0 += 0x1;		/* (  1) */
+    1a94:	05 60       	R5 = 0x0 (X);		/*		R5=0x0(  0) */
+    1a96:	9c 50       	R2 = R4 + R3;
+    1a98:	07 c4 05 00 	R0 = MAX (R0, R5);
+    1a9c:	30 e6 19 00 	[SP + 0x64] = R0;
+    1aa0:	3a 52       	R0 = R2 - R7;
+    1aa2:	71 30       	R6 = P1;
+    1aa4:	08 64       	R0 += 0x1;		/* (  1) */
+    1aa6:	b1 af       	P1 = [SP + 0x38];
+    1aa8:	30 e6 1a 00 	[SP + 0x68] = R0;
+    1aac:	04 30       	R0 = R4;
+    1aae:	08 64       	R0 += 0x1;		/* (  1) */
+    1ab0:	bc 08       	CC = R4 < R7;
+    1ab2:	30 e6 1b 00 	[SP + 0x6c] = R0;
+    1ab6:	33 e6 1c 00 	[SP + 0x70] = R3;
+    1aba:	08 60       	R0 = 0x1 (X);		/*		R0=0x1(  1) */
+    1abc:	13 60       	R3 = 0x2 (X);		/*		R3=0x2(  2) */
+    1abe:	09 90       	R1 = [P1++];
+    1ac0:	03 07       	IF CC R0 = R3;
+    1ac2:	30 e6 15 00 	[SP + 0x54] = R0;
+    1ac6:	82 c6 21 80 	R0 = R1 << 0x4;
+    1aca:	08 52       	R0 = R0 - R1;
+    1acc:	60 4f       	R0 <<= 0xc;
+    1ace:	82 c6 7f 82 	R1 = R7 << 0xf;
+    1ad2:	b1 bf       	[SP + 0x38] = P1;
+    1ad4:	32 e6 13 00 	[SP + 0x4c] = R2;
+    1ad8:	ff e3 94 f2 	CALL 0x0 <_sift>;
+			1ada: R_BFIN_PCREL24	___divsi3
+    1adc:	48 e1 00 00 	P0.H = 0x0;		/* (  0)	P0=0xb798 <_lengths> */
+			1ade: R_BFIN_HUIMM16	.bss+0x7616
+    1ae0:	08 e1 16 76 	P0.L = 0x7616;		/* (30230)	P0=0x7616 <_path_begin> */
+			1ae2: R_BFIN_LUIMM16	.bss+0x7616
+    1ae4:	68 5b       	P5 = P0 + P5;
+    1ae6:	29 e1 64 00 	P1 = 0x64 (X);		/*		P1=0x64(100) */
+    1aea:	28 e1 6c 00 	P0 = 0x6c (X);		/*		P0=0x6c(108) */
+    1aee:	82 ce 00 c2 	R1 = ROT R0 BY 0x0 || R2 = W[P5 + 0x2] (Z) || NOP;
+    1af2:	6a a4 00 00 
+    1af6:	28 95       	R0 = W[P5] (Z);
+    1af8:	30 5a       	P0 = P0 + SP;
+    1afa:	71 5a       	P1 = P1 + SP;
+    1afc:	53 e1 04 00 	I3.H = 0x4;		/* (  4)	I3=0x40000(262144) */
+			1afe: R_BFIN_HUIMM16	.bss+0x4a118
+    1b00:	54 e1 00 00 	M0.H = 0x0;		/* (  0)	M0=0x0 <_sift>(  0) */
+			1b02: R_BFIN_HUIMM16	.bss+0x6614
+    1b04:	2a 34       	M1 = R2;
+    1b06:	0e 34       	I1 = R6;
+    1b08:	04 34       	I0 = R4;
+    1b0a:	30 34       	M2 = R0;
+    1b0c:	58 36       	B3 = P0;
+    1b0e:	51 36       	B2 = P1;
+    1b10:	13 e1 18 a1 	I3.L = 0xa118;		/* (-24296)	I3=0x4a118 <_base>(303384) */
+			1b12: R_BFIN_LUIMM16	.bss+0x4a118
+    1b14:	14 e1 14 66 	M0.L = 0x6614;		/* (26132)	M0=0x6614 <_shade>(26132) */
+			1b16: R_BFIN_LUIMM16	.bss+0x6614
+    1b18:	22 e1 00 08 	R2 = 0x800 (X);		/*		R2=0x800(2048) */
+    1b1c:	37 30       	R6 = R7;
+    1b1e:	21 30       	R4 = R1;
+    1b20:	d3 32       	P2 = B3;
+    1b22:	13 90       	R3 = [P2++];
+    1b24:	5a 36       	B3 = P2;
+    1b26:	85 32       	P0 = M1;
+    1b28:	8e 32       	P1 = M2;
+    1b2a:	12 20       	JUMP.S 0x1b4e <_screen_update+0xaf2>;
+    1b2c:	08 5b       	P4 = P0 + P1;
+    1b2e:	4c 30       	R1 = P4;
+    1b30:	82 c6 09 81 	R0 = R1 >> 0x1f;
+    1b34:	08 50       	R0 = R0 + R1;
+    1b36:	82 c6 f8 03 	R1 = R0 >>> 0x1;
+    1b3a:	00 4c       	BITCLR (R0, 0x0);		/* bit  0 */
+    1b3c:	28 32       	P5 = R0;
+    1b3e:	af 5a       	P2 = FP + P5;
+    1b40:	10 95       	R0 = W[P2] (Z);
+    1b42:	10 32       	P2 = R0;
+    1b44:	93 5c       	P2 = P3 + (P2 << 0x1);
+    1b46:	10 95       	R0 = W[P2] (Z);
+    1b48:	03 09       	CC = R3 <= R0;
+    1b4a:	6e 11       	IF !CC JUMP 0x1e26 <_screen_update+0xdca>;
+    1b4c:	01 32       	P0 = R1;
+    1b4e:	48 09       	CC = P0 <= P1;
+    1b50:	ee 17       	IF !CC JUMP 0x1b2c <_screen_update+0xad0> (BP);
+    1b52:	05 0c       	CC = R5 == 0x0;
+    1b54:	6f 19       	IF CC JUMP 0x1e32 <_screen_update+0xdd6>;
+    1b56:	00 00       	NOP;
+    1b58:	33 e4 13 00 	R3 = [SP + 0x4c];
+    1b5c:	c2 32       	P0 = B2;
+    1b5e:	07 90       	R7 = [P0++];
+    1b60:	50 36       	B2 = P0;
+    1b62:	ae 32       	P5 = M2;
+    1b64:	85 32       	P0 = M1;
+    1b66:	12 20       	JUMP.S 0x1b8a <_screen_update+0xb2e>;
+    1b68:	a8 5a       	P2 = P0 + P5;
+    1b6a:	4a 30       	R1 = P2;
+    1b6c:	82 c6 09 81 	R0 = R1 >> 0x1f;
+    1b70:	08 50       	R0 = R0 + R1;
+    1b72:	82 c6 f8 03 	R1 = R0 >>> 0x1;
+    1b76:	00 4c       	BITCLR (R0, 0x0);		/* bit  0 */
+    1b78:	20 32       	P4 = R0;
+    1b7a:	a7 5a       	P2 = FP + P4;
+    1b7c:	10 95       	R0 = W[P2] (Z);
+    1b7e:	10 32       	P2 = R0;
+    1b80:	93 5c       	P2 = P3 + (P2 << 0x1);
+    1b82:	10 95       	R0 = W[P2] (Z);
+    1b84:	07 09       	CC = R7 <= R0;
+    1b86:	53 11       	IF !CC JUMP 0x1e2c <_screen_update+0xdd0>;
+    1b88:	01 32       	P0 = R1;
+    1b8a:	68 09       	CC = P0 <= P5;
+    1b8c:	ee 17       	IF !CC JUMP 0x1b68 <_screen_update+0xb0c> (BP);
+    1b8e:	69 09       	CC = P1 <= P5;
+    1b90:	3f 18       	IF CC JUMP 0x1c0e <_screen_update+0xbb2>;
+    1b92:	8f 5c       	P2 = FP + (P1 << 0x1);
+    1b94:	2f 5d       	P4 = FP + (P5 << 0x1);
+    1b96:	42 32       	P0 = P2;
+    1b98:	20 44       	P0 -= P4;
+    1b9a:	f0 6f       	P0 += -0x2;		/* ( -2) */
+    1b9c:	00 45       	P0 = P0 >> 0x1;
+    1b9e:	7f 60       	R7 = 0xf (X);		/*		R7=0xf( 15) */
+    1ba0:	01 60       	R1 = 0x0 (X);		/*		R1=0x0(  0) */
+    1ba2:	08 6c       	P0 += 0x1;		/* (  1) */
+    1ba4:	0d 36       	B1 = R5;
+    1ba6:	51 34       	I2 = P1;
+    1ba8:	7d 34       	M3 = P5;
+    1baa:	ab 32       	P5 = I3;
+    1bac:	25 94       	R5 = W[P4++] (Z);
+    1bae:	0d 32       	P1 = R5;
+    1bb0:	8b 5c       	P2 = P3 + (P1 << 0x1);
+    1bb2:	10 95       	R0 = W[P2] (Z);
+    1bb4:	03 52       	R0 = R3 - R0;
+    1bb6:	06 52       	R0 = R6 - R0;
+    1bb8:	e0 40       	R0 *= R4;
+    1bba:	10 50       	R0 = R0 + R2;
+    1bbc:	60 4d       	R0 >>>= 0xc;
+    1bbe:	8d 5a       	P2 = P5 + P1;
+    1bc0:	07 cc 07 40 	R0 = MIN (R0, R7) || R5 = B[P2] (Z) || NOP;
+    1bc4:	15 99 00 00 
+    1bc8:	07 c4 01 00 	R0 = MAX (R0, R1);
+    1bcc:	15 32       	P2 = R5;
+    1bce:	40 4f       	R0 <<= 0x8;
+    1bd0:	ac 30       	R5 = M0;
+    1bd2:	05 50       	R0 = R5 + R0;
+    1bd4:	28 32       	P5 = R0;
+    1bd6:	95 5a       	P2 = P5 + P2;
+    1bd8:	50 99       	R0 = B[P2] (X);
+    1bda:	4a e1 03 00 	P2.H = 0x3;		/* (  3)	P2=0x35fd4 */
+			1bdc: R_BFIN_HUIMM16	.bss+0x3d918
+    1bde:	0a e1 18 d9 	P2.L = 0xd918;		/* (-9960)	P2=0x3d918 <_image> */
+			1be0: R_BFIN_LUIMM16	.bss+0x3d918
+    1be2:	4a 5a       	P1 = P2 + P1;
+    1be4:	45 43       	R5 = R0.B (Z);
+    1be6:	05 36       	B0 = R5;
+    1be8:	0d 99       	R5 = B[P1] (Z);
+    1bea:	15 32       	P2 = R5;
+    1bec:	e8 32       	P5 = B0;
+    1bee:	55 0a       	CC = P5 <= P2 (IU);
+    1bf0:	02 1c       	IF CC JUMP 0x1bf4 <_screen_update+0xb98> (BP);
+    1bf2:	08 9b       	B[P1] = R0;
+    1bf4:	f8 6f       	P0 += -0x1;		/* ( -1) */
+    1bf6:	40 0c       	CC = P0 == 0x0;
+    1bf8:	d9 13       	IF !CC JUMP 0x1baa <_screen_update+0xb4e>;
+    1bfa:	70 ae       	P0 = [SP + 0x24];
+    1bfc:	8a 32       	P1 = I2;
+    1bfe:	af 32       	P5 = M3;
+    1c00:	0b 60       	R3 = 0x1 (X);		/*		R3=0x1(  1) */
+    1c02:	41 5a       	P1 = P1 + P0;
+    1c04:	29 44       	P1 -= P5;
+    1c06:	e9 30       	R5 = B1;
+    1c08:	71 be       	[SP + 0x24] = P1;
+    1c0a:	b3 e6 1c 00 	B[SP + 0x1c] = R3;
+    1c0e:	0d 64       	R5 += 0x1;		/* (  1) */
+    1c10:	33 e4 15 00 	R3 = [SP + 0x54];
+    1c14:	1d 08       	CC = R5 == R3;
+    1c16:	85 17       	IF !CC JUMP 0x1b20 <_screen_update+0xac4> (BP);
+    1c18:	b1 30       	R6 = I1;
+    1c1a:	35 e4 14 00 	R5 = [SP + 0x50];
+    1c1e:	35 08       	CC = R5 == R6;
+    1c20:	25 17       	IF !CC JUMP 0x1a6a <_screen_update+0xa0e> (BP);
+    1c22:	b2 e5 1c 00 	R2 = B[SP + 0x1c] (X);
+    1c26:	02 48       	CC = !BITTST (R2, 0x0);		/* bit  0 */
+    1c28:	34 e5 16 00 	P4 = [SP + 0x58];
+    1c2c:	07 18       	IF CC JUMP 0x1c3a <_screen_update+0xbde>;
+    1c2e:	71 ae       	P1 = [SP + 0x24];
+    1c30:	48 e1 00 00 	P0.H = 0x0;		/* (  0)	P0=0x6c */
+			1c32: R_BFIN_HUIMM16	.bss+0x5fe4
+    1c34:	08 e1 e4 5f 	P0.L = 0x5fe4;		/* (24548)	P0=0x5fe4 <_visited_grains> */
+			1c36: R_BFIN_LUIMM16	.bss+0x5fe4
+    1c38:	41 93       	[P0] = P1;
+    1c3a:	f2 ae       	P2 = [SP + 0x2c];
+    1c3c:	42 0d       	CC = P2 <= 0x0;
+    1c3e:	21 18       	IF CC JUMP 0x1c80 <_screen_update+0xc24>;
+    1c40:	f1 ae       	P1 = [SP + 0x2c];
+    1c42:	4d e1 00 00 	P5.H = 0x0;		/* (  0)	P5=0x601c <_tails> */
+			1c44: R_BFIN_HUIMM16	.bss+0xbc
+    1c46:	48 e1 00 00 	P0.H = 0x0;		/* (  0)	P0=0x5fe4 <_visited_grains> */
+			1c48: R_BFIN_HUIMM16	.bss+0x1c2
+    1c4a:	46 e1 03 00 	R6.H = 0x3;		/* (  3)	R6=0x35fec(221164) */
+			1c4c: R_BFIN_HUIMM16	.bss+0x3d918
+    1c4e:	89 5a       	P2 = P1 << 0x1;
+    1c50:	f2 6f       	P2 += -0x2;		/* ( -2) */
+    1c52:	12 45       	P2 = P2 >> 0x1;
+    1c54:	0d e1 bc 00 	P5.L = 0xbc;		/* (188)	P5=0xbc */
+			1c56: R_BFIN_LUIMM16	.bss+0xbc
+    1c58:	08 e1 c2 01 	P0.L = 0x1c2;		/* (450)	P0=0x1c2 */
+			1c5a: R_BFIN_LUIMM16	.bss+0x1c2
+    1c5c:	06 e1 18 d9 	R6.L = 0xd918;		/* (-9960)	R6=0x3d918 <_image>(252184) */
+			1c5e: R_BFIN_LUIMM16	.bss+0x3d918
+    1c60:	22 e1 40 01 	R2 = 0x140 (X);		/*		R2=0x140(320) */
+    1c64:	f9 63       	R1 = -0x1 (X);		/*		R1=0xffffffff( -1) */
+    1c66:	0a 6c       	P2 += 0x1;		/* (  1) */
+    1c68:	b2 e0 0b 20 	LSETUP(0x1c6c <_screen_update+0xc10>, 0x1c7e <_screen_update+0xc22>) LC1 = P2;
+    1c6c:	68 94       	R0 = W[P5++] (X);
+    1c6e:	08 cb 02 20 	R0 = R0.L * R2.L (IS) || R3 = W[P0++] (X) || NOP;
+    1c72:	43 94 00 00 
+    1c76:	06 50       	R0 = R6 + R0;
+    1c78:	0b 32       	P1 = R3;
+    1c7a:	18 32       	P3 = R0;
+    1c7c:	4b 5a       	P1 = P3 + P1;
+    1c7e:	09 9b       	B[P1] = R1;
+    1c80:	75 af       	P5 = [SP + 0x34];
+    1c82:	4b e1 00 00 	P3.H = 0x0;		/* (  0)	P3=0xb918 <_arcs> */
+			1c84: R_BFIN_HUIMM16	.data+0xc
+    1c86:	0b e1 0c 00 	P3.L = 0xc;		/* ( 12)	P3=0xc */
+			1c88: R_BFIN_LUIMM16	.data+0xc
+    1c8a:	5d 93       	[P3] = P5;
+    1c8c:	4a e1 00 00 	P2.H = 0x0;		/* (  0)	P2=0xd918 */
+			1c8e: R_BFIN_HUIMM16	.bss+0x604c
+    1c90:	0a e1 4c 60 	P2.L = 0x604c;		/* (24652)	P2=0x604c <_map_width> */
+			1c92: R_BFIN_LUIMM16	.bss+0x604c
+    1c94:	10 91       	R0 = [P2];
+    1c96:	4c 30       	R1 = P4;
+    1c98:	08 08       	CC = R0 == R1;
+    1c9a:	2a 18       	IF CC JUMP 0x1cee <_screen_update+0xc92>;
+    1c9c:	4b e1 00 00 	P3.H = 0x0;		/* (  0)	P3=0xc */
+			1c9e: R_BFIN_HUIMM16	.bss+0x6192
+    1ca0:	0b e1 92 61 	P3.L = 0x6192;		/* (24978)	P3=0x6192 <_device_x> */
+			1ca2: R_BFIN_LUIMM16	.bss+0x6192
+    1ca4:	2d e1 82 02 	P5 = 0x282 (X);		/*		P5=0x282(642) */
+    1ca8:	54 93       	[P2] = P4;
+    1caa:	6b 5b       	P5 = P3 + P5;
+    1cac:	26 e1 3f 01 	R6 = 0x13f (X);		/*		R6=0x13f(319) */
+    1cb0:	27 e1 40 01 	R7 = 0x140 (X);		/*		R7=0x140(320) */
+    1cb4:	06 30       	R0 = R6;
+    1cb6:	0f 30       	R1 = R7;
+    1cb8:	ff e3 a4 f1 	CALL 0x0 <_sift>;
+			1cba: R_BFIN_PCREL24	___divsi3
+    1cbc:	18 96       	W[P3++] = R0;
+    1cbe:	54 30       	R2 = P4;
+    1cc0:	6b 08       	CC = P3 == P5;
+    1cc2:	96 51       	R6 = R6 + R2;
+    1cc4:	f8 17       	IF !CC JUMP 0x1cb4 <_screen_update+0xc58> (BP);
+    1cc6:	4b e1 00 00 	P3.H = 0x0;		/* (  0)	P3=0x6192 <_device_x> */
+			1cc8: R_BFIN_HUIMM16	.bss+0x6050
+    1cca:	0b e1 50 60 	P3.L = 0x6050;		/* (24656)	P3=0x6050 <_device_y> */
+			1ccc: R_BFIN_LUIMM16	.bss+0x6050
+    1cce:	2d e1 42 01 	P5 = 0x142 (X);		/*		P5=0x142(322) */
+    1cd2:	6b 5b       	P5 = P3 + P5;
+    1cd4:	26 e1 3f 01 	R6 = 0x13f (X);		/*		R6=0x13f(319) */
+    1cd8:	27 e1 40 01 	R7 = 0x140 (X);		/*		R7=0x140(320) */
+    1cdc:	06 30       	R0 = R6;
+    1cde:	0f 30       	R1 = R7;
+    1ce0:	ff e3 90 f1 	CALL 0x0 <_sift>;
+			1ce2: R_BFIN_PCREL24	___divsi3
+    1ce4:	18 96       	W[P3++] = R0;
+    1ce6:	5c 30       	R3 = P4;
+    1ce8:	6b 08       	CC = P3 == P5;
+    1cea:	9e 51       	R6 = R6 + R3;
+    1cec:	f8 17       	IF !CC JUMP 0x1cdc <_screen_update+0xc80> (BP);
+    1cee:	b2 ae       	P2 = [SP + 0x28];
+    1cf0:	49 e1 00 00 	P1.H = 0x0;		/* (  0)	P1=0x64 */
+			1cf2: R_BFIN_HUIMM16	.bss+0x4
+    1cf4:	f0 af       	P0 = [SP + 0x3c];
+    1cf6:	09 e1 04 00 	P1.L = 0x4;		/* (  4)	P1=0x4 */
+			1cf8: R_BFIN_LUIMM16	.bss+0x4
+    1cfa:	11 91       	R1 = [P2];
+    1cfc:	08 91       	R0 = [P1];
+    1cfe:	08 52       	R0 = R0 - R1;
+    1d00:	a1 62       	R1 = -0x2c (X);		/*		R1=0xffffffd4(-44) */
+    1d02:	88 08       	CC = R0 < R1;
+    1d04:	05 91       	R5 = [P0];
+    1d06:	c4 a0       	R4 = [P0 + 0xc];
+    1d08:	ef 1c       	IF CC JUMP 0x1ee6 <_screen_update+0xe8a> (BP);
+    1d0a:	49 e1 00 00 	P1.H = 0x0;		/* (  0)	P1=0x4 */
+			1d0c: R_BFIN_HUIMM16	.bss+0x5fe0
+    1d0e:	4a e1 00 00 	P2.H = 0x0;		/* (  0)	P2=0x604c <_map_width> */
+			1d10: R_BFIN_HUIMM16	.bss+0x5fdc
+    1d12:	01 60       	R1 = 0x0 (X);		/*		R1=0x0(  0) */
+    1d14:	09 e1 e0 5f 	P1.L = 0x5fe0;		/* (24544)	P1=0x5fe0 <_frame_grains> */
+			1d16: R_BFIN_LUIMM16	.bss+0x5fe0
+    1d18:	0a e1 dc 5f 	P2.L = 0x5fdc;		/* (24540)	P2=0x5fdc <_device_writes> */
+			1d1a: R_BFIN_LUIMM16	.bss+0x5fdc
+    1d1c:	09 93       	[P1] = R1;
+    1d1e:	11 93       	[P2] = R1;
+    1d20:	21 e1 cf 02 	R1 = 0x2cf (X);		/*		R1=0x2cf(719) */
+    1d24:	08 09       	CC = R0 <= R1;
+    1d26:	b1 be       	[SP + 0x28] = P1;
+    1d28:	a2 18       	IF CC JUMP 0x1e6c <_screen_update+0xe10>;
+    1d2a:	87 60       	R7 = 0x10 (X);		/*		R7=0x10( 16) */
+    1d2c:	33 a3       	R3 = [SP + 0x30];
+    1d2e:	03 0c       	CC = R3 == 0x0;
+    1d30:	3f 18       	IF CC JUMP 0x1dae <_screen_update+0xd52>;
+    1d32:	b1 ae       	P1 = [SP + 0x28];
+    1d34:	30 a3       	R0 = [SP + 0x30];
+    1d36:	4b e1 00 00 	P3.H = 0x0;		/* (  0)	P3=0x6050 <_device_y> */
+			1d38: R_BFIN_HUIMM16	.bss+0x7798
+    1d3a:	4c e1 03 00 	P4.H = 0x3;		/* (  3)	P4=0x30000 */
+			1d3c: R_BFIN_HUIMM16	.bss+0x3d918
+    1d3e:	0e 91       	R6 = [P1];
+    1d40:	06 50       	R0 = R6 + R0;
+    1d42:	4d e1 00 00 	P5.H = 0x0;		/* (  0)	P5=0x142 */
+			1d44: R_BFIN_HUIMM16	.rodata+0x8
+    1d46:	0b e1 98 77 	P3.L = 0x7798;		/* (30616)	P3=0x7798 <_grain_index> */
+			1d48: R_BFIN_LUIMM16	.bss+0x7798
+    1d4a:	38 32       	FP = R0;
+    1d4c:	0c e1 18 d9 	P4.L = 0xd918;		/* (-9960)	P4=0x3d918 <_image> */
+			1d4e: R_BFIN_LUIMM16	.bss+0x3d918
+    1d50:	0d e1 08 00 	P5.L = 0x8;		/* (  8)	P5=0x8 */
+			1d52: R_BFIN_LUIMM16	.rodata+0x8
+    1d54:	21 e1 cd cc 	R1 = -0x3333 (X);		/*		R1=0xffffcccd(-13107) */
+    1d58:	58 94       	R0 = W[P3++] (X);
+    1d5a:	c2 42       	R2 = R0.L (Z);
+    1d5c:	88 ca 01 20 	R0 = R0.L * R1.L (FU) || P1 = [SP + 0x28] || NOP;
+    1d60:	b1 ae 00 00 
+    1d64:	c0 4e       	R0 >>= 0x18;
+    1d66:	00 32       	P0 = R0;
+    1d68:	0e 64       	R6 += 0x1;		/* (  1) */
+    1d6a:	0e 93       	[P1] = R6;
+    1d6c:	00 5e       	P0 = P0 + (P0 << 0x2);
+    1d6e:	48 30       	R1 = P0;
+    1d70:	31 4f       	R1 <<= 0x6;
+    1d72:	4a 52       	R1 = R2 - R1;
+    1d74:	01 32       	P0 = R1;
+    1d76:	81 60       	R1 = 0x10 (X);		/*		R1=0x10( 16) */
+    1d78:	0f 08       	CC = R7 == R1;
+    1d7a:	0c 18       	IF CC JUMP 0x1d92 <_screen_update+0xd36>;
+    1d7c:	1b 60       	R3 = 0x3 (X);		/*		R3=0x3(  3) */
+    1d7e:	58 54       	R1 = R0 & R3;
+    1d80:	11 32       	P2 = R1;
+    1d82:	48 30       	R1 = P0;
+    1d84:	d9 54       	R3 = R1 & R3;
+    1d86:	0b 32       	P1 = R3;
+    1d88:	95 5e       	P2 = P5 + (P2 << 0x2);
+    1d8a:	8a 5a       	P2 = P2 + P1;
+    1d8c:	13 99       	R3 = B[P2] (Z);
+    1d8e:	1f 09       	CC = R7 <= R3;
+    1d90:	0c 1c       	IF CC JUMP 0x1da8 <_screen_update+0xd4c> (BP);
+    1d92:	4c 30       	R1 = P4;
+    1d94:	91 50       	R2 = R1 + R2;
+    1d96:	0a 32       	P1 = R2;
+    1d98:	0c 30       	R1 = R4;
+    1d9a:	0a 99       	R2 = B[P1] (Z);
+    1d9c:	32 b1       	[SP + 0x10] = R2;
+    1d9e:	f0 b0       	[SP + 0xc] = R0;
+    1da0:	50 30       	R2 = P0;
+    1da2:	05 30       	R0 = R5;
+    1da4:	ff e3 66 f2 	CALL 0x270 <_put_pixel>;
+    1da8:	47 30       	R0 = FP;
+    1daa:	30 08       	CC = R0 == R6;
+    1dac:	d4 17       	IF !CC JUMP 0x1d54 <_screen_update+0xcf8> (BP);
+    1dae:	f0 ae       	P0 = [SP + 0x2c];
+    1db0:	40 0d       	CC = P0 <= 0x0;
+    1db2:	02 14       	IF !CC JUMP 0x1db6 <_screen_update+0xd5a> (BP);
+    1db4:	b4 2a       	JUMP.S 0x131c <_screen_update+0x2c0>;
+    1db6:	f0 ae       	P0 = [SP + 0x2c];
+    1db8:	80 60       	R0 = 0x10 (X);		/*		R0=0x10( 16) */
+    1dba:	4f e1 00 00 	FP.H = 0x0;		/* (  0)	FP=0x7798 <_grain_index> */
+			1dbc: R_BFIN_HUIMM16	.bss+0x1c2
+    1dbe:	07 08       	CC = R7 == R0;
+    1dc0:	0f e1 c2 01 	FP.L = 0x1c2;		/* (450)	FP=0x1c2 */
+			1dc2: R_BFIN_LUIMM16	.bss+0x1c2
+    1dc4:	4c e1 00 00 	P4.H = 0x0;		/* (  0)	P4=0xd918 */
+			1dc6: R_BFIN_HUIMM16	.bss+0xbc
+    1dc8:	00 02       	R0 = CC;
+    1dca:	4d e1 00 00 	P5.H = 0x0;		/* (  0)	P5=0x8 */
+			1dcc: R_BFIN_HUIMM16	.rodata+0x8
+    1dce:	0c e1 bc 00 	P4.L = 0xbc;		/* (188)	P4=0xbc */
+			1dd0: R_BFIN_LUIMM16	.bss+0xbc
+    1dd2:	c7 5c       	P3 = FP + (P0 << 0x1);
+    1dd4:	b0 e6 24 00 	B[SP + 0x24] = R0;
+    1dd8:	26 e1 ff 00 	R6 = 0xff (X);		/*		R6=0xff(255) */
+    1ddc:	0d e1 08 00 	P5.L = 0x8;		/* (  8)	P5=0x8 */
+			1dde: R_BFIN_LUIMM16	.rodata+0x8
+    1de0:	b0 e4 24 00 	R0 = B[SP + 0x24] (Z);
+    1de4:	08 02       	CC = R0;
+    1de6:	7a 94       	R2 = W[FP++] (X);
+    1de8:	63 94       	R3 = W[P4++] (X);
+    1dea:	0d 18       	IF CC JUMP 0x1e04 <_screen_update+0xda8>;
+    1dec:	19 60       	R1 = 0x3 (X);		/*		R1=0x3(  3) */
+    1dee:	0b 54       	R0 = R3 & R1;
+    1df0:	80 42       	R0 = R0.L (X);
+    1df2:	10 32       	P2 = R0;
+    1df4:	0a 54       	R0 = R2 & R1;
+    1df6:	80 42       	R0 = R0.L (X);
+    1df8:	00 32       	P0 = R0;
+    1dfa:	95 5e       	P2 = P5 + (P2 << 0x2);
+    1dfc:	82 5a       	P2 = P2 + P0;
+    1dfe:	10 99       	R0 = B[P2] (Z);
+    1e00:	07 09       	CC = R7 <= R0;
+    1e02:	09 1c       	IF CC JUMP 0x1e14 <_screen_update+0xdb8> (BP);
+    1e04:	9b 42       	R3 = R3.L (X);
+    1e06:	92 42       	R2 = R2.L (X);
+    1e08:	36 b1       	[SP + 0x10] = R6;
+    1e0a:	f3 b0       	[SP + 0xc] = R3;
+    1e0c:	0c 30       	R1 = R4;
+    1e0e:	05 30       	R0 = R5;
+    1e10:	ff e3 30 f2 	CALL 0x270 <_put_pixel>;
+    1e14:	5f 08       	CC = FP == P3;
+    1e16:	e5 17       	IF !CC JUMP 0x1de0 <_screen_update+0xd84> (BP);
+    1e18:	29 e1 90 00 	P1 = 0x90 (X);		/*		P1=0x90(144) */
+    1e1c:	8e 5b       	SP = SP + P1;
+    1e1e:	77 90       	FP = [SP++];
+    1e20:	27 01       	RETS = [SP++];
+    1e22:	a3 05       	(R7:4, P5:3) = [SP++];
+    1e24:	10 00       	RTS;
+    1e26:	09 32       	P1 = R1;
+    1e28:	09 6c       	P1 += 0x1;		/* (  1) */
+    1e2a:	92 2e       	JUMP.S 0x1b4e <_screen_update+0xaf2>;
+    1e2c:	29 32       	P5 = R1;
+    1e2e:	0d 6c       	P5 += 0x1;		/* (  1) */
+    1e30:	ad 2e       	JUMP.S 0x1b8a <_screen_update+0xb2e>;
+    1e32:	98 30       	R3 = I0;
+    1e34:	94 2e       	JUMP.S 0x1b5c <_screen_update+0xb00>;
+    1e36:	00 60       	R0 = 0x0 (X);		/*		R0=0x0(  0) */
+    1e38:	5c 2a       	JUMP.S 0x12f0 <_screen_update+0x294>;
+    1e3a:	70 a3       	R0 = [SP + 0x34];
+    1e3c:	09 61       	R1 = 0x21 (X);		/*		R1=0x21( 33) */
+    1e3e:	ff e3 e1 f0 	CALL 0x0 <_sift>;
+			1e40: R_BFIN_PCREL24	___divsi3
+    1e42:	25 e1 e5 03 	R5 = 0x3e5 (X);		/*		R5=0x3e5(997) */
+    1e46:	c5 40       	R5 *= R0;
+    1e48:	30 30       	R6 = R0;
+    1e4a:	30 2a       	JUMP.S 0x12aa <_screen_update+0x24e>;
+    1e4c:	81 61       	R1 = 0x30 (X);		/*		R1=0x30( 48) */
+    1e4e:	05 30       	R0 = R5;
+    1e50:	ff e3 3e f3 	CALL 0x4cc <_component>;
+    1e54:	00 0c       	CC = R0 == 0x0;
+    1e56:	02 10       	IF !CC JUMP 0x1e5a <_screen_update+0xdfe>;
+    1e58:	62 2a       	JUMP.S 0x131c <_screen_update+0x2c0>;
+    1e5a:	21 e1 10 01 	R1 = 0x110 (X);		/*		R1=0x110(272) */
+    1e5e:	05 30       	R0 = R5;
+    1e60:	ff e3 36 f3 	CALL 0x4cc <_component>;
+    1e64:	00 0c       	CC = R0 == 0x0;
+    1e66:	02 18       	IF CC JUMP 0x1e6a <_screen_update+0xe0e>;
+    1e68:	ea 2a       	JUMP.S 0x143c <_screen_update+0x3e0>;
+    1e6a:	59 2a       	JUMP.S 0x131c <_screen_update+0x2c0>;
+    1e6c:	69 61       	R1 = 0x2d (X);		/*		R1=0x2d( 45) */
+    1e6e:	ff e3 c9 f0 	CALL 0x0 <_sift>;
+			1e70: R_BFIN_PCREL24	___divsi3
+    1e72:	38 30       	R7 = R0;
+    1e74:	03 68       	P3 = 0x0 (X);		/*		P3=0x0(  0) */
+    1e76:	1e 60       	R6 = 0x3 (X);		/*		R6=0x3(  3) */
+    1e78:	9b 5e       	P2 = P3 + (P3 << 0x2);
+    1e7a:	42 30       	R0 = P2;
+    1e7c:	30 4f       	R0 <<= 0x6;
+    1e7e:	00 32       	P0 = R0;
+    1e80:	4d e1 03 00 	P5.H = 0x3;		/* (  3)	P5=0x30008 */
+			1e82: R_BFIN_HUIMM16	.bss+0x31118
+    1e84:	43 30       	R0 = P3;
+    1e86:	0d e1 18 11 	P5.L = 0x1118;		/* (4376)	P5=0x31118 <_old> */
+			1e88: R_BFIN_LUIMM16	.bss+0x31118
+    1e8a:	30 54       	R0 = R0 & R6;
+    1e8c:	05 5b       	P4 = P5 + P0;
+    1e8e:	28 32       	P5 = R0;
+    1e90:	48 e1 00 00 	P0.H = 0x0;		/* (  0)	P0=0x1c2 */
+			1e92: R_BFIN_HUIMM16	.rodata+0x8
+    1e94:	08 e1 08 00 	P0.L = 0x8;		/* (  8)	P0=0x8 */
+			1e96: R_BFIN_LUIMM16	.rodata+0x8
+    1e98:	07 68       	FP = 0x0 (X);		/*		FP=0x0(  0) */
+    1e9a:	68 5f       	P5 = P0 + (P5 << 0x2);
+    1e9c:	08 20       	JUMP.S 0x1eac <_screen_update+0xe50>;
+    1e9e:	0f 6c       	FP += 0x1;		/* (  1) */
+    1ea0:	28 e1 40 01 	P0 = 0x140 (X);		/*		P0=0x140(320) */
+    1ea4:	47 08       	CC = FP == P0;
+    1ea6:	1a 18       	IF CC JUMP 0x1eda <_screen_update+0xe7e>;
+    1ea8:	00 00       	NOP;
+    1eaa:	00 00       	NOP;
+    1eac:	00 00       	NOP;
+    1eae:	21 98       	R1 = B[P4++] (Z);
+    1eb0:	01 0c       	CC = R1 == 0x0;
+    1eb2:	f6 1f       	IF CC JUMP 0x1e9e <_screen_update+0xe42> (BP);
+    1eb4:	57 30       	R2 = FP;
+    1eb6:	b2 54       	R2 = R2 & R6;
+    1eb8:	12 32       	P2 = R2;
+    1eba:	95 5a       	P2 = P5 + P2;
+    1ebc:	10 99       	R0 = B[P2] (Z);
+    1ebe:	07 09       	CC = R7 <= R0;
+    1ec0:	ef 17       	IF !CC JUMP 0x1e9e <_screen_update+0xe42> (BP);
+    1ec2:	31 b1       	[SP + 0x10] = R1;
+    1ec4:	57 30       	R2 = FP;
+    1ec6:	f3 bc       	[SP + 0xc] = P3;
+    1ec8:	0c 30       	R1 = R4;
+    1eca:	05 30       	R0 = R5;
+    1ecc:	ff e3 d2 f1 	CALL 0x270 <_put_pixel>;
+    1ed0:	0f 6c       	FP += 0x1;		/* (  1) */
+    1ed2:	28 e1 40 01 	P0 = 0x140 (X);		/*		P0=0x140(320) */
+    1ed6:	47 08       	CC = FP == P0;
+    1ed8:	ea 17       	IF !CC JUMP 0x1eac <_screen_update+0xe50> (BP);
+    1eda:	0b 6c       	P3 += 0x1;		/* (  1) */
+    1edc:	29 e1 a0 00 	P1 = 0xa0 (X);		/*		P1=0xa0(160) */
+    1ee0:	4b 08       	CC = P3 == P1;
+    1ee2:	cb 17       	IF !CC JUMP 0x1e78 <_screen_update+0xe1c> (BP);
+    1ee4:	24 2f       	JUMP.S 0x1d2c <_screen_update+0xcd0>;
+    1ee6:	48 e1 00 00 	P0.H = 0x0;		/* (  0)	P0=0x140 */
+			1ee8: R_BFIN_HUIMM16	.bss+0x5fe0
+    1eea:	4a e1 00 00 	P2.H = 0x0;		/* (  0)	P2=0x5fdc <_device_writes> */
+			1eec: R_BFIN_HUIMM16	.bss+0x5fdc
+    1eee:	08 e1 e0 5f 	P0.L = 0x5fe0;		/* (24544)	P0=0x5fe0 <_frame_grains> */
+			1ef0: R_BFIN_LUIMM16	.bss+0x5fe0
+    1ef2:	00 cc 00 c0 	R0 = R0 -|- R0 || [SP + 0x28] = P0 || NOP;
+    1ef6:	b0 be 00 00 
+    1efa:	0a e1 dc 5f 	P2.L = 0x5fdc;		/* (24540)	P2=0x5fdc <_device_writes> */
+			1efc: R_BFIN_LUIMM16	.bss+0x5fdc
+    1efe:	00 93       	[P0] = R0;
+    1f00:	10 93       	[P2] = R0;
+    1f02:	07 60       	R7 = 0x0 (X);		/*		R7=0x0(  0) */
+    1f04:	b8 2f       	JUMP.S 0x1e74 <_screen_update+0xe18>;
+    1f06:	07 c4 38 80 	R0 = ABS R7;
+    1f0a:	d8 40       	R0 *= R3;
+    1f0c:	87 0c       	CC = R7 < 0x0;
+    1f0e:	82 c6 88 83 	R1 = R0 >> 0xf;
+    1f12:	09 14       	IF !CC JUMP 0x1f24 <_screen_update+0xec8> (BP);
+    1f14:	23 e1 ff 7f 	R3 = 0x7fff (X);		/*		R3=0x7fff(32767) */
+    1f18:	18 54       	R0 = R0 & R3;
+    1f1a:	00 0c       	CC = R0 == 0x0;
+    1f1c:	00 02       	R0 = CC;
+    1f1e:	89 43       	R1 = -R1;
+    1f20:	00 4b       	BITTGL (R0, 0x0);		/* bit  0 */
+    1f22:	41 52       	R1 = R1 - R0;
+    1f24:	fe 40       	R6 *= R7;
+    1f26:	11 32       	P2 = R1;
+    1f28:	0e 32       	P1 = R6;
+    1f2a:	4a 5c       	P1 = P2 + (P1 << 0x1);
+    1f2c:	5c 2c       	JUMP.S 0x17e4 <_screen_update+0x788>;
+    1f2e:	20 e1 ff 7f 	R0 = 0x7fff (X);		/*		R0=0x7fff(32767) */
+    1f32:	41 54       	R1 = R1 & R0;
+    1f34:	01 0c       	CC = R1 == 0x0;
+    1f36:	00 02       	R0 = CC;
+    1f38:	9b 43       	R3 = -R3;
+    1f3a:	00 4b       	BITTGL (R0, 0x0);		/* bit  0 */
+    1f3c:	c3 52       	R3 = R3 - R0;
+    1f3e:	12 60       	R2 = 0x2 (X);		/*		R2=0x2(  2) */
+    1f40:	18 2d       	JUMP.S 0x1970 <_screen_update+0x914>;
+    1f42:	25 e1 77 01 	R5 = 0x177 (X);		/*		R5=0x177(375) */
+    1f46:	28 0a       	CC = R0 <= R5 (IU);
+    1f48:	02 1c       	IF CC JUMP 0x1f4c <_screen_update+0xef0> (BP);
+    1f4a:	55 2b       	JUMP.S 0x15f4 <_screen_update+0x598>;
+    1f4c:	21 e1 40 01 	R1 = 0x140 (X);		/*		R1=0x140(320) */
+    1f50:	08 08       	CC = R0 == R1;
+    1f52:	02 18       	IF CC JUMP 0x1f56 <_screen_update+0xefa>;
+    1f54:	e4 29       	JUMP.S 0x131c <_screen_update+0x2c0>;
+    1f56:	3c 2b       	JUMP.S 0x15ce <_screen_update+0x572>;

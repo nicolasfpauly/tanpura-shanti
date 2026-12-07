@@ -1,0 +1,26 @@
+{
+  "version": "0.5.0-rc2",
+  "knlSha256": "0bf2f66ae9ed2d944446c10fdb46865f52af5f8c074935c8943eaacbbd6e6f4b",
+  "nativeText": "R246 stock Text objects, lowercase letter strings, no substituted fonts",
+  "nativeValue": 99,
+  "nativeVectorUI": true,
+  "nativeProceduralCurves": true,
+  "checks": [
+    "new design booted",
+    "six notes pressed",
+    "red smoke plume and Om diffusion",
+    "sequencer round trip",
+    "returned to synth",
+    "clean exit"
+  ],
+  "fontAndLayoutScreenshots": [
+    "native-final-idle.png",
+    "native-final-chord.png",
+    "native-final-returned.png"
+  ],
+  "hostJitFlags": [
+    "--tier-threshold 2147483647",
+    "--no-tier-background"
+  ],
+  "physicalDisplayVerified": false
+}

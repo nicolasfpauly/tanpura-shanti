@@ -1,0 +1,25 @@
+{
+  "rc3": {
+    "host_us_per_frame": 103.88,
+    "mean_native_writes": 79289.4,
+    "max_native_writes": 84780,
+    "history_cells": 12800,
+    "mean_native_store_operations": 79289.4
+  },
+  "rc5": {
+    "host_us_per_frame": 24.27,
+    "mean_native_writes": 16297.6,
+    "max_native_writes": 18094,
+    "history_cells": 3200,
+    "mean_native_store_operations": 16297.6
+  },
+  "rc6": {
+    "host_us_per_frame": 86.28,
+    "mean_native_writes": 42023.6,
+    "max_native_writes": 44270,
+    "history_cells": 12800,
+    "mean_native_store_operations": 27958.5
+  },
+  "mean_write_reduction_percent": 47.0,
+  "hardware_fps_measured": false
+}

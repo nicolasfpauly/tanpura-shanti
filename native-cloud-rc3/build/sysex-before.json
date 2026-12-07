@@ -1,0 +1,23 @@
+{
+  "caps": 255,
+  "inventory": {
+    "header": "kennel-inventory 1\tcore 01e00000 000a28f0 9545985d\tpresets 00380 cap 01024\tmemory arena 00595594 005a8000 decl 00000000 00100000 cold 0008c780 00280000",
+    "tanpura": [
+      "synth\ttanpura\tknl\tplugins/tanpura.knl\t0.2.0-rc2\tNFP\t62732\t9ff97734\tloaded\t\t"
+    ]
+  },
+  "presets": [
+    "tanpura\tabysse\tp",
+    "tanpura\tadsr court\tp",
+    "tanpura\tadsr long\tp",
+    "tanpura\taere\tp",
+    "tanpura\tfurie\tp",
+    "tanpura\tnaturel\tp",
+    "tanpura\tornements\tp",
+    "tanpura\trotation\tp",
+    "tanpura\tnet\tp",
+    "tanpura\tnuage\tp",
+    "tanpura\ttanpura\tp"
+  ],
+  "coreCRC": "9545985d"
+}

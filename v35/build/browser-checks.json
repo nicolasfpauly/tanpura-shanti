@@ -1,0 +1,13 @@
+{
+  "animation": [
+    "Ondes croisées",
+    "Moiré psyché",
+    "Souffle cosmique"
+  ],
+  "rms": 0.0422700334807404,
+  "fixedInterior": true,
+  "redExtreme": true,
+  "fourKnobs": true,
+  "mobileFits": true,
+  "errors": []
+}

@@ -1,0 +1,34 @@
+{
+  "type_name": "tanpura",
+  "format_version": 1,
+  "api_version": 1,
+  "flags": 64,
+  "file_size": 104488,
+  "crc32": 3163540975,
+  "text_size": 21196,
+  "image_size": 97204,
+  "load_size": 855628,
+  "bss_size": 758424,
+  "defaults": [
+    16384,
+    16384,
+    16384,
+    16384
+  ],
+  "imports": [
+    "_op1_engine_knob_steps",
+    "_op1_screen_hash",
+    "_op1_gfx_heavy"
+  ],
+  "sha256": "07d794c365a88be0e62d42a08db2eb3525885626e156d59bd1c5dc98c82102eb",
+  "relocation_checks": [
+    {
+      "base": "0x404000",
+      "C_matches_Python": true
+    },
+    {
+      "base": "0x1e80000",
+      "C_matches_Python": true
+    }
+  ]
+}

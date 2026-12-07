@@ -1,0 +1,16 @@
+{
+  "errors": [],
+  "airy": {
+    "grid": [
+      "9",
+      "5"
+    ],
+    "points": 19,
+    "segments": 76,
+    "arrangement": "Rubans",
+    "symmetric": "true"
+  },
+  "overflow": false,
+  "max": "12x6",
+  "rectilinear": "true"
+}

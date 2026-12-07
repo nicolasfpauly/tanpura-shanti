@@ -1,0 +1,13 @@
+{
+  "animations": 20,
+  "distinctAndMoving": true,
+  "transitions": 5,
+  "dotsFixed": true,
+  "fullyDrawn": true,
+  "maxGrains": 48,
+  "thickness": true,
+  "idleStable": true,
+  "audio": true,
+  "mobileFits": true,
+  "errors": []
+}

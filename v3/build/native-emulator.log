@@ -1,0 +1,7 @@
+[2026-12-04 12:17:38.293] [info] Headless mode: commands from input.txt
+[2026-12-04 12:17:38.402] [info] NAND flash image opened read-only (snapshot mode; guest writes will be discarded)
+[2026-12-04 12:17:38.528] [warning] MT29F4G08: Unknown command 0x50
+[2026-12-04 12:18:23.410] [info] Headless input queued: tap synth
+[2026-12-04 12:18:25.538] [info] Headless screenshot written: /Users/nicolasfranckpauly/.codex/visualizations/2026/12/04/01a24086-2756-7313-ace8-6aa0c67b0ea2/Tanpura/v3/build/native-kolam-full.ppm (400x200)
+[2026-12-04 12:18:25.557] [info] Stopping CPU thread...
+[2026-12-04 12:18:25.558] [info] CPU thread exiting

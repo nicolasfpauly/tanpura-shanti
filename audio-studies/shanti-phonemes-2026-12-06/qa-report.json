@@ -1,0 +1,1810 @@
+{
+  "purpose": "Independent offline PCM16 integrity and polyphonic pitch-energy QA; not hardware performance or subjective listening certification.",
+  "analysed": 8,
+  "failed": 0,
+  "all_integrity_checks_passed": true,
+  "results": [
+    {
+      "file": "a-lumiere.raw.wav",
+      "skipped": "unsupported WAV (probably float intermediate): unknown format: 3"
+    },
+    {
+      "file": "a-lumiere.wav",
+      "duration_seconds": 29.0,
+      "sample_rate": 44100,
+      "channels": 2,
+      "sample_width_bits": 16,
+      "sample_values_finite": true,
+      "peak_dbfs": -7.042,
+      "hard_clipped_samples": 0,
+      "rms_dbfs_per_channel": [
+        -22.352,
+        -22.056
+      ],
+      "dc_per_channel": [
+        -4.1e-07,
+        3e-08
+      ],
+      "start_50ms_rms_dbfs": -99.535,
+      "end_50ms_rms_dbfs": -99.454,
+      "first_frame": [
+        0,
+        0
+      ],
+      "last_frame": [
+        0,
+        0
+      ],
+      "errors": [],
+      "warnings": [],
+      "polyphony_spectral_probes": {
+        "interpretation": "Pitch energy only: C3 unique partials 1,2,4,5 and G3 partials 1,3,5; broad formants and detuning can reduce measured levels.",
+        "C3": [
+          {
+            "center_seconds": 7.5,
+            "window_seconds": 0.85,
+            "root_hz": 130.81278265,
+            "harmonic_energy_dbfs": -25.1,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 130.8128,
+                "level_dbfs": -30.24,
+                "over_neighboring_band_db": 48.71
+              },
+              {
+                "harmonic": 2,
+                "frequency_hz": 261.6256,
+                "level_dbfs": -38.12,
+                "over_neighboring_band_db": 70.05
+              },
+              {
+                "harmonic": 4,
+                "frequency_hz": 523.2511,
+                "level_dbfs": -33.06,
+                "over_neighboring_band_db": 82.69
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 654.0639,
+                "level_dbfs": -28.25,
+                "over_neighboring_band_db": 93.3
+              }
+            ],
+            "pitch_energy_detected": true
+          },
+          {
+            "center_seconds": 11.0,
+            "window_seconds": 0.85,
+            "root_hz": 130.81278265,
+            "harmonic_energy_dbfs": -25.8,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 130.8128,
+                "level_dbfs": -31.84,
+                "over_neighboring_band_db": 48.68
+              },
+              {
+                "harmonic": 2,
+                "frequency_hz": 261.6256,
+                "level_dbfs": -39.79,
+                "over_neighboring_band_db": 67.84
+              },
+              {
+                "harmonic": 4,
+                "frequency_hz": 523.2511,
+                "level_dbfs": -32.69,
+                "over_neighboring_band_db": 85.47
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 654.0639,
+                "level_dbfs": -28.76,
+                "over_neighboring_band_db": 76.09
+              }
+            ],
+            "pitch_energy_detected": true
+          },
+          {
+            "center_seconds": 15.5,
+            "window_seconds": 0.85,
+            "root_hz": 130.81278265,
+            "harmonic_energy_dbfs": -25.43,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 130.8128,
+                "level_dbfs": -34.0,
+                "over_neighboring_band_db": 48.33
+              },
+              {
+                "harmonic": 2,
+                "frequency_hz": 261.6256,
+                "level_dbfs": -46.17,
+                "over_neighboring_band_db": 67.14
+              },
+              {
+                "harmonic": 4,
+                "frequency_hz": 523.2511,
+                "level_dbfs": -31.18,
+                "over_neighboring_band_db": 87.28
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 654.0639,
+                "level_dbfs": -27.75,
+                "over_neighboring_band_db": 78.67
+              }
+            ],
+            "pitch_energy_detected": true
+          }
+        ],
+        "G3": [
+          {
+            "center_seconds": 7.5,
+            "window_seconds": 0.85,
+            "root_hz": 195.99771799,
+            "harmonic_energy_dbfs": -24.13,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 195.9977,
+                "level_dbfs": -32.65,
+                "over_neighboring_band_db": 60.78
+              },
+              {
+                "harmonic": 3,
+                "frequency_hz": 587.9932,
+                "level_dbfs": -24.83,
+                "over_neighboring_band_db": 90.9
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 979.9886,
+                "level_dbfs": -44.74,
+                "over_neighboring_band_db": 65.69
+              }
+            ],
+            "pitch_energy_detected": true
+          },
+          {
+            "center_seconds": 11.0,
+            "window_seconds": 0.85,
+            "root_hz": 195.99771799,
+            "harmonic_energy_dbfs": -26.47,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 195.9977,
+                "level_dbfs": -41.76,
+                "over_neighboring_band_db": 58.59
+              },
+              {
+                "harmonic": 3,
+                "frequency_hz": 587.9932,
+                "level_dbfs": -26.67,
+                "over_neighboring_band_db": 88.01
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 979.9886,
+                "level_dbfs": -44.67,
+                "over_neighboring_band_db": 59.43
+              }
+            ],
+            "pitch_energy_detected": true
+          },
+          {
+            "center_seconds": 15.5,
+            "window_seconds": 0.85,
+            "root_hz": 195.99771799,
+            "harmonic_energy_dbfs": -21.66,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 195.9977,
+                "level_dbfs": -31.55,
+                "over_neighboring_band_db": 60.42
+              },
+              {
+                "harmonic": 3,
+                "frequency_hz": 587.9932,
+                "level_dbfs": -22.16,
+                "over_neighboring_band_db": 93.85
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 979.9886,
+                "level_dbfs": -43.45,
+                "over_neighboring_band_db": 76.0
+              }
+            ],
+            "pitch_energy_detected": true
+          }
+        ]
+      }
+    },
+    {
+      "file": "au-suspension.raw.wav",
+      "skipped": "unsupported WAV (probably float intermediate): unknown format: 3"
+    },
+    {
+      "file": "au-suspension.wav",
+      "duration_seconds": 29.0,
+      "sample_rate": 44100,
+      "channels": 2,
+      "sample_width_bits": 16,
+      "sample_values_finite": true,
+      "peak_dbfs": -7.371,
+      "hard_clipped_samples": 0,
+      "rms_dbfs_per_channel": [
+        -21.598,
+        -21.973
+      ],
+      "dc_per_channel": [
+        -1.4e-07,
+        1.6e-07
+      ],
+      "start_50ms_rms_dbfs": -99.535,
+      "end_50ms_rms_dbfs": -99.454,
+      "first_frame": [
+        0,
+        0
+      ],
+      "last_frame": [
+        0,
+        0
+      ],
+      "errors": [],
+      "warnings": [],
+      "polyphony_spectral_probes": {
+        "interpretation": "Pitch energy only: C3 unique partials 1,2,4,5 and G3 partials 1,3,5; broad formants and detuning can reduce measured levels.",
+        "C3": [
+          {
+            "center_seconds": 7.5,
+            "window_seconds": 0.85,
+            "root_hz": 130.81278265,
+            "harmonic_energy_dbfs": -29.67,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 130.8128,
+                "level_dbfs": -32.62,
+                "over_neighboring_band_db": 48.64
+              },
+              {
+                "harmonic": 2,
+                "frequency_hz": 261.6256,
+                "level_dbfs": -33.48,
+                "over_neighboring_band_db": 70.26
+              },
+              {
+                "harmonic": 4,
+                "frequency_hz": 523.2511,
+                "level_dbfs": -45.26,
+                "over_neighboring_band_db": 81.94
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 654.0639,
+                "level_dbfs": -42.72,
+                "over_neighboring_band_db": 75.14
+              }
+            ],
+            "pitch_energy_detected": true
+          },
+          {
+            "center_seconds": 11.0,
+            "window_seconds": 0.85,
+            "root_hz": 130.81278265,
+            "harmonic_energy_dbfs": -31.52,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 130.8128,
+                "level_dbfs": -34.3,
+                "over_neighboring_band_db": 48.32
+              },
+              {
+                "harmonic": 2,
+                "frequency_hz": 261.6256,
+                "level_dbfs": -35.69,
+                "over_neighboring_band_db": 66.78
+              },
+              {
+                "harmonic": 4,
+                "frequency_hz": 523.2511,
+                "level_dbfs": -45.1,
+                "over_neighboring_band_db": 79.24
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 654.0639,
+                "level_dbfs": -44.85,
+                "over_neighboring_band_db": 70.07
+              }
+            ],
+            "pitch_energy_detected": true
+          },
+          {
+            "center_seconds": 15.5,
+            "window_seconds": 0.85,
+            "root_hz": 130.81278265,
+            "harmonic_energy_dbfs": -31.26,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 130.8128,
+                "level_dbfs": -33.98,
+                "over_neighboring_band_db": 48.61
+              },
+              {
+                "harmonic": 2,
+                "frequency_hz": 261.6256,
+                "level_dbfs": -36.03,
+                "over_neighboring_band_db": 70.2
+              },
+              {
+                "harmonic": 4,
+                "frequency_hz": 523.2511,
+                "level_dbfs": -44.17,
+                "over_neighboring_band_db": 83.25
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 654.0639,
+                "level_dbfs": -42.22,
+                "over_neighboring_band_db": 79.22
+              }
+            ],
+            "pitch_energy_detected": true
+          }
+        ],
+        "G3": [
+          {
+            "center_seconds": 7.5,
+            "window_seconds": 0.85,
+            "root_hz": 195.99771799,
+            "harmonic_energy_dbfs": -31.15,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 195.9977,
+                "level_dbfs": -31.54,
+                "over_neighboring_band_db": 60.91
+              },
+              {
+                "harmonic": 3,
+                "frequency_hz": 587.9932,
+                "level_dbfs": -42.1,
+                "over_neighboring_band_db": 94.35
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 979.9886,
+                "level_dbfs": -52.91,
+                "over_neighboring_band_db": 64.3
+              }
+            ],
+            "pitch_energy_detected": true
+          },
+          {
+            "center_seconds": 11.0,
+            "window_seconds": 0.85,
+            "root_hz": 195.99771799,
+            "harmonic_energy_dbfs": -33.31,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 195.9977,
+                "level_dbfs": -33.47,
+                "over_neighboring_band_db": 60.46
+              },
+              {
+                "harmonic": 3,
+                "frequency_hz": 587.9932,
+                "level_dbfs": -50.67,
+                "over_neighboring_band_db": 83.73
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 979.9886,
+                "level_dbfs": -50.87,
+                "over_neighboring_band_db": 60.02
+              }
+            ],
+            "pitch_energy_detected": true
+          },
+          {
+            "center_seconds": 15.5,
+            "window_seconds": 0.85,
+            "root_hz": 195.99771799,
+            "harmonic_energy_dbfs": -29.94,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 195.9977,
+                "level_dbfs": -30.37,
+                "over_neighboring_band_db": 60.3
+              },
+              {
+                "harmonic": 3,
+                "frequency_hz": 587.9932,
+                "level_dbfs": -40.56,
+                "over_neighboring_band_db": 94.46
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 979.9886,
+                "level_dbfs": -51.09,
+                "over_neighboring_band_db": 71.75
+              }
+            ],
+            "pitch_energy_detected": true
+          }
+        ]
+      }
+    },
+    {
+      "file": "aum-lent.raw.wav",
+      "skipped": "unsupported WAV (probably float intermediate): unknown format: 3"
+    },
+    {
+      "file": "aum-lent.wav",
+      "duration_seconds": 30.0,
+      "sample_rate": 44100,
+      "channels": 2,
+      "sample_width_bits": 16,
+      "sample_values_finite": true,
+      "peak_dbfs": -6.774,
+      "hard_clipped_samples": 0,
+      "rms_dbfs_per_channel": [
+        -21.221,
+        -22.828
+      ],
+      "dc_per_channel": [
+        5.2e-07,
+        -4.7e-07
+      ],
+      "start_50ms_rms_dbfs": -99.535,
+      "end_50ms_rms_dbfs": -99.252,
+      "first_frame": [
+        0,
+        0
+      ],
+      "last_frame": [
+        -1,
+        1
+      ],
+      "errors": [],
+      "warnings": [],
+      "polyphony_spectral_probes": {
+        "interpretation": "Pitch energy only: C3 unique partials 1,2,4,5 and G3 partials 1,3,5; broad formants and detuning can reduce measured levels.",
+        "C3": [
+          {
+            "center_seconds": 7.5,
+            "window_seconds": 0.85,
+            "root_hz": 130.81278265,
+            "harmonic_energy_dbfs": -20.87,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 130.8128,
+                "level_dbfs": -26.56,
+                "over_neighboring_band_db": 48.83
+              },
+              {
+                "harmonic": 2,
+                "frequency_hz": 261.6256,
+                "level_dbfs": -22.85,
+                "over_neighboring_band_db": 73.57
+              },
+              {
+                "harmonic": 4,
+                "frequency_hz": 523.2511,
+                "level_dbfs": -31.34,
+                "over_neighboring_band_db": 83.54
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 654.0639,
+                "level_dbfs": -42.9,
+                "over_neighboring_band_db": 87.81
+              }
+            ],
+            "pitch_energy_detected": true
+          },
+          {
+            "center_seconds": 11.0,
+            "window_seconds": 0.85,
+            "root_hz": 130.81278265,
+            "harmonic_energy_dbfs": -15.04,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 130.8128,
+                "level_dbfs": -21.2,
+                "over_neighboring_band_db": 48.84
+              },
+              {
+                "harmonic": 2,
+                "frequency_hz": 261.6256,
+                "level_dbfs": -16.4,
+                "over_neighboring_band_db": 72.1
+              },
+              {
+                "harmonic": 4,
+                "frequency_hz": 523.2511,
+                "level_dbfs": -38.84,
+                "over_neighboring_band_db": 81.96
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 654.0639,
+                "level_dbfs": -31.62,
+                "over_neighboring_band_db": 91.22
+              }
+            ],
+            "pitch_energy_detected": true
+          },
+          {
+            "center_seconds": 15.5,
+            "window_seconds": 0.85,
+            "root_hz": 130.81278265,
+            "harmonic_energy_dbfs": -22.67,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 130.8128,
+                "level_dbfs": -23.2,
+                "over_neighboring_band_db": 48.63
+              },
+              {
+                "harmonic": 2,
+                "frequency_hz": 261.6256,
+                "level_dbfs": -32.2,
+                "over_neighboring_band_db": 69.1
+              },
+              {
+                "harmonic": 4,
+                "frequency_hz": 523.2511,
+                "level_dbfs": -46.5,
+                "over_neighboring_band_db": 83.59
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 654.0639,
+                "level_dbfs": -71.89,
+                "over_neighboring_band_db": 70.07
+              }
+            ],
+            "pitch_energy_detected": true
+          }
+        ],
+        "G3": [
+          {
+            "center_seconds": 7.5,
+            "window_seconds": 0.85,
+            "root_hz": 195.99771799,
+            "harmonic_energy_dbfs": -126.7,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 195.9977,
+                "level_dbfs": -127.96,
+                "over_neighboring_band_db": 6.69
+              },
+              {
+                "harmonic": 3,
+                "frequency_hz": 587.9932,
+                "level_dbfs": -134.7,
+                "over_neighboring_band_db": -0.12
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 979.9886,
+                "level_dbfs": -137.01,
+                "over_neighboring_band_db": -9.91
+              }
+            ],
+            "pitch_energy_detected": false
+          },
+          {
+            "center_seconds": 11.0,
+            "window_seconds": 0.85,
+            "root_hz": 195.99771799,
+            "harmonic_energy_dbfs": -129.21,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 195.9977,
+                "level_dbfs": -134.12,
+                "over_neighboring_band_db": -5.44
+              },
+              {
+                "harmonic": 3,
+                "frequency_hz": 587.9932,
+                "level_dbfs": -134.71,
+                "over_neighboring_band_db": -2.72
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 979.9886,
+                "level_dbfs": -133.24,
+                "over_neighboring_band_db": -1.9
+              }
+            ],
+            "pitch_energy_detected": false
+          },
+          {
+            "center_seconds": 15.5,
+            "window_seconds": 0.85,
+            "root_hz": 195.99771799,
+            "harmonic_energy_dbfs": -130.76,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 195.9977,
+                "level_dbfs": -135.42,
+                "over_neighboring_band_db": 2.89
+              },
+              {
+                "harmonic": 3,
+                "frequency_hz": 587.9932,
+                "level_dbfs": -137.59,
+                "over_neighboring_band_db": -0.08
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 979.9886,
+                "level_dbfs": -134.22,
+                "over_neighboring_band_db": 5.94
+              }
+            ],
+            "pitch_energy_detected": false
+          }
+        ]
+      }
+    },
+    {
+      "file": "cordes-de-velours.raw.wav",
+      "skipped": "unsupported WAV (probably float intermediate): unknown format: 3"
+    },
+    {
+      "file": "cordes-de-velours.wav",
+      "duration_seconds": 29.0,
+      "sample_rate": 44100,
+      "channels": 2,
+      "sample_width_bits": 16,
+      "sample_values_finite": true,
+      "peak_dbfs": -6.96,
+      "hard_clipped_samples": 0,
+      "rms_dbfs_per_channel": [
+        -21.35,
+        -22.009
+      ],
+      "dc_per_channel": [
+        1e-07,
+        1.8e-07
+      ],
+      "start_50ms_rms_dbfs": -99.535,
+      "end_50ms_rms_dbfs": -99.454,
+      "first_frame": [
+        0,
+        0
+      ],
+      "last_frame": [
+        0,
+        0
+      ],
+      "errors": [],
+      "warnings": [],
+      "polyphony_spectral_probes": {
+        "interpretation": "Pitch energy only: C3 unique partials 1,2,4,5 and G3 partials 1,3,5; broad formants and detuning can reduce measured levels.",
+        "C3": [
+          {
+            "center_seconds": 7.5,
+            "window_seconds": 0.85,
+            "root_hz": 130.81278265,
+            "harmonic_energy_dbfs": -23.64,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 130.8128,
+                "level_dbfs": -29.83,
+                "over_neighboring_band_db": 48.62
+              },
+              {
+                "harmonic": 2,
+                "frequency_hz": 261.6256,
+                "level_dbfs": -24.97,
+                "over_neighboring_band_db": 70.84
+              },
+              {
+                "harmonic": 4,
+                "frequency_hz": 523.2511,
+                "level_dbfs": -40.25,
+                "over_neighboring_band_db": 82.19
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 654.0639,
+                "level_dbfs": -49.77,
+                "over_neighboring_band_db": 75.78
+              }
+            ],
+            "pitch_energy_detected": true
+          },
+          {
+            "center_seconds": 11.0,
+            "window_seconds": 0.85,
+            "root_hz": 130.81278265,
+            "harmonic_energy_dbfs": -23.44,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 130.8128,
+                "level_dbfs": -32.39,
+                "over_neighboring_band_db": 48.22
+              },
+              {
+                "harmonic": 2,
+                "frequency_hz": 261.6256,
+                "level_dbfs": -24.66,
+                "over_neighboring_band_db": 75.5
+              },
+              {
+                "harmonic": 4,
+                "frequency_hz": 523.2511,
+                "level_dbfs": -32.81,
+                "over_neighboring_band_db": 83.9
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 654.0639,
+                "level_dbfs": -52.82,
+                "over_neighboring_band_db": 70.39
+              }
+            ],
+            "pitch_energy_detected": true
+          },
+          {
+            "center_seconds": 15.5,
+            "window_seconds": 0.85,
+            "root_hz": 130.81278265,
+            "harmonic_energy_dbfs": -24.48,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 130.8128,
+                "level_dbfs": -31.18,
+                "over_neighboring_band_db": 48.66
+              },
+              {
+                "harmonic": 2,
+                "frequency_hz": 261.6256,
+                "level_dbfs": -27.11,
+                "over_neighboring_band_db": 71.7
+              },
+              {
+                "harmonic": 4,
+                "frequency_hz": 523.2511,
+                "level_dbfs": -30.71,
+                "over_neighboring_band_db": 85.92
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 654.0639,
+                "level_dbfs": -52.03,
+                "over_neighboring_band_db": 80.42
+              }
+            ],
+            "pitch_energy_detected": true
+          }
+        ],
+        "G3": [
+          {
+            "center_seconds": 7.5,
+            "window_seconds": 0.85,
+            "root_hz": 195.99771799,
+            "harmonic_energy_dbfs": -30.01,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 195.9977,
+                "level_dbfs": -31.34,
+                "over_neighboring_band_db": 60.49
+              },
+              {
+                "harmonic": 3,
+                "frequency_hz": 587.9932,
+                "level_dbfs": -36.2,
+                "over_neighboring_band_db": 82.61
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 979.9886,
+                "level_dbfs": -46.39,
+                "over_neighboring_band_db": 91.42
+              }
+            ],
+            "pitch_energy_detected": true
+          },
+          {
+            "center_seconds": 11.0,
+            "window_seconds": 0.85,
+            "root_hz": 195.99771799,
+            "harmonic_energy_dbfs": -33.93,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 195.9977,
+                "level_dbfs": -37.52,
+                "over_neighboring_band_db": 59.43
+              },
+              {
+                "harmonic": 3,
+                "frequency_hz": 587.9932,
+                "level_dbfs": -36.92,
+                "over_neighboring_band_db": 85.35
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 979.9886,
+                "level_dbfs": -46.16,
+                "over_neighboring_band_db": 78.89
+              }
+            ],
+            "pitch_energy_detected": true
+          },
+          {
+            "center_seconds": 15.5,
+            "window_seconds": 0.85,
+            "root_hz": 195.99771799,
+            "harmonic_energy_dbfs": -28.18,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 195.9977,
+                "level_dbfs": -29.15,
+                "over_neighboring_band_db": 60.16
+              },
+              {
+                "harmonic": 3,
+                "frequency_hz": 587.9932,
+                "level_dbfs": -35.56,
+                "over_neighboring_band_db": 88.23
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 979.9886,
+                "level_dbfs": -46.04,
+                "over_neighboring_band_db": 87.63
+              }
+            ],
+            "pitch_energy_detected": true
+          }
+        ]
+      }
+    },
+    {
+      "file": "cordes-du-matin.raw.wav",
+      "skipped": "unsupported WAV (probably float intermediate): unknown format: 3"
+    },
+    {
+      "file": "cordes-du-matin.wav",
+      "duration_seconds": 25.0,
+      "sample_rate": 44100,
+      "channels": 2,
+      "sample_width_bits": 16,
+      "sample_values_finite": true,
+      "peak_dbfs": -2.297,
+      "hard_clipped_samples": 0,
+      "rms_dbfs_per_channel": [
+        -24.158,
+        -24.143
+      ],
+      "dc_per_channel": [
+        -2e-08,
+        1.2e-07
+      ],
+      "start_50ms_rms_dbfs": -99.535,
+      "end_50ms_rms_dbfs": -99.413,
+      "first_frame": [
+        0,
+        0
+      ],
+      "last_frame": [
+        0,
+        0
+      ],
+      "errors": [],
+      "warnings": [],
+      "polyphony_spectral_probes": {
+        "interpretation": "Pitch energy only: C3 unique partials 1,2,4,5 and G3 partials 1,3,5; broad formants and detuning can reduce measured levels.",
+        "C3": [
+          {
+            "center_seconds": 7.5,
+            "window_seconds": 0.85,
+            "root_hz": 130.81278265,
+            "harmonic_energy_dbfs": -37.58,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 130.8128,
+                "level_dbfs": -62.18,
+                "over_neighboring_band_db": -3.68
+              },
+              {
+                "harmonic": 2,
+                "frequency_hz": 261.6256,
+                "level_dbfs": -37.73,
+                "over_neighboring_band_db": 20.89
+              },
+              {
+                "harmonic": 4,
+                "frequency_hz": 523.2511,
+                "level_dbfs": -52.6,
+                "over_neighboring_band_db": 21.08
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 654.0639,
+                "level_dbfs": -76.47,
+                "over_neighboring_band_db": -3.38
+              }
+            ],
+            "pitch_energy_detected": true
+          },
+          {
+            "center_seconds": 11.0,
+            "window_seconds": 0.85,
+            "root_hz": 130.81278265,
+            "harmonic_energy_dbfs": -25.7,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 130.8128,
+                "level_dbfs": -103.57,
+                "over_neighboring_band_db": 17.68
+              },
+              {
+                "harmonic": 2,
+                "frequency_hz": 261.6256,
+                "level_dbfs": -26.22,
+                "over_neighboring_band_db": 50.21
+              },
+              {
+                "harmonic": 4,
+                "frequency_hz": 523.2511,
+                "level_dbfs": -35.18,
+                "over_neighboring_band_db": 60.28
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 654.0639,
+                "level_dbfs": -117.74,
+                "over_neighboring_band_db": 3.28
+              }
+            ],
+            "pitch_energy_detected": true
+          },
+          {
+            "center_seconds": 15.5,
+            "window_seconds": 0.85,
+            "root_hz": 130.81278265,
+            "harmonic_energy_dbfs": -63.01,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 130.8128,
+                "level_dbfs": -135.1,
+                "over_neighboring_band_db": -5.95
+              },
+              {
+                "harmonic": 2,
+                "frequency_hz": 261.6256,
+                "level_dbfs": -63.02,
+                "over_neighboring_band_db": 53.68
+              },
+              {
+                "harmonic": 4,
+                "frequency_hz": 523.2511,
+                "level_dbfs": -90.3,
+                "over_neighboring_band_db": 40.16
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 654.0639,
+                "level_dbfs": -133.27,
+                "over_neighboring_band_db": -3.87
+              }
+            ],
+            "pitch_energy_detected": true
+          }
+        ],
+        "G3": [
+          {
+            "center_seconds": 7.5,
+            "window_seconds": 0.85,
+            "root_hz": 195.99771799,
+            "harmonic_energy_dbfs": -18.79,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 195.9977,
+                "level_dbfs": -18.9,
+                "over_neighboring_band_db": 18.16
+              },
+              {
+                "harmonic": 3,
+                "frequency_hz": 587.9932,
+                "level_dbfs": -34.93,
+                "over_neighboring_band_db": 29.42
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 979.9886,
+                "level_dbfs": -54.13,
+                "over_neighboring_band_db": 32.99
+              }
+            ],
+            "pitch_energy_detected": true
+          },
+          {
+            "center_seconds": 11.0,
+            "window_seconds": 0.85,
+            "root_hz": 195.99771799,
+            "harmonic_energy_dbfs": -44.21,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 195.9977,
+                "level_dbfs": -44.21,
+                "over_neighboring_band_db": 51.69
+              },
+              {
+                "harmonic": 3,
+                "frequency_hz": 587.9932,
+                "level_dbfs": -77.72,
+                "over_neighboring_band_db": 27.27
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 979.9886,
+                "level_dbfs": -99.44,
+                "over_neighboring_band_db": 21.4
+              }
+            ],
+            "pitch_energy_detected": true
+          },
+          {
+            "center_seconds": 15.5,
+            "window_seconds": 0.85,
+            "root_hz": 195.99771799,
+            "harmonic_energy_dbfs": -79.1,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 195.9977,
+                "level_dbfs": -79.11,
+                "over_neighboring_band_db": 37.78
+              },
+              {
+                "harmonic": 3,
+                "frequency_hz": 587.9932,
+                "level_dbfs": -104.81,
+                "over_neighboring_band_db": 27.52
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 979.9886,
+                "level_dbfs": -121.23,
+                "over_neighboring_band_db": 14.16
+              }
+            ],
+            "pitch_energy_detected": false
+          }
+        ]
+      }
+    },
+    {
+      "file": "harmonium-de-nuit.raw.wav",
+      "skipped": "unsupported WAV (probably float intermediate): unknown format: 3"
+    },
+    {
+      "file": "harmonium-de-nuit.wav",
+      "duration_seconds": 29.0,
+      "sample_rate": 44100,
+      "channels": 2,
+      "sample_width_bits": 16,
+      "sample_values_finite": true,
+      "peak_dbfs": -7.169,
+      "hard_clipped_samples": 0,
+      "rms_dbfs_per_channel": [
+        -21.785,
+        -22.016
+      ],
+      "dc_per_channel": [
+        -6e-08,
+        -8e-08
+      ],
+      "start_50ms_rms_dbfs": -99.535,
+      "end_50ms_rms_dbfs": -99.454,
+      "first_frame": [
+        0,
+        0
+      ],
+      "last_frame": [
+        0,
+        0
+      ],
+      "errors": [],
+      "warnings": [],
+      "polyphony_spectral_probes": {
+        "interpretation": "Pitch energy only: C3 unique partials 1,2,4,5 and G3 partials 1,3,5; broad formants and detuning can reduce measured levels.",
+        "C3": [
+          {
+            "center_seconds": 7.5,
+            "window_seconds": 0.85,
+            "root_hz": 130.81278265,
+            "harmonic_energy_dbfs": -22.44,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 130.8128,
+                "level_dbfs": -27.72,
+                "over_neighboring_band_db": 48.59
+              },
+              {
+                "harmonic": 2,
+                "frequency_hz": 261.6256,
+                "level_dbfs": -34.37,
+                "over_neighboring_band_db": 74.72
+              },
+              {
+                "harmonic": 4,
+                "frequency_hz": 523.2511,
+                "level_dbfs": -24.43,
+                "over_neighboring_band_db": 83.76
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 654.0639,
+                "level_dbfs": -43.43,
+                "over_neighboring_band_db": 77.0
+              }
+            ],
+            "pitch_energy_detected": true
+          },
+          {
+            "center_seconds": 11.0,
+            "window_seconds": 0.85,
+            "root_hz": 130.81278265,
+            "harmonic_energy_dbfs": -22.34,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 130.8128,
+                "level_dbfs": -29.96,
+                "over_neighboring_band_db": 48.52
+              },
+              {
+                "harmonic": 2,
+                "frequency_hz": 261.6256,
+                "level_dbfs": -37.01,
+                "over_neighboring_band_db": 73.9
+              },
+              {
+                "harmonic": 4,
+                "frequency_hz": 523.2511,
+                "level_dbfs": -23.38,
+                "over_neighboring_band_db": 85.56
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 654.0639,
+                "level_dbfs": -45.46,
+                "over_neighboring_band_db": 71.44
+              }
+            ],
+            "pitch_energy_detected": true
+          },
+          {
+            "center_seconds": 15.5,
+            "window_seconds": 0.85,
+            "root_hz": 130.81278265,
+            "harmonic_energy_dbfs": -22.33,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 130.8128,
+                "level_dbfs": -29.7,
+                "over_neighboring_band_db": 48.46
+              },
+              {
+                "harmonic": 2,
+                "frequency_hz": 261.6256,
+                "level_dbfs": -41.38,
+                "over_neighboring_band_db": 70.94
+              },
+              {
+                "harmonic": 4,
+                "frequency_hz": 523.2511,
+                "level_dbfs": -23.34,
+                "over_neighboring_band_db": 87.57
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 654.0639,
+                "level_dbfs": -41.47,
+                "over_neighboring_band_db": 74.09
+              }
+            ],
+            "pitch_energy_detected": true
+          }
+        ],
+        "G3": [
+          {
+            "center_seconds": 7.5,
+            "window_seconds": 0.85,
+            "root_hz": 195.99771799,
+            "harmonic_energy_dbfs": -23.4,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 195.9977,
+                "level_dbfs": -35.53,
+                "over_neighboring_band_db": 59.43
+              },
+              {
+                "harmonic": 3,
+                "frequency_hz": 587.9932,
+                "level_dbfs": -23.93,
+                "over_neighboring_band_db": 91.34
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 979.9886,
+                "level_dbfs": -36.05,
+                "over_neighboring_band_db": 58.39
+              }
+            ],
+            "pitch_energy_detected": true
+          },
+          {
+            "center_seconds": 11.0,
+            "window_seconds": 0.85,
+            "root_hz": 195.99771799,
+            "harmonic_energy_dbfs": -24.83,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 195.9977,
+                "level_dbfs": -31.94,
+                "over_neighboring_band_db": 60.92
+              },
+              {
+                "harmonic": 3,
+                "frequency_hz": 587.9932,
+                "level_dbfs": -26.14,
+                "over_neighboring_band_db": 93.29
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 979.9886,
+                "level_dbfs": -36.7,
+                "over_neighboring_band_db": 55.38
+              }
+            ],
+            "pitch_energy_detected": true
+          },
+          {
+            "center_seconds": 15.5,
+            "window_seconds": 0.85,
+            "root_hz": 195.99771799,
+            "harmonic_energy_dbfs": -22.44,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 195.9977,
+                "level_dbfs": -28.9,
+                "over_neighboring_band_db": 60.72
+              },
+              {
+                "harmonic": 3,
+                "frequency_hz": 587.9932,
+                "level_dbfs": -23.81,
+                "over_neighboring_band_db": 90.89
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 979.9886,
+                "level_dbfs": -36.01,
+                "over_neighboring_band_db": 65.9
+              }
+            ],
+            "pitch_energy_detected": true
+          }
+        ]
+      }
+    },
+    {
+      "file": "mm-bourdon.raw.wav",
+      "skipped": "unsupported WAV (probably float intermediate): unknown format: 3"
+    },
+    {
+      "file": "mm-bourdon.wav",
+      "duration_seconds": 29.0,
+      "sample_rate": 44100,
+      "channels": 2,
+      "sample_width_bits": 16,
+      "sample_values_finite": true,
+      "peak_dbfs": -9.315,
+      "hard_clipped_samples": 0,
+      "rms_dbfs_per_channel": [
+        -21.37,
+        -21.648
+      ],
+      "dc_per_channel": [
+        8e-08,
+        -4.1e-07
+      ],
+      "start_50ms_rms_dbfs": -99.535,
+      "end_50ms_rms_dbfs": -99.454,
+      "first_frame": [
+        0,
+        0
+      ],
+      "last_frame": [
+        0,
+        0
+      ],
+      "errors": [],
+      "warnings": [],
+      "polyphony_spectral_probes": {
+        "interpretation": "Pitch energy only: C3 unique partials 1,2,4,5 and G3 partials 1,3,5; broad formants and detuning can reduce measured levels.",
+        "C3": [
+          {
+            "center_seconds": 7.5,
+            "window_seconds": 0.85,
+            "root_hz": 130.81278265,
+            "harmonic_energy_dbfs": -20.72,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 130.8128,
+                "level_dbfs": -21.86,
+                "over_neighboring_band_db": 49.18
+              },
+              {
+                "harmonic": 2,
+                "frequency_hz": 261.6256,
+                "level_dbfs": -27.78,
+                "over_neighboring_band_db": 67.55
+              },
+              {
+                "harmonic": 4,
+                "frequency_hz": 523.2511,
+                "level_dbfs": -35.58,
+                "over_neighboring_band_db": 85.59
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 654.0639,
+                "level_dbfs": -53.52,
+                "over_neighboring_band_db": 64.57
+              }
+            ],
+            "pitch_energy_detected": true
+          },
+          {
+            "center_seconds": 11.0,
+            "window_seconds": 0.85,
+            "root_hz": 130.81278265,
+            "harmonic_energy_dbfs": -16.56,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 130.8128,
+                "level_dbfs": -17.8,
+                "over_neighboring_band_db": 48.66
+              },
+              {
+                "harmonic": 2,
+                "frequency_hz": 261.6256,
+                "level_dbfs": -22.96,
+                "over_neighboring_band_db": 73.26
+              },
+              {
+                "harmonic": 4,
+                "frequency_hz": 523.2511,
+                "level_dbfs": -34.01,
+                "over_neighboring_band_db": 80.07
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 654.0639,
+                "level_dbfs": -53.28,
+                "over_neighboring_band_db": 62.37
+              }
+            ],
+            "pitch_energy_detected": true
+          },
+          {
+            "center_seconds": 15.5,
+            "window_seconds": 0.85,
+            "root_hz": 130.81278265,
+            "harmonic_energy_dbfs": -20.33,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 130.8128,
+                "level_dbfs": -24.1,
+                "over_neighboring_band_db": 48.49
+              },
+              {
+                "harmonic": 2,
+                "frequency_hz": 261.6256,
+                "level_dbfs": -23.25,
+                "over_neighboring_band_db": 74.96
+              },
+              {
+                "harmonic": 4,
+                "frequency_hz": 523.2511,
+                "level_dbfs": -31.94,
+                "over_neighboring_band_db": 83.63
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 654.0639,
+                "level_dbfs": -52.28,
+                "over_neighboring_band_db": 61.44
+              }
+            ],
+            "pitch_energy_detected": true
+          }
+        ],
+        "G3": [
+          {
+            "center_seconds": 7.5,
+            "window_seconds": 0.85,
+            "root_hz": 195.99771799,
+            "harmonic_energy_dbfs": -19.28,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 195.9977,
+                "level_dbfs": -19.3,
+                "over_neighboring_band_db": 61.24
+              },
+              {
+                "harmonic": 3,
+                "frequency_hz": 587.9932,
+                "level_dbfs": -42.7,
+                "over_neighboring_band_db": 79.42
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 979.9886,
+                "level_dbfs": -55.39,
+                "over_neighboring_band_db": 65.84
+              }
+            ],
+            "pitch_energy_detected": true
+          },
+          {
+            "center_seconds": 11.0,
+            "window_seconds": 0.85,
+            "root_hz": 195.99771799,
+            "harmonic_energy_dbfs": -24.03,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 195.9977,
+                "level_dbfs": -24.12,
+                "over_neighboring_band_db": 59.86
+              },
+              {
+                "harmonic": 3,
+                "frequency_hz": 587.9932,
+                "level_dbfs": -41.1,
+                "over_neighboring_band_db": 78.59
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 979.9886,
+                "level_dbfs": -55.01,
+                "over_neighboring_band_db": 64.86
+              }
+            ],
+            "pitch_energy_detected": true
+          },
+          {
+            "center_seconds": 15.5,
+            "window_seconds": 0.85,
+            "root_hz": 195.99771799,
+            "harmonic_energy_dbfs": -24.2,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 195.9977,
+                "level_dbfs": -24.27,
+                "over_neighboring_band_db": 59.95
+              },
+              {
+                "harmonic": 3,
+                "frequency_hz": 587.9932,
+                "level_dbfs": -42.43,
+                "over_neighboring_band_db": 76.15
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 979.9886,
+                "level_dbfs": -54.22,
+                "over_neighboring_band_db": 59.81
+              }
+            ],
+            "pitch_energy_detected": true
+          }
+        ]
+      }
+    },
+    {
+      "file": "shanti-polyphonique.raw.wav",
+      "skipped": "unsupported WAV (probably float intermediate): unknown format: 3"
+    },
+    {
+      "file": "shanti-polyphonique.wav",
+      "duration_seconds": 36.0,
+      "sample_rate": 44100,
+      "channels": 2,
+      "sample_width_bits": 16,
+      "sample_values_finite": true,
+      "peak_dbfs": -4.724,
+      "hard_clipped_samples": 0,
+      "rms_dbfs_per_channel": [
+        -21.765,
+        -21.925
+      ],
+      "dc_per_channel": [
+        -9e-08,
+        -5.4e-07
+      ],
+      "start_50ms_rms_dbfs": -99.535,
+      "end_50ms_rms_dbfs": -99.241,
+      "first_frame": [
+        0,
+        0
+      ],
+      "last_frame": [
+        0,
+        0
+      ],
+      "errors": [],
+      "warnings": [],
+      "polyphony_spectral_probes": {
+        "interpretation": "Pitch energy only: C3 unique partials 1,2,4,5 and G3 partials 1,3,5; broad formants and detuning can reduce measured levels.",
+        "C3": [
+          {
+            "center_seconds": 7.5,
+            "window_seconds": 0.85,
+            "root_hz": 130.81278265,
+            "harmonic_energy_dbfs": -30.09,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 130.8128,
+                "level_dbfs": -33.92,
+                "over_neighboring_band_db": 49.4
+              },
+              {
+                "harmonic": 2,
+                "frequency_hz": 261.6256,
+                "level_dbfs": -35.34,
+                "over_neighboring_band_db": 66.47
+              },
+              {
+                "harmonic": 4,
+                "frequency_hz": 523.2511,
+                "level_dbfs": -35.68,
+                "over_neighboring_band_db": 78.47
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 654.0639,
+                "level_dbfs": -49.17,
+                "over_neighboring_band_db": 67.18
+              }
+            ],
+            "pitch_energy_detected": true
+          },
+          {
+            "center_seconds": 11.0,
+            "window_seconds": 0.85,
+            "root_hz": 130.81278265,
+            "harmonic_energy_dbfs": -29.23,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 130.8128,
+                "level_dbfs": -33.51,
+                "over_neighboring_band_db": 47.47
+              },
+              {
+                "harmonic": 2,
+                "frequency_hz": 261.6256,
+                "level_dbfs": -32.49,
+                "over_neighboring_band_db": 68.44
+              },
+              {
+                "harmonic": 4,
+                "frequency_hz": 523.2511,
+                "level_dbfs": -37.89,
+                "over_neighboring_band_db": 86.56
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 654.0639,
+                "level_dbfs": -46.43,
+                "over_neighboring_band_db": 37.88
+              }
+            ],
+            "pitch_energy_detected": true
+          },
+          {
+            "center_seconds": 15.5,
+            "window_seconds": 0.85,
+            "root_hz": 130.81278265,
+            "harmonic_energy_dbfs": -24.23,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 130.8128,
+                "level_dbfs": -30.36,
+                "over_neighboring_band_db": 48.84
+              },
+              {
+                "harmonic": 2,
+                "frequency_hz": 261.6256,
+                "level_dbfs": -25.91,
+                "over_neighboring_band_db": 69.73
+              },
+              {
+                "harmonic": 4,
+                "frequency_hz": 523.2511,
+                "level_dbfs": -41.36,
+                "over_neighboring_band_db": 84.34
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 654.0639,
+                "level_dbfs": -36.67,
+                "over_neighboring_band_db": 34.45
+              }
+            ],
+            "pitch_energy_detected": true
+          }
+        ],
+        "G3": [
+          {
+            "center_seconds": 7.5,
+            "window_seconds": 0.85,
+            "root_hz": 195.99771799,
+            "harmonic_energy_dbfs": -29.23,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 195.9977,
+                "level_dbfs": -33.73,
+                "over_neighboring_band_db": 60.24
+              },
+              {
+                "harmonic": 3,
+                "frequency_hz": 587.9932,
+                "level_dbfs": -31.97,
+                "over_neighboring_band_db": 84.08
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 979.9886,
+                "level_dbfs": -38.74,
+                "over_neighboring_band_db": 99.98
+              }
+            ],
+            "pitch_energy_detected": true
+          },
+          {
+            "center_seconds": 11.0,
+            "window_seconds": 0.85,
+            "root_hz": 195.99771799,
+            "harmonic_energy_dbfs": -31.18,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 195.9977,
+                "level_dbfs": -31.19,
+                "over_neighboring_band_db": 61.0
+              },
+              {
+                "harmonic": 3,
+                "frequency_hz": 587.9932,
+                "level_dbfs": -57.29,
+                "over_neighboring_band_db": 51.72
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 979.9886,
+                "level_dbfs": -80.06,
+                "over_neighboring_band_db": 3.83
+              }
+            ],
+            "pitch_energy_detected": true
+          },
+          {
+            "center_seconds": 15.5,
+            "window_seconds": 0.85,
+            "root_hz": 195.99771799,
+            "harmonic_energy_dbfs": -25.41,
+            "partials": [
+              {
+                "harmonic": 1,
+                "frequency_hz": 195.9977,
+                "level_dbfs": -37.91,
+                "over_neighboring_band_db": 59.6
+              },
+              {
+                "harmonic": 3,
+                "frequency_hz": 587.9932,
+                "level_dbfs": -25.89,
+                "over_neighboring_band_db": 83.04
+              },
+              {
+                "harmonic": 5,
+                "frequency_hz": 979.9886,
+                "level_dbfs": -38.52,
+                "over_neighboring_band_db": 76.59
+              }
+            ],
+            "pitch_energy_detected": true
+          }
+        ]
+      }
+    }
+  ],
+  "formant_band_comparison": {
+    "window_seconds": [
+      8,
+      17
+    ],
+    "method": "FFmpeg second-order high/low pass and astats RMS, full stereo",
+    "limitation": "The studies also vary body and harmony settings and MM uses a different voicing: spectral difference is not an isolated phoneme comparison or subjective intelligibility test.",
+    "results": [
+      {
+        "file": "a-lumiere.wav",
+        "bands_rms_dbfs": {
+          "low_100_400": -25.9,
+          "mid_500_1500": -21.84,
+          "high_1600_4000": -31.01
+        }
+      },
+      {
+        "file": "au-suspension.wav",
+        "bands_rms_dbfs": {
+          "low_100_400": -20.63,
+          "mid_500_1500": -25.99,
+          "high_1600_4000": -41.54
+        }
+      },
+      {
+        "file": "mm-bourdon.wav",
+        "bands_rms_dbfs": {
+          "low_100_400": -20.05,
+          "mid_500_1500": -29.73,
+          "high_1600_4000": -44.9
+        }
+      }
+    ]
+  }
+}

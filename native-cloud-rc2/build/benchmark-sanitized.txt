@@ -1,0 +1,12 @@
+max_ink 7828
+frame rc2 320 0 47.182 local=0 ink=7348 writes=7455
+frame rc2 320 1 59.100 local=100 ink=7348 writes=7455
+frame rc2 320 6 60.100 local=587 ink=7348 writes=7455
+frame rc2 376 0 53.320 local=0 ink=7348 writes=10242
+frame rc2 376 1 64.177 local=100 ink=7348 writes=10242
+frame rc2 376 6 67.135 local=587 ink=7348 writes=10242
+frame rc2 400 0 55.142 local=0 ink=7348 writes=11831
+frame rc2 400 1 68.243 local=100 ink=7348 writes=11831
+frame rc2 400 6 69.640 local=587 ink=7348 writes=11831
+sparse_vs_dense_pixels 51/51, record_frames_skip_paint true
+phase_hash_boundary true, interrupted_transition_continuity true

@@ -1,0 +1,11 @@
+panel 320 x 160: full frame in bounds
+panel 376 x 188: full frame in bounds
+panel 400 x 200: full frame in bounds
+native tracer: 3750 unique topologies, complete coverage
+audio setting 0 voices 1 peak 3192 rms 253.1
+audio setting -1 voices 1 peak 2368 rms 892.0
+audio setting 1 voices 1 peak 3993 rms 981.8
+audio setting -1 voices 6 peak 4038 rms 1226.9
+audio setting 1 voices 6 peak 7243 rms 1851.4
+mixed controls, steals, 24 Hz / 7 kHz: passed
+local vibration: 28 changed pixels; fixed dots; full drawing retained

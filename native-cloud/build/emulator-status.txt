@@ -1,0 +1,3 @@
+Full-firmware emulator check: NOT VALIDATED.
+A private isolated NAND fixture containing this KNL was run with the local OP1 emulator and the 3.3.2 custom DXE. The emulator reported CEC double faults at startup and timed out waiting for a complete frame after 25 seconds. It did not reach a usable plugin screen. The separate boot-ECC preparation check also failed on the local fixture.
+This does not establish a plugin failure or a successful native run. The packaged images are C host renders. No hardware transfer was performed.

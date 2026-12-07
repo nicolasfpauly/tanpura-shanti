@@ -1,0 +1,25 @@
+177 source shapes preserved; max quantised coverage difference 8/255
+20955 combinations: green selects drawing, white selects space/frame/satellites
+11880 native caches bounded; largest 31945/49152 writes
+panel 320, red 0: all-white kolam/round green core pins/blue lattice, smoke 0 native pixels, 0 packed stores; history retained
+panel 320, red 1: all-white kolam/round green core pins/blue lattice, smoke 26237 native pixels, 8636 packed stores; history retained
+panel 320, red 2: all-white kolam/round green core pins/blue lattice, smoke 30828 native pixels, 11161 packed stores; history retained
+panel 376, red 0: all-white kolam/round green core pins/blue lattice, smoke 0 native pixels, 0 packed stores; history retained
+panel 376, red 1: all-white kolam/round green core pins/blue lattice, smoke 37929 native pixels, 10687 packed stores; history retained
+panel 376, red 2: all-white kolam/round green core pins/blue lattice, smoke 44526 native pixels, 14389 packed stores; history retained
+panel 400, red 0: all-white kolam/round green core pins/blue lattice, smoke 0 native pixels, 0 packed stores; history retained
+panel 400, red 1: all-white kolam/round green core pins/blue lattice, smoke 42269 native pixels, 12672 packed stores; history retained
+panel 400, red 2: all-white kolam/round green core pins/blue lattice, smoke 49549 native pixels, 16561 packed stores; history retained
+6-note smoke: max 67589 native writes, 17233 paired stores, 232.2 host us/frame, capped continuous fill (no particles)
+Dense smoke stays visible above the soft target; zero boundary drains avoid edge build-up
+Continuous red cells, bounded native writes, record skip and one-step resume: passed
+audio -1 voices 1 peak 10817 rms 881.9 hostSeconds 0.009
+audio 0 voices 1 peak 10091 rms 1031.6 hostSeconds 0.009
+audio 1 voices 1 peak 3505 rms 1361.3 hostSeconds 0.011
+audio -1 voices 6 peak 29751 rms 1684.3 hostSeconds 0.052
+audio 0 voices 6 peak 27923 rms 1984.0 hostSeconds 0.053
+audio 1 voices 6 peak 13161 rms 3127.1 hostSeconds 0.061
+staggered 4-string mixed chord: each note retriggers only its voice, all voices ring, peak 14605, no clipped bus samples
+staggered 6-string mixed chord: each note retriggers only its voice, all voices ring, peak 14605, no clipped bus samples
+staggered 6-string octave chord: each note retriggers only its voice, all voices ring, peak 14833, no clipped bus samples
+Winamp feedback, ambient Om, round green/blue pins and all-white kolam: passed

@@ -1,0 +1,17 @@
+{
+  "combinations": 3960,
+  "drawings": 24,
+  "matrix": [
+    1,
+    3,
+    5,
+    7,
+    9
+  ],
+  "parts": 177,
+  "masks": 35,
+  "tableBytes": 11991,
+  "gridPitch": 16,
+  "sampleGeometryChecks": 120,
+  "source": "v42 / v45"
+}

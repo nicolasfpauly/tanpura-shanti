@@ -1,0 +1,13 @@
+{
+  "errors": [],
+  "settled": {
+    "plucks": 4,
+    "distance": 2591.26601,
+    "target": 2591.26601,
+    "length": 2591.26601
+  },
+  "monochrome": true,
+  "lutLength": 2591.26601,
+  "browserLength": 2591.28173828125,
+  "lengthError": 0.015728281250176224
+}

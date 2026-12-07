@@ -1,0 +1,8 @@
+objects 143 max 538
+[('knobs',), ('master',), ('sequencer',), ('fatsync',), ('endless',), ('drum_user',), ('synth_user',), ('presync_files',), ('drumseq',), ('okseq',), ('synth_slots',), ('drum_slots',), ('simple',), ('opzcontroller_temp',)]
+('synth_user', 'CREATE TABLE "synth_user" ("id" INTEGER PRIMARY KEY  NOT NULL ,"patch" TEXT NOT NULL ,"folder" TEXT)')
+('synth_slots', 'CREATE TABLE "synth_slots" ("id" INTEGER PRIMARY KEY  NOT NULL ,"patch" TEXT NOT NULL )')
+('drum_slots', 'CREATE TABLE "drum_slots" ("id" INTEGER PRIMARY KEY  NOT NULL ,"patch" TEXT NOT NULL )')
+safe contiguous erased region 2643
+appended pages 15170 ending block 2880
+isolated NAND custom bootstrap installed with validated ROM ECC; no original image changed

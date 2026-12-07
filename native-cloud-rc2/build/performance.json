@@ -1,0 +1,81 @@
+{
+  "scope": "Host C comparison, not measured OP-1 FPS",
+  "identical_base_patterns": 519,
+  "max_ink": 7828,
+  "sparse_matches_dense_transition_frames": 51,
+  "audio_source_unchanged": true,
+  "cases": [
+    {
+      "panel": 320,
+      "notes": 0,
+      "rc1_us": 72.998,
+      "rc2_us": 18.933,
+      "host_speedup": 3.86,
+      "changed_pixels": 0
+    },
+    {
+      "panel": 320,
+      "notes": 1,
+      "rc1_us": 87.425,
+      "rc2_us": 21.808,
+      "host_speedup": 4.01,
+      "changed_pixels": 34
+    },
+    {
+      "panel": 320,
+      "notes": 6,
+      "rc1_us": 109.48,
+      "rc2_us": 23.045,
+      "host_speedup": 4.75,
+      "changed_pixels": 145
+    },
+    {
+      "panel": 376,
+      "notes": 0,
+      "rc1_us": 90.578,
+      "rc2_us": 23.867,
+      "host_speedup": 3.8,
+      "changed_pixels": 0
+    },
+    {
+      "panel": 376,
+      "notes": 1,
+      "rc1_us": 105.835,
+      "rc2_us": 25.715,
+      "host_speedup": 4.12,
+      "changed_pixels": 48
+    },
+    {
+      "panel": 376,
+      "notes": 6,
+      "rc1_us": 125.963,
+      "rc2_us": 27.267,
+      "host_speedup": 4.62,
+      "changed_pixels": 206
+    },
+    {
+      "panel": 400,
+      "notes": 0,
+      "rc1_us": 97.562,
+      "rc2_us": 23.87,
+      "host_speedup": 4.09,
+      "changed_pixels": 0
+    },
+    {
+      "panel": 400,
+      "notes": 1,
+      "rc1_us": 112.19,
+      "rc2_us": 26.085,
+      "host_speedup": 4.3,
+      "changed_pixels": 56
+    },
+    {
+      "panel": 400,
+      "notes": 6,
+      "rc1_us": 132.42,
+      "rc2_us": 27.92,
+      "host_speedup": 4.74,
+      "changed_pixels": 237
+    }
+  ]
+}

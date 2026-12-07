@@ -1,0 +1,26 @@
+{
+  "patterns": 60,
+  "engine": "harmonic-cloud",
+  "squareCells": true,
+  "fixedLattice": true,
+  "stroke": 1,
+  "polyphony": 3,
+  "soundChecks": [
+    {
+      "name": "Net · −100",
+      "rms": 0.0255034890810731
+    },
+    {
+      "name": "Tanpura · 0",
+      "rms": 0.0840650401555851
+    },
+    {
+      "name": "Nuage · +100",
+      "rms": 0.0490399649860557
+    }
+  ],
+  "phrase": true,
+  "panic": true,
+  "mobileFits": true,
+  "errors": []
+}
