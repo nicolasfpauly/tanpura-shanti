@@ -1,1 +1,0 @@
-svg_check: 1 SVGs in tanpura: ok

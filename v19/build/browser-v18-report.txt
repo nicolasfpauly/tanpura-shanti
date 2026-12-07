@@ -1,8 +1,0 @@
-{
-  M1: true,
-  bodyDots: [ 9, 49 ],
-  detachment: [ 100, 0 ],
-  audioStarted: true,
-  mobileFits: true,
-  errors: []
-}

@@ -29,3 +29,6 @@ native/sdk/
 *.so
 **/coremidi-bridge
 # Keep own KNL releases, presets, WASM previews, audio/video studies and reports.
+
+# Local validation and compiler output
+**/build/

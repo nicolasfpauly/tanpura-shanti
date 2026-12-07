@@ -1,2 +1,0 @@
-red 0: transition complete after 267 GUI ms with audio counter stopped
-red 100: transition complete after 267 GUI ms with audio counter stopped

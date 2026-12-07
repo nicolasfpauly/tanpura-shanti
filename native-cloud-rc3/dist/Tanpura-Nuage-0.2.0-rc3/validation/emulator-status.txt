@@ -1,1 +1,0 @@
-Full-firmware emulator not validated for rc3. Native renderer and loader checks completed on host; physical centring and combined frame rate require the user’s OP-1 test. No NAND/OTP included.

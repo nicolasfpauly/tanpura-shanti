@@ -1,0 +1,26 @@
+{
+  "name": "tanpura",
+  "author": "NFP",
+  "kind": "synth",
+  "order": 0,
+  "symbol": "ENGINE_tanpura",
+  "sources": [
+    "tanpura.c",
+    "kolam.c"
+  ],
+  "defaults": [
+    16384,
+    23756,
+    5734,
+    13926
+  ],
+  "loadable": true,
+  "claims": [],
+  "sum_block": true,
+  "engine_input": true,
+  "screen": {
+    "svg": "tanpura.svg",
+    "symbol": "SCREEN_tanpura"
+  },
+  "version": "0.7.0-dev3"
+}

@@ -1,7 +1,0 @@
-59 shapes x 46 rice values x 3 panels: cache bounded at 21949 pixels; centred uniform scale
-Idle animation never rebuilds geometry
-Six-note animation and frequent changes: max 8774 native pixel writes
-staggered 4-string mixed chord: each note retriggers only its voice, all voices ring, peak 14637, no clipped bus samples
-staggered 6-string mixed chord: each note retriggers only its voice, all voices ring, peak 14637, no clipped bus samples
-staggered 6-string octave chord: each note retriggers only its voice, all voices ring, peak 14855, no clipped bus samples
-Rituel: fixed 9x9 blue reserve, white kolams, green pins, static rice, HARMONY/PEACE/ghee lamp: passed

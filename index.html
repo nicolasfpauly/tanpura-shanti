@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore Shanti, a plucked-string and vocal synth for the original OP-1, with an interactive kolam generator.">
+  <title>Shanti · A synth for the original OP-1</title>
+  <link rel="stylesheet" href="curation/panel/site.css">
+  <script defer src="curation/generator/kolam-engine.js"></script>
+  <script defer src="curation/panel/panel-model.js"></script>
+  <script defer src="curation/panel/site.js"></script>
+</head>
+<body>
+  <main>
+    <header class="intro">
+      <div>
+        <p class="eyebrow">Original OP-1 / Hundekraft 3.3.2</p>
+        <h1>Shanti</h1>
+      </div>
+      <div class="intro-copy">
+        <p>Six plucked strings open into an A, AU and M voice. As you turn the encoders, a kolam takes shape around a growing pile of rice, an Om and a ghee lamp.</p>
+        <a class="download" href="https://raw.githubusercontent.com/nicolasfpauly/tanpura-shanti/codex/initial-backup/tanpura.knl">Download the dev3 KNL <span aria-hidden="true">↓</span></a>
+      </div>
+    </header>
+    <section aria-labelledby="generator-title">
+      <div class="section-heading">
+        <h2 id="generator-title">Kolam generator</h2>
+        <button id="reset" type="button">Reset controls</button>
+      </div>
+      <figure>
+        <div class="screen">
+          <canvas id="panel" width="640" height="320" role="img" aria-label="Procedural kolam with rice, a lamp and an Om"></canvas>
+          <img class="art" src="native-shanti-rc2/tanpura/tanpura.svg" alt="">
+          <img class="om" src="native-shanti-rc2/design/assets/om.svg" alt="">
+        </div>
+        <figcaption>The generator uses the same fixed grid, stencils and curated paths as the synth. Move the four controls to explore the screen.</figcaption>
+      </figure>
+      <div class="controls">
+        <label class="blue"><span>Harmony <output id="blue-value" for="blue">73</output></span>
+          <input id="blue" type="range" min="-100" max="100" value="48" aria-describedby="blue-help">
+          <small id="blue-help">Adds rice and opens up the grid.</small>
+        </label>
+        <label class="green"><span>Body <output id="green-value" for="green">44</output></span>
+          <input id="green" type="range" min="-100" max="100" value="-12" aria-describedby="green-help">
+          <small id="green-help">Changes how the paths interlace.</small>
+        </label>
+        <label class="white"><span>Mouth <output id="white-value" for="white">50</output></span>
+          <input id="white" type="range" min="-100" max="100" value="0" aria-describedby="white-help">
+          <small id="white-help">Cuts negative space into the pattern.</small>
+        </label>
+        <label class="red"><span>Breath <output id="red-value" for="red">65</output></span>
+          <input id="red" type="range" min="-100" max="100" value="30" aria-describedby="red-help">
+          <small id="red-help">Raises the glow and smoke.</small>
+        </label>
+      </div>
+      <noscript><p>Enable JavaScript to explore the procedural patterns.</p></noscript>
+    </section>
+    <footer><a href="https://github.com/nicolasfpauly/tanpura-shanti">Source, presets and build instructions on GitHub</a></footer>
+  </main>
+</body>
+</html>

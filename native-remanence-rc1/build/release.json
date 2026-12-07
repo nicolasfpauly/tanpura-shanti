@@ -1,9 +1,0 @@
-{
-  "version": "0.4.0-rc1",
-  "knl": "native-remanence-rc1/dist/Tanpura-Remanence-0.4.0-rc1/tanpura.knl",
-  "bytes": 50772,
-  "sha256": "906b6e9d8fb696f0dda7d5d6fe024534f81473bccdaaebf064fed01733d6afae",
-  "archive": "native-remanence-rc1/dist/Tanpura-Remanence-0.4.0-rc1-Hundekraft-3.3.2.zip",
-  "presetsWritten": false,
-  "audioIdenticalTo": "0.3.0-rc1"
-}

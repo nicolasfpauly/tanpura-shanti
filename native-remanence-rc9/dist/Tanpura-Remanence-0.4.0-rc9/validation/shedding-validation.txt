@@ -1,2 +1,0 @@
-RC8 shed 5 voices with 100000-cycle stock-DSP allowance
-RC9 shed 0 voices with 100000-cycle stock-DSP allowance

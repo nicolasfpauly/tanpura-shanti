@@ -1,6 +1,0 @@
-{
-  "knl": "/Users/nicolasfranckpauly/.codex/visualizations/2026/12/04/01a24086-2756-7313-ace8-6aa0c67b0ea2/Tanpura/native/dist/Tanpura-M1-0.1.0-rc3/tanpura.knl",
-  "bytes": 96960,
-  "sha256": "67d34b6fccf1891b5bdae1a5022047c2f06d51b61b4e8a6cac6264e5d05d4a9a",
-  "archive": "/Users/nicolasfranckpauly/.codex/visualizations/2026/12/04/01a24086-2756-7313-ace8-6aa0c67b0ea2/Tanpura/native/dist/Tanpura-M1-0.1.0-rc3-Hundekraft-3.3.2.zip"
-}

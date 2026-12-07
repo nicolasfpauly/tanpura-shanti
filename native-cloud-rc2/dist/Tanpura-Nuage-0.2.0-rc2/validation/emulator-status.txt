@@ -1,2 +1,0 @@
-Full-firmware emulator check: NOT VALIDATED for rc2.
-The isolated local emulator fixture failed to boot during the earlier rc1 check (CEC double faults, no complete frame); it has not been used to claim native rc2 FPS or pixel captures. RC2 validation consists of the actual C renderer, sanitizer checks, pixel comparisons, native Blackfin compilation and official loader relocation. Real OP-1 frame rate remains unmeasured.

@@ -1,0 +1,37 @@
+:root { color-scheme: dark; font-family: system-ui, sans-serif; color: #f4f1e8; background: #171715; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { width: min(100% - 3rem, 70rem); margin: auto; }
+.intro { display: grid; grid-template-columns: 1fr .85fr; align-items: end; gap: 3rem; padding: 4.5rem 0 3rem; border-bottom: 1px solid #45433c; }
+.eyebrow { color: #c2b8a3; font-size: .72rem; letter-spacing: .15em; text-transform: uppercase; }
+h1 { margin: .25rem 0 0; font-family: Georgia, serif; font-size: clamp(5rem, 13vw, 10rem); line-height: .84; font-weight: 400; letter-spacing: -.065em; }
+.intro-copy p { max-width: 33ch; font-size: clamp(1rem, 2vw, 1.3rem); line-height: 1.5; margin: 0 0 1.2rem; }
+a { color: inherit; text-underline-offset: .22em; }
+.download { display: inline-flex; gap: 1.3rem; padding: .75rem .95rem; border: 1px solid #a39b89; border-radius: .15rem; text-decoration: none; }
+.download:hover, button:hover { background: #36332d; }
+.section-heading { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin: 2.1rem 0 1rem; }
+h2 { font-size: 1.3rem; font-weight: 500; margin: 0; }
+button { border: 1px solid #716a5b; border-radius: .15rem; padding: .55rem .75rem; background: transparent; color: inherit; font: inherit; cursor: pointer; }
+figure { margin: 0; }
+.screen { position: relative; background: #000; aspect-ratio: 2; border: 1px solid #45433c; overflow: clip; }
+canvas,.art { display: block; width: 100%; height: 100%; }
+.art,.om { pointer-events: none; position: absolute; }
+.art { inset: 0; }
+.om { left: 77.8125%; top: 37.5%; width: 13.75%; height: 26.3206%; filter: brightness(0) saturate(100%) invert(29%) sepia(98%) saturate(4200%) hue-rotate(323deg) brightness(115%); }
+figcaption { margin: .7rem 0 1.6rem; font-size: .87rem; color: #c2b8a3; line-height: 1.5; }
+.controls { display: grid; grid-template-columns: repeat(4, 1fr); gap: .8rem; }
+.controls label { display: grid; gap: .6rem; padding: .9rem; border: 1px solid #45433c; border-top: 2px solid var(--dial); }
+.controls span { display: flex; justify-content: space-between; gap: .5rem; font-weight: 650; }
+output { font-variant-numeric: tabular-nums; font-weight: 400; }
+input { width: 100%; margin: 0; min-height: 26px; accent-color: var(--dial); cursor: pointer; }
+small, footer { color: #c2b8a3; }
+.blue { --dial: #7abaff; }.green { --dial: #5ee9a9; }.white { --dial: #f4f1e8; }.red { --dial: #ff829a; }
+:focus-visible { outline: 2px solid #97d9ff; outline-offset: 4px; }
+footer { padding: 2rem 0 3rem; font-size: .85rem; }
+@media (max-width: 680px) {
+  main { width: min(100% - 1.5rem, 70rem); }
+  .intro { grid-template-columns: 1fr; gap: 1.4rem; padding-top: 2.1rem; }
+  .controls { grid-template-columns: repeat(2, 1fr); }
+}
+#panel { position: relative; z-index: 1; }
+.om { z-index: 2; }
