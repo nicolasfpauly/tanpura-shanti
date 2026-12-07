@@ -115,12 +115,13 @@ function startPageSmoke(canvas, mark, reducedMotion) {
       return bounds.top - nearRise * progress - Math.max(0, omTop - nearRise) * pageReach * progress ** 2.8;
     }
 
-    for (let row = 0; row < smokeHeight - 1; row++) {
+    // The lamp still feeds the native field, but the page only shows Om.
+    for (let row = 0; row < 52; row++) {
       const top = Math.round(viewportY(row));
       const bottom = Math.round(viewportY(row + 1));
       if (bottom <= 0 || top >= height || bottom <= top) continue;
       const distance = Math.max(0, (30 - row) / 30);
-      const pixelWidth = scale * (1 + 2.4 * distance);
+      const pixelWidth = scale * (1 + 1.4 * distance);
       context.drawImage(texture, 0, row, smokeWidth, 1,
         anchor - 17.5 * pixelWidth, top, smokeWidth * pixelWidth, bottom - top);
     }
@@ -134,7 +135,7 @@ function startPageSmoke(canvas, mark, reducedMotion) {
       for (let index = 0; index < front.length; index++) {
         // The native red palette was drawn onto black. Composite the same
         // red onto paper using the native smoke cut-off as the alpha floor.
-        pixels.data[index * 4 + 3] = Math.min(128, Math.max(0, front[index] - 4) * .9);
+        pixels.data[index * 4 + 3] = Math.min(64, Math.max(0, front[index] - 4) * .48);
       }
       textureContext.putImageData(pixels, 0, 0);
       needsPaint = true;
