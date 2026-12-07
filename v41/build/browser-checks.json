@@ -1,9 +1,0 @@
-{
-  "centralPoints": 21,
-  "greenKeepsPoints": true,
-  "satelliteMargin": true,
-  "contourFollowingSpace": true,
-  "intermediatePreserved": true,
-  "mobileFits": true,
-  "errors": []
-}

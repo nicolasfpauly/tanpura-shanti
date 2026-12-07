@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Shanti is a plucked-string and vocal synth for the original OP-1. Explore its procedural kolam in your browser.">
+  <title>Shanti · Original OP-1 synth</title>
+  <link rel="stylesheet" href="curation/panel/site.css">
+  <script defer src="curation/generator/kolam-engine.js"></script>
+  <script defer src="curation/panel/site.js"></script>
+</head>
+<body>
+  <header class="site-header shell">
+    <a class="wordmark" href="#top">SHANTI</a>
+    <nav aria-label="On this page">
+      <a href="#kolam">Kolam</a><a href="#video">Video</a><a href="#install">Install</a>
+    </nav>
+  </header>
+  <main class="shell">
+    <section class="hero" aria-labelledby="intro-title">
+      <div class="intro">
+        <p class="eyebrow">Original OP-1 · Hundekraft</p>
+        <h1 id="intro-title">Shanti</h1>
+        <p class="subtitle">A plucked-string and vocal synth</p>
+        <p>Six independent voices blend plucked strings with an A, AU and M vocal resonance. On the OP-1, the same controls shape a procedural kolam.</p>
+        <div class="actions">
+          <a class="button primary" href="https://raw.githubusercontent.com/nicolasfpauly/tanpura-shanti/codex/initial-backup/native-shanti-rc1/dist/Tanpura-Shanti-0.6.0-rc1/tanpura.knl">Download 0.6.0-rc1 KNL <span aria-hidden="true">↓</span></a>
+          <a class="button" href="https://github.com/nicolasfpauly/tanpura-shanti">Source and presets</a>
+        </div>
+        <p class="compat">Hundekraft 3.3.2 · Original OP-1</p>
+      </div>
+      <section class="generator" id="kolam" aria-labelledby="kolam-title">
+        <div class="generator-header">
+          <h2 id="kolam-title">Kolam generator</h2>
+          <button id="reset" type="button">Reset</button>
+        </div>
+        <canvas id="panel" width="640" height="640" role="img" aria-label="Procedural white kolam paths on a fixed dot grid"></canvas>
+        <div class="controls">
+          <label for="blue"><span>Grid <output id="blue-value" for="blue">74</output></span>
+            <input id="blue" type="range" min="-100" max="100" value="48"></label>
+          <label for="green"><span>Interlace <output id="green-value" for="green">44</output></span>
+            <input id="green" type="range" min="-100" max="100" value="-12"></label>
+          <label for="white"><span>Stencil <output id="white-value" for="white">50</output></span>
+            <input id="white" type="range" min="-100" max="100" value="0"></label>
+        </div>
+        <noscript><p>Enable JavaScript to explore the kolam.</p></noscript>
+      </section>
+    </section>
+
+    <section class="feature" id="video" aria-labelledby="video-title">
+      <div>
+        <h2 id="video-title">Video</h2>
+        <p><a href="https://www.youtube.com/watch?v=BN8M2irJVJA">Watch on YouTube ↗</a></p>
+      </div>
+      <div class="video" id="video-player">
+        <button type="button" id="play-video">
+          <img src="https://i.ytimg.com/vi/BN8M2irJVJA/hqdefault.jpg" loading="lazy" alt="">
+          <span><span aria-hidden="true">▶</span> Play video</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="feature" id="reference" aria-labelledby="reference-title">
+      <div><h2 id="reference-title">Visual reference</h2></div>
+      <div>
+        <h3>Muggulu (Rangoli), Mysore, 1988</h3>
+        <p>Photographs by Jyoti Bhatt. Jyoti Bhatt Archive, Asia Art Archive.</p>
+        <a href="https://aaa.org.hk/en/collections/search/archive/jyoti-bhatt-archive-south-india/object/muggulu-rangoli-mysore-1988">View the original photographs ↗</a>
+      </div>
+    </section>
+
+    <section class="feature" id="install" aria-labelledby="install-title">
+      <div><h2 id="install-title">Install</h2></div>
+      <div>
+        <p>On an original OP-1 running Hundekraft 3.3.2, add <code>tanpura.knl</code> via the Hundekraft Workshop’s plugin transfer. Confirm with T1 on the instrument when prompted.</p>
+        <p><a href="https://github.com/nicolasfpauly/tanpura-shanti">Build instructions and presets ↗</a></p>
+      </div>
+    </section>
+  </main>
+  <footer class="shell"><span>Shanti by Nicolas Franck Pauly</span><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>

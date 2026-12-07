@@ -1,3 +1,0 @@
-Procedural topology: 59 forms x 3 native grids, 0..99 rice, max cache 15708; ASan/UBSan clean
-Six-note feeding, upward trails reach screen top: 319 cells, 6678 native smoke pixels
-Cached foreground, fixed cell pitch, preserved smoke through topology/page changes: passed
