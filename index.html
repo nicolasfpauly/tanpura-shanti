@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Shanti is a plucked-string and vocal synth for the original OP-1. Explore its procedural kolam in your browser.">
   <title>Shanti · Original OP-1 synth</title>
-  <link rel="stylesheet" href="curation/panel/site.css?v=kolam-om-2">
+  <link rel="stylesheet" href="curation/panel/site.css?v=native-smoke-1">
   <script defer src="curation/generator/kolam-engine.js"></script>
   <script defer src="curation/panel/site.js"></script>
+  <script defer src="curation/panel/om-smoke.js"></script>
 </head>
 <body>
   <header class="site-header shell">
@@ -97,22 +98,10 @@
       </div>
     </section>
     <div class="om-finale">
-      <svg class="om-smoke" viewBox="0 0 180 140" aria-hidden="true" focusable="false">
-        <defs>
-          <linearGradient id="smoke-fade" x1="0" x2="0" y1="1" y2="0">
-            <stop stop-color="#ff423f" stop-opacity=".65"/>
-            <stop offset="1" stop-color="#ff7260" stop-opacity="0"/>
-          </linearGradient>
-        </defs>
-        <g fill="none" stroke="url(#smoke-fade)" stroke-linecap="round">
-          <path d="M91 139C76 120 106 106 95 91S65 74 74 55 103 38 93 23 66 13 64 3"/>
-          <path d="M91 139C103 123 79 109 87 96S112 78 105 62 76 47 84 30 111 14 112 4"/>
-          <path d="M90 139C85 120 103 113 99 101 95 86 82 79 89 65S110 48 105 38 86 20 93 8"/>
-        </g>
-      </svg>
       <img src="curation/panel/assets/om.svg" class="om-mark" width="44" height="42" alt="Om">
     </div>
   </main>
+  <canvas class="page-smoke" aria-hidden="true"></canvas>
   <footer class="shell"><span>Shanti by Nicolas Franck Pauly</span><a href="#top">Back to top ↑</a></footer>
 </body>
 </html>
