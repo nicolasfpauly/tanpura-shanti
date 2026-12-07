@@ -45,7 +45,7 @@ document.querySelector('#reset').addEventListener('click', () => {
 document.querySelector('#play-video').addEventListener('click', () => {
   const frame = document.createElement('iframe');
   frame.title = 'YouTube video';
-  frame.src = 'https://www.youtube-nocookie.com/embed/BN8M2irJVJA?autoplay=1';
+  frame.src = 'https://www.youtube-nocookie.com/embed/hHEWnFgUCwM?autoplay=1';
   frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
   frame.allowFullscreen = true;
   document.querySelector('#video-player').replaceChildren(frame);
