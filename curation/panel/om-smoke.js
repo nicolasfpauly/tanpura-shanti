@@ -29,7 +29,12 @@ const omEmitter = new Uint8Array([
 
 const smokeWidth = 42;
 const smokeHeight = 80;
-const smokeStepMs = 66;
+const smokeStepMs = 105;
+const smokeFadeEnd = 54;
+const smokeBaseFade = Float32Array.from({length: smokeHeight}, (_, row) => {
+  const fade = Math.max(0, Math.min(1, (smokeFadeEnd - row) / 10));
+  return fade * fade * (3 - 2 * fade);
+});
 const smokeSine = Int16Array.from({length: 1024}, (_, index) =>
   Math.round(Math.sin(index * Math.PI / 512) * 32767));
 
@@ -116,7 +121,7 @@ function startPageSmoke(canvas, mark, reducedMotion) {
     }
 
     // The lamp still feeds the native field, but the page only shows Om.
-    for (let row = 0; row < 52; row++) {
+    for (let row = 0; row < smokeFadeEnd; row++) {
       const top = Math.round(viewportY(row));
       const bottom = Math.round(viewportY(row + 1));
       if (bottom <= 0 || top >= height || bottom <= top) continue;
@@ -135,7 +140,8 @@ function startPageSmoke(canvas, mark, reducedMotion) {
       for (let index = 0; index < front.length; index++) {
         // The native red palette was drawn onto black. Composite the same
         // red onto paper using the native smoke cut-off as the alpha floor.
-        pixels.data[index * 4 + 3] = Math.min(64, Math.max(0, front[index] - 4) * .48);
+        const alpha = Math.min(64, Math.max(0, front[index] - 4) * .48);
+        pixels.data[index * 4 + 3] = alpha * smokeBaseFade[Math.floor(index / smokeWidth)];
       }
       textureContext.putImageData(pixels, 0, 0);
       needsPaint = true;
