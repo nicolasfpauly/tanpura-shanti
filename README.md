@@ -8,18 +8,35 @@ an Om and a ghee lamp.
 
 ## Current test build
 
-[Download tanpura.knl](tanpura.knl) for **0.7.0-dev3**. It was transferred over
-SysEx and verified as loaded on a physical OP-1 after restart, with CRC
-`00a690d3`. This is a development build.
+[Download shanti.knl](shanti.knl) for **0.7.2-rc1**. Blue now spans a much wider
+range from soft, round strings and hum to brighter jawari and vocal presence.
+The midpoint preserves the previous sound. The approved graphics and reversed
+visual white course are retained.
 
-The [Shanti presets](native-shanti-rc2/presets/shanti) go in the OP-1’s synth
-presets. Seven use the Hundekraft reverb (Kali); `corde nue` is dry.
+This build is checked with native DSP renders, six-voice isolation tests,
+ASan/UBSan, the official KNL loaders and compiled Blackfin instruction
+benchmarks. Loading on the physical OP-1 was verified after restart on 12 December 2026,
+with presets, other plugins and firmware unchanged. Listening and playing
+feedback remain separate checks; see the
+[version notes and evidence](native-shanti-rc4/README.md).
+
+The engine and filename are now **shanti**. The
+[28-preset ZIP](native-shanti-rc4/dist/Shanti-presets-28.zip) contains the supplied
+sounds converted to that engine name. Existing Shanti presets already work;
+no reinstall is needed. Seven of the latest eight presets use the Hundekraft
+reverb (Kali); `corde nue` is dry. This archive does not include personal edits
+made on the instrument.
+
+Listen to the dry native DSP: [blue 0/50/99 — strings](native-shanti-rc4/audio/01-cordes-bleu-0-50-99.mp3),
+[blue 0/50/99 — MM](native-shanti-rc4/audio/02-mm-bleu-0-50-99.mp3),
+[six-note chord sweep](native-shanti-rc4/audio/03-accord-bleu-aller-retour.mp3).
+These are offline renders with explicit envelopes, not OP-1 recordings.
 
 ## Playing Shanti
 
 | Encoder | Sound | Screen |
 | --- | --- | --- |
-| Blue | Harmonic density and brightness | Harmony counter, rice and kolam density |
+| Blue | Soft / round through rich jawari and vocal presence | Harmony counter, rice and kolam density |
 | Green | Resonator body and beating | Interlacing pattern |
 | White | A, AU and closed-mouth M | Kolam stencil and frame |
 | Red | Plucked strings through vocal blend | Om, lamp and smoke |
@@ -33,18 +50,16 @@ smoke toward the raised side of the instrument.
 ## Build
 
 Use the Hundekraft 3.3.2 source SDK and Blackfin toolchain. From
-`native-shanti-rc2/`:
+`native-shanti-rc4/`:
 
 ```sh
 python3 tools/build.py --sdk /path/to/hundekraft-3.3.2-source --toolchain-bin /path/to/bfin/bin
-python3 tools/check-loader.py --sdk /path/to/hundekraft-3.3.2-source
-node tools/export-curation.js
-python3 tools/check-geometry.py
 ```
 
-The checked-in C tables and SVG are sufficient to rebuild the KNL. To regenerate
-the screen SVG and Om coverage table, run `python3 tools/generate-screen.py`
-with CairoSVG and Pillow installed.
+The checked-in C tables and SVG are sufficient to rebuild `build/shanti.knl`.
+The [version notes](native-shanti-rc4/README.md#rebuild) give the host-audio,
+loader and optional instruction-benchmark commands. The firmware, SDK,
+toolchain, emulator runtime and private device inventories remain external.
 
 [Earlier builds and experiments](https://github.com/nicolasfpauly/tanpura-shanti/tree/archive/pre-dev3)
 are archived on their own branch. See the [licence](LICENSE), [notice](NOTICE)
