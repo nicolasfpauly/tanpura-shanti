@@ -1,0 +1,232 @@
+{
+  "engine": "shanti",
+  "count": 28,
+  "source": "Original supplied presets, not a fresh export of device custom edits",
+  "onlyMetadataChange": "type: tanpura -> shanti",
+  "presets": [
+    {
+      "file": "shanti/abysse.aif",
+      "group": "Historiques M1",
+      "source": "native/presets/abysse.aif",
+      "sourceSHA256": "3c63a5b34ca04fa48f6b1049fbd89f4a5320d1f4dd899cc95d63d7fb3e3c2661",
+      "sha256": "c76337d3b91b8788c7df32086b188e69f1b5ad6a57fda651ae0d160b64d453bc",
+      "settingsPreserved": true
+    },
+    {
+      "file": "shanti/adsr court.aif",
+      "group": "Historiques M1",
+      "source": "native/presets/adsr court.aif",
+      "sourceSHA256": "5efb296b9a88c636f02c445e2476876c9f3ec301eea990c837d33ed566a172ec",
+      "sha256": "cbabbbdebeada0557bb4cd8dca5509e6fe38c9d660e1a0c624b27620e8caf4c2",
+      "settingsPreserved": true
+    },
+    {
+      "file": "shanti/adsr long.aif",
+      "group": "Historiques M1",
+      "source": "native/presets/adsr long.aif",
+      "sourceSHA256": "cfd4fa1e6247227f3570b8cb6fad2e31d9c02a6e92eda41f8aecda620bb36e97",
+      "sha256": "7e23226a0bd61ef73e39315784248ea221246346f1a8ab80f2fb63bc48301b8d",
+      "settingsPreserved": true
+    },
+    {
+      "file": "shanti/aere.aif",
+      "group": "Historiques M1",
+      "source": "native/presets/aere.aif",
+      "sourceSHA256": "cdc179cd19e50e0ccb249a7a23b93a8f1f261b8601d8e83b43d836992701e1fb",
+      "sha256": "2e4ce6c286c2760a01fc0330640ffc9a9fdd2ba40492185d6570522f42240161",
+      "settingsPreserved": true
+    },
+    {
+      "file": "shanti/furie.aif",
+      "group": "Historiques M1",
+      "source": "native/presets/furie.aif",
+      "sourceSHA256": "202dea33219bc1f8c33a3d76b130b8c960560108c827237763bf810d8060074c",
+      "sha256": "c04eb1b23ebd3ba9c838afc9978caac9b4d200681e86f85d049b698182360808",
+      "settingsPreserved": true
+    },
+    {
+      "file": "shanti/naturel.aif",
+      "group": "Historiques M1",
+      "source": "native/presets/naturel.aif",
+      "sourceSHA256": "d4e3892151a2c9b2316c8cd47b1ae173c3834468d248f6c146617d8e70e65cbd",
+      "sha256": "5a49b21532663baf5f60644eeb1a58b42b9d4687db3bc841ff73a9557183ea8d",
+      "settingsPreserved": true
+    },
+    {
+      "file": "shanti/ornements.aif",
+      "group": "Historiques M1",
+      "source": "native/presets/ornements.aif",
+      "sourceSHA256": "ec0a1ce66df96e5c0b1e9b7bceeb642123af36cce0eb3999c7818d7a4c1c78c2",
+      "sha256": "252ffbb1c58490387ab238881536c0469ee12a77f1e6bac16d8fc37d056c1e3e",
+      "settingsPreserved": true
+    },
+    {
+      "file": "shanti/rotation.aif",
+      "group": "Historiques M1",
+      "source": "native/presets/rotation.aif",
+      "sourceSHA256": "1ef8564f511937a34d03d2c2b2cc6cf4c64331c303807cc25ea73e4d1b1e584a",
+      "sha256": "8887b245376f9db6899db9107921f9e4d377fe28e47bff39cb5af8a238981e9a",
+      "settingsPreserved": true
+    },
+    {
+      "file": "shanti/net.aif",
+      "group": "Historiques Nuage",
+      "source": "native-psyche-rc1/presets/tanpura/net.aif",
+      "sourceSHA256": "ab34b8f4e2702ffc44bdfe8f9b9ada53fb8165eada56049474191f1dacca44c9",
+      "sha256": "5d0dec2cf70fa6b7e5da337e736f05c7623902ad2f7d3ea5fe1444fba98ba5af",
+      "settingsPreserved": true
+    },
+    {
+      "file": "shanti/nuage.aif",
+      "group": "Historiques Nuage",
+      "source": "native-psyche-rc1/presets/tanpura/nuage.aif",
+      "sourceSHA256": "e560dd5825189b9dcf5038cfdb588ffac3a09a6c7f9ed5fdd23d1421715c7f87",
+      "sha256": "83beb5a3603612beb378ec1addd1115c9e7d01c31d7f9210f9c8d3990c40fd78",
+      "settingsPreserved": true
+    },
+    {
+      "file": "shanti/psyche.aif",
+      "group": "Historiques Nuage",
+      "source": "native-psyche-rc1/presets/tanpura/psyche.aif",
+      "sourceSHA256": "906c78311589330f82063f91edb2c3743451258c2124685edf39bd85126a2787",
+      "sha256": "6af12c8d77650f43a02412ef2ea79f0bc93c58f5a416df825c45af361a158f60",
+      "settingsPreserved": true
+    },
+    {
+      "file": "shanti/tanpura.aif",
+      "group": "Historiques Nuage",
+      "source": "native-psyche-rc1/presets/tanpura/tanpura.aif",
+      "sourceSHA256": "64eba3fd4562dfe7342481be7decd4e31e5e50ab1c717361e3b811a699962504",
+      "sha256": "7e42facdc5a78a0ee3221c00bd6bebfd594f860b3814b2d1658d6c3f07b8a4e9",
+      "settingsPreserved": true
+    },
+    {
+      "file": "shanti/aum.aif",
+      "group": "Shanti 0.6",
+      "source": "native-shanti-rc1/presets/tanpura/aum.aif",
+      "sourceSHA256": "61088f677d34777866977b46d90ec7de053ec208994859f6d92faf6dbd9dcd88",
+      "sha256": "e40aa97f665f7d7dc39bb682a676da0cc37756596fe29270ce07e50c28a87c5c",
+      "settingsPreserved": true
+    },
+    {
+      "file": "shanti/cordes.aif",
+      "group": "Shanti 0.6",
+      "source": "native-shanti-rc1/presets/tanpura/cordes.aif",
+      "sourceSHA256": "ffb9cad789119aaa35ca7ccdb12ac672b5cd45067f152c78a7fd269b62648336",
+      "sha256": "86b1a678b2aea420771ec680ce5fb5887a6f8773242719f1bfe6430708d5443b",
+      "settingsPreserved": true
+    },
+    {
+      "file": "shanti/harmonium.aif",
+      "group": "Shanti 0.6",
+      "source": "native-shanti-rc1/presets/tanpura/harmonium.aif",
+      "sourceSHA256": "c016535ace7eb8ec40dd78cfe2fb9af20d5e8f323d7e3b1dbde0ba3221d3d594",
+      "sha256": "b7a52c0fab6a1af55da9ce54b952efb17bab3561a71caf1eca1dc50f6d0db0a8",
+      "settingsPreserved": true
+    },
+    {
+      "file": "shanti/shanti.aif",
+      "group": "Shanti 0.6",
+      "source": "native-shanti-rc1/presets/tanpura/shanti.aif",
+      "sourceSHA256": "8f434d07a4df1e40dc63352c16b9d303f327e35da51ae2fc19a6676cd55c08d7",
+      "sha256": "7fa5c68a2e916ce1c2e0a90cc701e52d44e2152571a8bbf15ebdc5ff22c0a234",
+      "settingsPreserved": true
+    },
+    {
+      "file": "shanti/velours.aif",
+      "group": "Shanti 0.6",
+      "source": "native-shanti-rc1/presets/tanpura/velours.aif",
+      "sourceSHA256": "2b16a094bfa73e39115891b0e064fa5cda67f1bec0c2838e4ff11491b9e09751",
+      "sha256": "511404d79ce7b299466a9ef4be55c675596f67e4a5c871f700c1a6fb4314e3e0",
+      "settingsPreserved": true
+    },
+    {
+      "file": "shanti/vowel a.aif",
+      "group": "Shanti 0.6",
+      "source": "native-shanti-rc1/presets/tanpura/vowel a.aif",
+      "sourceSHA256": "cfc521a475822894dd9cd111221a629fc312d3f273b095d7cda4aee6fe7dc024",
+      "sha256": "2e0500ed0951207287948abb5ff2c33992ef2aca79dedc468b0e525e86c80982",
+      "settingsPreserved": true
+    },
+    {
+      "file": "shanti/vowel au.aif",
+      "group": "Shanti 0.6",
+      "source": "native-shanti-rc1/presets/tanpura/vowel au.aif",
+      "sourceSHA256": "fb80e33b4e1e3d57513db94e0316d719ca91625bd15e465edf5d257f45e1fd8b",
+      "sha256": "e79d4bd934d34b7ce3e87dcd9b337bdfbf58a055b58a94afe38182ff587c088b",
+      "settingsPreserved": true
+    },
+    {
+      "file": "shanti/vowel mm.aif",
+      "group": "Shanti 0.6",
+      "source": "native-shanti-rc1/presets/tanpura/vowel mm.aif",
+      "sourceSHA256": "932db639c882e3766e154290a0159b952ad549c840b665f3535209a265ceb781",
+      "sha256": "7f9b9d1823b86300491e1594f1d2671495349e6ed861900baaecb12e01b0a277",
+      "settingsPreserved": true
+    },
+    {
+      "file": "shanti/a lumiere.aif",
+      "group": "Shanti 0.7 / Kali",
+      "source": "native-shanti-rc2/presets/shanti/a lumiere.aif",
+      "sourceSHA256": "7d336ac6e52983adcd765a2e7c9913054ec02b378a2c006777901ff4f64ebbbc",
+      "sha256": "9eff836e561e839445bb0e38486cdde0e694979c197af61f6a27d44f68c0fb2f",
+      "settingsPreserved": true
+    },
+    {
+      "file": "shanti/au suspendu.aif",
+      "group": "Shanti 0.7 / Kali",
+      "source": "native-shanti-rc2/presets/shanti/au suspendu.aif",
+      "sourceSHA256": "edb7e9f82ac335d76ee734345a361350c48f9e760ea9302e9bf9583ffd1b281a",
+      "sha256": "70cba97380415fac22195e3c0b98485e69763ce5afeeacd3b3baea47133a8467",
+      "settingsPreserved": true
+    },
+    {
+      "file": "shanti/aum temple.aif",
+      "group": "Shanti 0.7 / Kali",
+      "source": "native-shanti-rc2/presets/shanti/aum temple.aif",
+      "sourceSHA256": "03898891f1038ebf482c3e5c38236a9595c499d6c8020823e829c51bfc3af46c",
+      "sha256": "b7598b04a7cb6101df3d27a7fd8982054aa3232235eae363a8cc5d1f00a99515",
+      "settingsPreserved": true
+    },
+    {
+      "file": "shanti/corde nue.aif",
+      "group": "Shanti 0.7 / Kali",
+      "source": "native-shanti-rc2/presets/shanti/corde nue.aif",
+      "sourceSHA256": "3168bc3f6bad468d11eb377abea7adc6f87b1e62f9ca742d376320f55966c8d3",
+      "sha256": "c7bcc497b932a3a4ac14c4988e5227db038f06c3a05679721949eb91968528c9",
+      "settingsPreserved": true
+    },
+    {
+      "file": "shanti/fil de soie.aif",
+      "group": "Shanti 0.7 / Kali",
+      "source": "native-shanti-rc2/presets/shanti/fil de soie.aif",
+      "sourceSHA256": "7fe8c4fe00e3b7ba4c1d2abdcae7f4a101599dfc0891ba3a37cc05b04ad42599",
+      "sha256": "eabe1a16c862727cac7bba8137db3b4ea4dc0285c0035c83385e415173e63327",
+      "settingsPreserved": true
+    },
+    {
+      "file": "shanti/harmonium hk.aif",
+      "group": "Shanti 0.7 / Kali",
+      "source": "native-shanti-rc2/presets/shanti/harmonium hk.aif",
+      "sourceSHA256": "a54830cf99cc83b8aaf182b0c1a4312ba942602dcd69081cd23f38e7db65cf6f",
+      "sha256": "e37a5d6a2028ae76973c90f7aa87ac7f100da6c852ffe9bfef4f59693fccd35b",
+      "settingsPreserved": true
+    },
+    {
+      "file": "shanti/mm velours.aif",
+      "group": "Shanti 0.7 / Kali",
+      "source": "native-shanti-rc2/presets/shanti/mm velours.aif",
+      "sourceSHA256": "24d27cbe6de509a4be89a426f719df470c44231ed06c87e9b2674dbd4c3e6fc5",
+      "sha256": "22519b2433f5675e42b354f8436cf193fee67680a249141320af25b644828b4c",
+      "settingsPreserved": true
+    },
+    {
+      "file": "shanti/velours hk.aif",
+      "group": "Shanti 0.7 / Kali",
+      "source": "native-shanti-rc2/presets/shanti/velours hk.aif",
+      "sourceSHA256": "50b5aa185cd7d84319074dd67fc1c0e5cf26fa7f75d6f3c2aa576fd7c54fff9b",
+      "sha256": "4b383ecae6136bcde13b524fe532259635e5d90b0262257ff5e819023c6c17a0",
+      "settingsPreserved": true
+    }
+  ]
+}

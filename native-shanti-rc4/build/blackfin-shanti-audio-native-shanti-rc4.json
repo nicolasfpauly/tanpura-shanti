@@ -1,0 +1,698 @@
+{
+  "engine": "native-shanti-rc4",
+  "dsp_sha256": "87dd92fafb276cecbbe4afb2504a3d03e828cbf5fc36cb4285319f1da7ca7011",
+  "source_hashes": {
+    "curation.h": "b689549b7d4138f500edc9edce9f9b31c57896df2d9fe7d6305995d06f2860ca",
+    "dsp_tables.h": "1e3fcbf569993cd0e2bda13638f9a9aea51bea16b5e11d49c282bcbce6376cc9",
+    "geometry.h": "105aba9728a573bf1abdb67d69695887b7671697f2a5890b5f6f9139e7882cf0",
+    "kolam.c": "c96d013359dd9fa79226e47ab04c417f0790e9fdfb3645475dd46f07ef9ad549",
+    "native_ui.h": "f876416128df06cc9d0725f554499db1db62e475f7bf93a47b67d75902a85655",
+    "om.h": "11fee11460fb73c1af662bd19e2219fb20b21c8517f508c6bef428cebb2a7569",
+    "sine.h": "19be250f53157a76ed2ffbc1de4d750319b6e8180024b887a14ed1d26d27aa84",
+    "tanpura.c": "87dd92fafb276cecbbe4afb2504a3d03e828cbf5fc36cb4285319f1da7ca7011",
+    "tanpura.h": "3710aaae531752eddce66973d14dbd09bf0ef0f7a5f9ea025ba02bbe27958ffb",
+    "vocal_tables.h": "b24bca932bea8685f7a083d4e0f735adab1f4befd8896412dc8a35c4c100fe8b"
+  },
+  "benchmark_elf_sha256": "8facbc338bd85e38758d2d832c9f1181a301382e5fd0ab043d1925235d0fbc1e",
+  "method": "op1emu Blackfin ISA interpreter lower bounds; no cache/SDRAM stalls, stock envelope/decimator/mixer/OS/graphics cost",
+  "physical_callback_cycles": 580498.866213152,
+  "sample_rate": 44100,
+  "output_frames": 64,
+  "rows": [
+    {
+      "case": "dry-min",
+      "knobs": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "notes": [
+        48
+      ],
+      "voices": 1,
+      "note_on_cycles": 115,
+      "cold_render_cycles": 47258,
+      "warm_mean_cycles": 33257,
+      "warm_max_cycles": 33918,
+      "retrigger_note_on_cycles": 108,
+      "retrigger_render_cycles": 46986,
+      "warm_audio_budget_percent": 5.84
+    },
+    {
+      "case": "dry-min",
+      "knobs": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "notes": [
+        48,
+        51,
+        55,
+        58,
+        62,
+        65
+      ],
+      "voices": 6,
+      "note_on_cycles": 610,
+      "cold_render_cycles": 263616,
+      "warm_mean_cycles": 198219,
+      "warm_max_cycles": 199272,
+      "retrigger_note_on_cycles": 603,
+      "retrigger_render_cycles": 263333,
+      "warm_audio_budget_percent": 34.33
+    },
+    {
+      "case": "dry-centre",
+      "knobs": [
+        16384,
+        16384,
+        16384,
+        0
+      ],
+      "notes": [
+        48
+      ],
+      "voices": 1,
+      "note_on_cycles": 115,
+      "cold_render_cycles": 47851,
+      "warm_mean_cycles": 33844,
+      "warm_max_cycles": 35291,
+      "retrigger_note_on_cycles": 108,
+      "retrigger_render_cycles": 47579,
+      "warm_audio_budget_percent": 6.08
+    },
+    {
+      "case": "dry-centre",
+      "knobs": [
+        16384,
+        16384,
+        16384,
+        0
+      ],
+      "notes": [
+        48,
+        51,
+        55,
+        58,
+        62,
+        65
+      ],
+      "voices": 6,
+      "note_on_cycles": 610,
+      "cold_render_cycles": 268842,
+      "warm_mean_cycles": 201633,
+      "warm_max_cycles": 204725,
+      "retrigger_note_on_cycles": 603,
+      "retrigger_render_cycles": 268565,
+      "warm_audio_budget_percent": 35.27
+    },
+    {
+      "case": "hybrid-A",
+      "knobs": [
+        16384,
+        16384,
+        0,
+        16384
+      ],
+      "notes": [
+        48
+      ],
+      "voices": 1,
+      "note_on_cycles": 115,
+      "cold_render_cycles": 61056,
+      "warm_mean_cycles": 47060,
+      "warm_max_cycles": 47449,
+      "retrigger_note_on_cycles": 108,
+      "retrigger_render_cycles": 60784,
+      "warm_audio_budget_percent": 8.17
+    },
+    {
+      "case": "hybrid-A",
+      "knobs": [
+        16384,
+        16384,
+        0,
+        16384
+      ],
+      "notes": [
+        48,
+        51,
+        55,
+        58,
+        62,
+        65
+      ],
+      "voices": 6,
+      "note_on_cycles": 610,
+      "cold_render_cycles": 346297,
+      "warm_mean_cycles": 281148,
+      "warm_max_cycles": 282025,
+      "retrigger_note_on_cycles": 603,
+      "retrigger_render_cycles": 346020,
+      "warm_audio_budget_percent": 48.58
+    },
+    {
+      "case": "hybrid-AU",
+      "knobs": [
+        16384,
+        16384,
+        16384,
+        16384
+      ],
+      "notes": [
+        48
+      ],
+      "voices": 1,
+      "note_on_cycles": 115,
+      "cold_render_cycles": 60985,
+      "warm_mean_cycles": 47042,
+      "warm_max_cycles": 47428,
+      "retrigger_note_on_cycles": 108,
+      "retrigger_render_cycles": 60713,
+      "warm_audio_budget_percent": 8.17
+    },
+    {
+      "case": "hybrid-AU",
+      "knobs": [
+        16384,
+        16384,
+        16384,
+        16384
+      ],
+      "notes": [
+        48,
+        51,
+        55,
+        58,
+        62,
+        65
+      ],
+      "voices": 6,
+      "note_on_cycles": 610,
+      "cold_render_cycles": 345871,
+      "warm_mean_cycles": 281079,
+      "warm_max_cycles": 281936,
+      "retrigger_note_on_cycles": 603,
+      "retrigger_render_cycles": 345528,
+      "warm_audio_budget_percent": 48.57
+    },
+    {
+      "case": "hybrid-MM",
+      "knobs": [
+        16384,
+        16384,
+        32767,
+        16384
+      ],
+      "notes": [
+        48
+      ],
+      "voices": 1,
+      "note_on_cycles": 115,
+      "cold_render_cycles": 51189,
+      "warm_mean_cycles": 37246,
+      "warm_max_cycles": 37615,
+      "retrigger_note_on_cycles": 108,
+      "retrigger_render_cycles": 50917,
+      "warm_audio_budget_percent": 6.48
+    },
+    {
+      "case": "hybrid-MM",
+      "knobs": [
+        16384,
+        16384,
+        32767,
+        16384
+      ],
+      "notes": [
+        48,
+        51,
+        55,
+        58,
+        62,
+        65
+      ],
+      "voices": 6,
+      "note_on_cycles": 610,
+      "cold_render_cycles": 286364,
+      "warm_mean_cycles": 222265,
+      "warm_max_cycles": 223123,
+      "retrigger_note_on_cycles": 603,
+      "retrigger_render_cycles": 286153,
+      "warm_audio_budget_percent": 38.44
+    },
+    {
+      "case": "chorus-A",
+      "knobs": [
+        32767,
+        32767,
+        0,
+        32767
+      ],
+      "notes": [
+        48
+      ],
+      "voices": 1,
+      "note_on_cycles": 115,
+      "cold_render_cycles": 60894,
+      "warm_mean_cycles": 47154,
+      "warm_max_cycles": 47733,
+      "retrigger_note_on_cycles": 108,
+      "retrigger_render_cycles": 60622,
+      "warm_audio_budget_percent": 8.22
+    },
+    {
+      "case": "chorus-A",
+      "knobs": [
+        32767,
+        32767,
+        0,
+        32767
+      ],
+      "notes": [
+        48,
+        51,
+        55,
+        58,
+        62,
+        65
+      ],
+      "voices": 6,
+      "note_on_cycles": 610,
+      "cold_render_cycles": 345142,
+      "warm_mean_cycles": 281815,
+      "warm_max_cycles": 283082,
+      "retrigger_note_on_cycles": 603,
+      "retrigger_render_cycles": 344865,
+      "warm_audio_budget_percent": 48.77
+    },
+    {
+      "case": "chorus-AU",
+      "knobs": [
+        32767,
+        32767,
+        16384,
+        32767
+      ],
+      "notes": [
+        48
+      ],
+      "voices": 1,
+      "note_on_cycles": 115,
+      "cold_render_cycles": 60889,
+      "warm_mean_cycles": 47130,
+      "warm_max_cycles": 47700,
+      "retrigger_note_on_cycles": 108,
+      "retrigger_render_cycles": 60617,
+      "warm_audio_budget_percent": 8.22
+    },
+    {
+      "case": "chorus-AU",
+      "knobs": [
+        32767,
+        32767,
+        16384,
+        32767
+      ],
+      "notes": [
+        48,
+        51,
+        55,
+        58,
+        62,
+        65
+      ],
+      "voices": 6,
+      "note_on_cycles": 610,
+      "cold_render_cycles": 345112,
+      "warm_mean_cycles": 281769,
+      "warm_max_cycles": 283049,
+      "retrigger_note_on_cycles": 603,
+      "retrigger_render_cycles": 344830,
+      "warm_audio_budget_percent": 48.76
+    },
+    {
+      "case": "chorus-MM",
+      "knobs": [
+        32767,
+        32767,
+        32767,
+        32767
+      ],
+      "notes": [
+        48
+      ],
+      "voices": 1,
+      "note_on_cycles": 115,
+      "cold_render_cycles": 52229,
+      "warm_mean_cycles": 38480,
+      "warm_max_cycles": 39051,
+      "retrigger_note_on_cycles": 108,
+      "retrigger_render_cycles": 51957,
+      "warm_audio_budget_percent": 6.73
+    },
+    {
+      "case": "chorus-MM",
+      "knobs": [
+        32767,
+        32767,
+        32767,
+        32767
+      ],
+      "notes": [
+        48,
+        51,
+        55,
+        58,
+        62,
+        65
+      ],
+      "voices": 6,
+      "note_on_cycles": 610,
+      "cold_render_cycles": 293147,
+      "warm_mean_cycles": 229717,
+      "warm_max_cycles": 230974,
+      "retrigger_note_on_cycles": 603,
+      "retrigger_render_cycles": 292870,
+      "warm_audio_budget_percent": 39.79
+    },
+    {
+      "case": "bright-small-body",
+      "knobs": [
+        32767,
+        0,
+        0,
+        32767
+      ],
+      "notes": [
+        48
+      ],
+      "voices": 1,
+      "note_on_cycles": 115,
+      "cold_render_cycles": 60894,
+      "warm_mean_cycles": 47170,
+      "warm_max_cycles": 47755,
+      "retrigger_note_on_cycles": 108,
+      "retrigger_render_cycles": 60622,
+      "warm_audio_budget_percent": 8.23
+    },
+    {
+      "case": "bright-small-body",
+      "knobs": [
+        32767,
+        0,
+        0,
+        32767
+      ],
+      "notes": [
+        48,
+        51,
+        55,
+        58,
+        62,
+        65
+      ],
+      "voices": 6,
+      "note_on_cycles": 610,
+      "cold_render_cycles": 345142,
+      "warm_mean_cycles": 281777,
+      "warm_max_cycles": 283100,
+      "retrigger_note_on_cycles": 603,
+      "retrigger_render_cycles": 344865,
+      "warm_audio_budget_percent": 48.77
+    },
+    {
+      "case": "dark-large-body",
+      "knobs": [
+        0,
+        32767,
+        32767,
+        32767
+      ],
+      "notes": [
+        48
+      ],
+      "voices": 1,
+      "note_on_cycles": 115,
+      "cold_render_cycles": 50667,
+      "warm_mean_cycles": 36998,
+      "warm_max_cycles": 37282,
+      "retrigger_note_on_cycles": 108,
+      "retrigger_render_cycles": 50395,
+      "warm_audio_budget_percent": 6.42
+    },
+    {
+      "case": "dark-large-body",
+      "knobs": [
+        0,
+        32767,
+        32767,
+        32767
+      ],
+      "notes": [
+        48,
+        51,
+        55,
+        58,
+        62,
+        65
+      ],
+      "voices": 6,
+      "note_on_cycles": 610,
+      "cold_render_cycles": 283584,
+      "warm_mean_cycles": 220767,
+      "warm_max_cycles": 221586,
+      "retrigger_note_on_cycles": 603,
+      "retrigger_render_cycles": 283307,
+      "warm_audio_budget_percent": 38.17
+    },
+    {
+      "case": "bass-chorus",
+      "knobs": [
+        32767,
+        32767,
+        0,
+        32767
+      ],
+      "notes": [
+        36
+      ],
+      "voices": 1,
+      "note_on_cycles": 115,
+      "cold_render_cycles": 69974,
+      "warm_mean_cycles": 47080,
+      "warm_max_cycles": 48000,
+      "retrigger_note_on_cycles": 108,
+      "retrigger_render_cycles": 69702,
+      "warm_audio_budget_percent": 8.27
+    },
+    {
+      "case": "bass-chorus",
+      "knobs": [
+        32767,
+        32767,
+        0,
+        32767
+      ],
+      "notes": [
+        36,
+        43,
+        48,
+        51,
+        55,
+        60
+      ],
+      "voices": 6,
+      "note_on_cycles": 610,
+      "cold_render_cycles": 367252,
+      "warm_mean_cycles": 281659,
+      "warm_max_cycles": 282854,
+      "retrigger_note_on_cycles": 603,
+      "retrigger_render_cycles": 366986,
+      "warm_audio_budget_percent": 48.73
+    },
+    {
+      "case": "treble-chorus",
+      "knobs": [
+        32767,
+        32767,
+        0,
+        32767
+      ],
+      "notes": [
+        72
+      ],
+      "voices": 1,
+      "note_on_cycles": 115,
+      "cold_render_cycles": 53427,
+      "warm_mean_cycles": 46366,
+      "warm_max_cycles": 46500,
+      "retrigger_note_on_cycles": 108,
+      "retrigger_render_cycles": 53155,
+      "warm_audio_budget_percent": 8.01
+    },
+    {
+      "case": "treble-chorus",
+      "knobs": [
+        32767,
+        32767,
+        0,
+        32767
+      ],
+      "notes": [
+        72,
+        75,
+        79,
+        82,
+        86,
+        89
+      ],
+      "voices": 6,
+      "note_on_cycles": 610,
+      "cold_render_cycles": 308519,
+      "warm_mean_cycles": 271691,
+      "warm_max_cycles": 272060,
+      "retrigger_note_on_cycles": 603,
+      "retrigger_render_cycles": 308242,
+      "warm_audio_budget_percent": 46.87
+    },
+    {
+      "case": "chorus-AU-MM-transition",
+      "knobs": [
+        32767,
+        32767,
+        21500,
+        32767
+      ],
+      "notes": [
+        48
+      ],
+      "voices": 1,
+      "note_on_cycles": 115,
+      "cold_render_cycles": 63859,
+      "warm_mean_cycles": 50131,
+      "warm_max_cycles": 50761,
+      "retrigger_note_on_cycles": 108,
+      "retrigger_render_cycles": 63587,
+      "warm_audio_budget_percent": 8.74
+    },
+    {
+      "case": "chorus-AU-MM-transition",
+      "knobs": [
+        32767,
+        32767,
+        21500,
+        32767
+      ],
+      "notes": [
+        48,
+        51,
+        55,
+        58,
+        62,
+        65
+      ],
+      "voices": 6,
+      "note_on_cycles": 610,
+      "cold_render_cycles": 362932,
+      "warm_mean_cycles": 299544,
+      "warm_max_cycles": 300821,
+      "retrigger_note_on_cycles": 603,
+      "retrigger_render_cycles": 362650,
+      "warm_audio_budget_percent": 51.82
+    },
+    {
+      "case": "alias-guard-boundary",
+      "knobs": [
+        32767,
+        32767,
+        0,
+        32767
+      ],
+      "notes": [
+        108
+      ],
+      "voices": 1,
+      "note_on_cycles": 115,
+      "cold_render_cycles": 49161,
+      "warm_mean_cycles": 43885,
+      "warm_max_cycles": 44135,
+      "retrigger_note_on_cycles": 108,
+      "retrigger_render_cycles": 48889,
+      "warm_audio_budget_percent": 7.6
+    },
+    {
+      "case": "alias-guard-boundary",
+      "knobs": [
+        32767,
+        32767,
+        0,
+        32767
+      ],
+      "notes": [
+        108,
+        109,
+        110,
+        111,
+        112,
+        113
+      ],
+      "voices": 6,
+      "note_on_cycles": 610,
+      "cold_render_cycles": 253288,
+      "warm_mean_cycles": 222067,
+      "warm_max_cycles": 223296,
+      "retrigger_note_on_cycles": 603,
+      "retrigger_render_cycles": 253011,
+      "warm_audio_budget_percent": 38.47
+    },
+    {
+      "case": "alias-guard-highest",
+      "knobs": [
+        32767,
+        32767,
+        32767,
+        32767
+      ],
+      "notes": [
+        122
+      ],
+      "voices": 1,
+      "note_on_cycles": 115,
+      "cold_render_cycles": 34536,
+      "warm_mean_cycles": 29710,
+      "warm_max_cycles": 29729,
+      "retrigger_note_on_cycles": 108,
+      "retrigger_render_cycles": 34286,
+      "warm_audio_budget_percent": 5.12
+    },
+    {
+      "case": "alias-guard-highest",
+      "knobs": [
+        32767,
+        32767,
+        32767,
+        32767
+      ],
+      "notes": [
+        122,
+        123,
+        124,
+        125,
+        126,
+        127
+      ],
+      "voices": 6,
+      "note_on_cycles": 610,
+      "cold_render_cycles": 205927,
+      "warm_mean_cycles": 176907,
+      "warm_max_cycles": 177019,
+      "retrigger_note_on_cycles": 603,
+      "retrigger_render_cycles": 205650,
+      "warm_audio_budget_percent": 30.49
+    }
+  ]
+}

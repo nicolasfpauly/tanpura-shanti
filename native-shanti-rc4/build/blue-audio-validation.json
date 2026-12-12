@@ -1,0 +1,545 @@
+{
+  "nativeDSP": true,
+  "hardwarePlayback": false,
+  "effects": "none; explicit independent host T2 envelopes",
+  "sourceSHA256": "87dd92fafb276cecbbe4afb2504a3d03e828cbf5fc36cb4285319f1da7ca7011",
+  "comparisons": [
+    {
+      "mode": "pluck",
+      "midpointPCMIdentical": true,
+      "spectralSpanDB": {
+        "before": 0.289,
+        "after": 9.475
+      },
+      "newEndpointRMSDifferenceDB": 1.587
+    },
+    {
+      "mode": "A",
+      "midpointPCMIdentical": true,
+      "spectralSpanDB": {
+        "before": 1.736,
+        "after": 11.283
+      },
+      "newEndpointRMSDifferenceDB": 6.583
+    },
+    {
+      "mode": "AU",
+      "midpointPCMIdentical": true,
+      "spectralSpanDB": {
+        "before": 0.653,
+        "after": 7.841
+      },
+      "newEndpointRMSDifferenceDB": 3.033
+    },
+    {
+      "mode": "MM",
+      "midpointPCMIdentical": true,
+      "spectralSpanDB": {
+        "before": 0.221,
+        "after": 50.25
+      },
+      "newEndpointRMSDifferenceDB": -1.042
+    }
+  ],
+  "highPitchAliasGuards": [
+    {
+      "midi": 111,
+      "fundamentalOverHalfRateAliasDB": 68.806
+    },
+    {
+      "midi": 114,
+      "fundamentalOverHalfRateAliasDB": 66.952
+    },
+    {
+      "midi": 120,
+      "fundamentalOverHalfRateAliasDB": 85.778
+    },
+    {
+      "midi": 127,
+      "fundamentalOverHalfRateAliasDB": 85.778
+    }
+  ],
+  "sixVoiceSweep": "/Users/nicolasfranckpauly/Documents/ChatGPT/\ud83e\uddea Creative Lab/Tanpura-Shanti/native-shanti-rc4/audio/03-accord-bleu-aller-retour.wav peak=8290 rms=1557.611 dc=0.201 maxjump=1020 clipped=0 samples=529200",
+  "results": [
+    {
+      "version": "before",
+      "mode": "pluck",
+      "blue": 0,
+      "metrics": {
+        "upperToFundamentalDB": -14.899,
+        "rmsDBFS": -25.827,
+        "pitchCents": -0.317
+      },
+      "peak": 4555,
+      "rendererStats": "/Users/nicolasfranckpauly/Documents/ChatGPT/\ud83e\uddea Creative Lab/Tanpura-Shanti/native-shanti-rc4/build/blue-audio/before-pluck-0.wav peak=4555 rms=873.066 dc=-0.956 maxjump=193 clipped=0 samples=176400"
+    },
+    {
+      "version": "before",
+      "mode": "pluck",
+      "blue": 8192,
+      "metrics": {
+        "upperToFundamentalDB": -14.785,
+        "rmsDBFS": -25.994,
+        "pitchCents": -0.417
+      },
+      "peak": 4590,
+      "rendererStats": "/Users/nicolasfranckpauly/Documents/ChatGPT/\ud83e\uddea Creative Lab/Tanpura-Shanti/native-shanti-rc4/build/blue-audio/before-pluck-8192.wav peak=4590 rms=856.698 dc=-1.016 maxjump=210 clipped=0 samples=176400"
+    },
+    {
+      "version": "before",
+      "mode": "pluck",
+      "blue": 16384,
+      "metrics": {
+        "upperToFundamentalDB": -14.7,
+        "rmsDBFS": -26.214,
+        "pitchCents": -0.507
+      },
+      "peak": 4590,
+      "rendererStats": "/Users/nicolasfranckpauly/Documents/ChatGPT/\ud83e\uddea Creative Lab/Tanpura-Shanti/native-shanti-rc4/build/blue-audio/before-pluck-16384.wav peak=4590 rms=837.587 dc=-1.076 maxjump=221 clipped=0 samples=176400"
+    },
+    {
+      "version": "before",
+      "mode": "pluck",
+      "blue": 24576,
+      "metrics": {
+        "upperToFundamentalDB": -14.645,
+        "rmsDBFS": -26.488,
+        "pitchCents": -0.59
+      },
+      "peak": 4590,
+      "rendererStats": "/Users/nicolasfranckpauly/Documents/ChatGPT/\ud83e\uddea Creative Lab/Tanpura-Shanti/native-shanti-rc4/build/blue-audio/before-pluck-24576.wav peak=4590 rms=815.814 dc=-1.129 maxjump=230 clipped=0 samples=176400"
+    },
+    {
+      "version": "before",
+      "mode": "pluck",
+      "blue": 32767,
+      "metrics": {
+        "upperToFundamentalDB": -14.61,
+        "rmsDBFS": -26.803,
+        "pitchCents": -0.664
+      },
+      "peak": 4590,
+      "rendererStats": "/Users/nicolasfranckpauly/Documents/ChatGPT/\ud83e\uddea Creative Lab/Tanpura-Shanti/native-shanti-rc4/build/blue-audio/before-pluck-32767.wav peak=4590 rms=792.391 dc=-1.178 maxjump=235 clipped=0 samples=176400"
+    },
+    {
+      "version": "before",
+      "mode": "A",
+      "blue": 0,
+      "metrics": {
+        "upperToFundamentalDB": 7.63,
+        "rmsDBFS": -35.304,
+        "pitchCents": 0.41
+      },
+      "peak": 1903,
+      "rendererStats": "/Users/nicolasfranckpauly/Documents/ChatGPT/\ud83e\uddea Creative Lab/Tanpura-Shanti/native-shanti-rc4/build/blue-audio/before-A-0.wav peak=1903 rms=480.809 dc=-0.154 maxjump=204 clipped=0 samples=176400"
+    },
+    {
+      "version": "before",
+      "mode": "A",
+      "blue": 8192,
+      "metrics": {
+        "upperToFundamentalDB": 8.148,
+        "rmsDBFS": -34.852,
+        "pitchCents": 0.425
+      },
+      "peak": 2025,
+      "rendererStats": "/Users/nicolasfranckpauly/Documents/ChatGPT/\ud83e\uddea Creative Lab/Tanpura-Shanti/native-shanti-rc4/build/blue-audio/before-A-8192.wav peak=2025 rms=505.479 dc=-0.185 maxjump=220 clipped=0 samples=176400"
+    },
+    {
+      "version": "before",
+      "mode": "A",
+      "blue": 16384,
+      "metrics": {
+        "upperToFundamentalDB": 8.602,
+        "rmsDBFS": -34.418,
+        "pitchCents": 0.438
+      },
+      "peak": 2145,
+      "rendererStats": "/Users/nicolasfranckpauly/Documents/ChatGPT/\ud83e\uddea Creative Lab/Tanpura-Shanti/native-shanti-rc4/build/blue-audio/before-A-16384.wav peak=2145 rms=530.289 dc=-0.208 maxjump=235 clipped=0 samples=176400"
+    },
+    {
+      "version": "before",
+      "mode": "A",
+      "blue": 24576,
+      "metrics": {
+        "upperToFundamentalDB": 9.007,
+        "rmsDBFS": -34.003,
+        "pitchCents": 0.449
+      },
+      "peak": 2266,
+      "rendererStats": "/Users/nicolasfranckpauly/Documents/ChatGPT/\ud83e\uddea Creative Lab/Tanpura-Shanti/native-shanti-rc4/build/blue-audio/before-A-24576.wav peak=2266 rms=555.188 dc=-0.234 maxjump=249 clipped=0 samples=176400"
+    },
+    {
+      "version": "before",
+      "mode": "A",
+      "blue": 32767,
+      "metrics": {
+        "upperToFundamentalDB": 9.366,
+        "rmsDBFS": -33.604,
+        "pitchCents": 0.457
+      },
+      "peak": 2391,
+      "rendererStats": "/Users/nicolasfranckpauly/Documents/ChatGPT/\ud83e\uddea Creative Lab/Tanpura-Shanti/native-shanti-rc4/build/blue-audio/before-A-32767.wav peak=2391 rms=580.148 dc=-0.256 maxjump=264 clipped=0 samples=176400"
+    },
+    {
+      "version": "before",
+      "mode": "AU",
+      "blue": 0,
+      "metrics": {
+        "upperToFundamentalDB": 8.294,
+        "rmsDBFS": -29.865,
+        "pitchCents": 0.532
+      },
+      "peak": 3057,
+      "rendererStats": "/Users/nicolasfranckpauly/Documents/ChatGPT/\ud83e\uddea Creative Lab/Tanpura-Shanti/native-shanti-rc4/build/blue-audio/before-AU-0.wav peak=3057 rms=900.689 dc=-0.164 maxjump=201 clipped=0 samples=176400"
+    },
+    {
+      "version": "before",
+      "mode": "AU",
+      "blue": 8192,
+      "metrics": {
+        "upperToFundamentalDB": 8.504,
+        "rmsDBFS": -29.41,
+        "pitchCents": 0.528
+      },
+      "peak": 3226,
+      "rendererStats": "/Users/nicolasfranckpauly/Documents/ChatGPT/\ud83e\uddea Creative Lab/Tanpura-Shanti/native-shanti-rc4/build/blue-audio/before-AU-8192.wav peak=3226 rms=947.772 dc=-0.193 maxjump=215 clipped=0 samples=176400"
+    },
+    {
+      "version": "before",
+      "mode": "AU",
+      "blue": 16384,
+      "metrics": {
+        "upperToFundamentalDB": 8.678,
+        "rmsDBFS": -28.977,
+        "pitchCents": 0.523
+      },
+      "peak": 3393,
+      "rendererStats": "/Users/nicolasfranckpauly/Documents/ChatGPT/\ud83e\uddea Creative Lab/Tanpura-Shanti/native-shanti-rc4/build/blue-audio/before-AU-16384.wav peak=3393 rms=994.991 dc=-0.219 maxjump=229 clipped=0 samples=176400"
+    },
+    {
+      "version": "before",
+      "mode": "AU",
+      "blue": 24576,
+      "metrics": {
+        "upperToFundamentalDB": 8.824,
+        "rmsDBFS": -28.564,
+        "pitchCents": 0.518
+      },
+      "peak": 3554,
+      "rendererStats": "/Users/nicolasfranckpauly/Documents/ChatGPT/\ud83e\uddea Creative Lab/Tanpura-Shanti/native-shanti-rc4/build/blue-audio/before-AU-24576.wav peak=3554 rms=1042.339 dc=-0.246 maxjump=244 clipped=0 samples=176400"
+    },
+    {
+      "version": "before",
+      "mode": "AU",
+      "blue": 32767,
+      "metrics": {
+        "upperToFundamentalDB": 8.947,
+        "rmsDBFS": -28.17,
+        "pitchCents": 0.511
+      },
+      "peak": 3700,
+      "rendererStats": "/Users/nicolasfranckpauly/Documents/ChatGPT/\ud83e\uddea Creative Lab/Tanpura-Shanti/native-shanti-rc4/build/blue-audio/before-AU-32767.wav peak=3700 rms=1089.683 dc=-0.271 maxjump=258 clipped=0 samples=176400"
+    },
+    {
+      "version": "before",
+      "mode": "MM",
+      "blue": 0,
+      "metrics": {
+        "upperToFundamentalDB": -23.083,
+        "rmsDBFS": -23.78,
+        "pitchCents": 0.006
+      },
+      "peak": 3312,
+      "rendererStats": "/Users/nicolasfranckpauly/Documents/ChatGPT/\ud83e\uddea Creative Lab/Tanpura-Shanti/native-shanti-rc4/build/blue-audio/before-MM-0.wav peak=3312 rms=1766.966 dc=-0.242 maxjump=98 clipped=0 samples=176400"
+    },
+    {
+      "version": "before",
+      "mode": "MM",
+      "blue": 8192,
+      "metrics": {
+        "upperToFundamentalDB": -23.023,
+        "rmsDBFS": -23.787,
+        "pitchCents": 0.006
+      },
+      "peak": 3311,
+      "rendererStats": "/Users/nicolasfranckpauly/Documents/ChatGPT/\ud83e\uddea Creative Lab/Tanpura-Shanti/native-shanti-rc4/build/blue-audio/before-MM-8192.wav peak=3311 rms=1765.776 dc=-0.262 maxjump=99 clipped=0 samples=176400"
+    },
+    {
+      "version": "before",
+      "mode": "MM",
+      "blue": 16384,
+      "metrics": {
+        "upperToFundamentalDB": -22.967,
+        "rmsDBFS": -23.793,
+        "pitchCents": 0.006
+      },
+      "peak": 3309,
+      "rendererStats": "/Users/nicolasfranckpauly/Documents/ChatGPT/\ud83e\uddea Creative Lab/Tanpura-Shanti/native-shanti-rc4/build/blue-audio/before-MM-16384.wav peak=3309 rms=1764.676 dc=-0.280 maxjump=99 clipped=0 samples=176400"
+    },
+    {
+      "version": "before",
+      "mode": "MM",
+      "blue": 24576,
+      "metrics": {
+        "upperToFundamentalDB": -22.913,
+        "rmsDBFS": -23.797,
+        "pitchCents": 0.006
+      },
+      "peak": 3305,
+      "rendererStats": "/Users/nicolasfranckpauly/Documents/ChatGPT/\ud83e\uddea Creative Lab/Tanpura-Shanti/native-shanti-rc4/build/blue-audio/before-MM-24576.wav peak=3305 rms=1763.644 dc=-0.297 maxjump=100 clipped=0 samples=176400"
+    },
+    {
+      "version": "before",
+      "mode": "MM",
+      "blue": 32767,
+      "metrics": {
+        "upperToFundamentalDB": -22.862,
+        "rmsDBFS": -23.8,
+        "pitchCents": 0.006
+      },
+      "peak": 3301,
+      "rendererStats": "/Users/nicolasfranckpauly/Documents/ChatGPT/\ud83e\uddea Creative Lab/Tanpura-Shanti/native-shanti-rc4/build/blue-audio/before-MM-32767.wav peak=3301 rms=1762.730 dc=-0.313 maxjump=100 clipped=0 samples=176400"
+    },
+    {
+      "version": "after",
+      "mode": "pluck",
+      "blue": 0,
+      "metrics": {
+        "upperToFundamentalDB": -23.532,
+        "rmsDBFS": -27.586,
+        "pitchCents": -0.022
+      },
+      "peak": 3787,
+      "rendererStats": "/Users/nicolasfranckpauly/Documents/ChatGPT/\ud83e\uddea Creative Lab/Tanpura-Shanti/native-shanti-rc4/build/blue-audio/after-pluck-0.wav peak=3787 rms=707.826 dc=-0.670 maxjump=275 clipped=0 samples=176400"
+    },
+    {
+      "version": "after",
+      "mode": "pluck",
+      "blue": 8192,
+      "metrics": {
+        "upperToFundamentalDB": -16.363,
+        "rmsDBFS": -26.324,
+        "pitchCents": -0.3
+      },
+      "peak": 4451,
+      "rendererStats": "/Users/nicolasfranckpauly/Documents/ChatGPT/\ud83e\uddea Creative Lab/Tanpura-Shanti/native-shanti-rc4/build/blue-audio/after-pluck-8192.wav peak=4451 rms=824.825 dc=-0.934 maxjump=306 clipped=0 samples=176400"
+    },
+    {
+      "version": "after",
+      "mode": "pluck",
+      "blue": 16384,
+      "metrics": {
+        "upperToFundamentalDB": -14.7,
+        "rmsDBFS": -26.214,
+        "pitchCents": -0.507
+      },
+      "peak": 4590,
+      "rendererStats": "/Users/nicolasfranckpauly/Documents/ChatGPT/\ud83e\uddea Creative Lab/Tanpura-Shanti/native-shanti-rc4/build/blue-audio/after-pluck-16384.wav peak=4590 rms=837.587 dc=-1.076 maxjump=221 clipped=0 samples=176400"
+    },
+    {
+      "version": "after",
+      "mode": "pluck",
+      "blue": 24576,
+      "metrics": {
+        "upperToFundamentalDB": -14.335,
+        "rmsDBFS": -25.998,
+        "pitchCents": -0.617
+      },
+      "peak": 4590,
+      "rendererStats": "/Users/nicolasfranckpauly/Documents/ChatGPT/\ud83e\uddea Creative Lab/Tanpura-Shanti/native-shanti-rc4/build/blue-audio/after-pluck-24576.wav peak=4590 rms=853.393 dc=-1.329 maxjump=264 clipped=0 samples=176400"
+    },
+    {
+      "version": "after",
+      "mode": "pluck",
+      "blue": 32767,
+      "metrics": {
+        "upperToFundamentalDB": -14.057,
+        "rmsDBFS": -25.999,
+        "pitchCents": -0.69
+      },
+      "peak": 4590,
+      "rendererStats": "/Users/nicolasfranckpauly/Documents/ChatGPT/\ud83e\uddea Creative Lab/Tanpura-Shanti/native-shanti-rc4/build/blue-audio/after-pluck-32767.wav peak=4590 rms=852.379 dc=-1.617 maxjump=297 clipped=0 samples=176400"
+    },
+    {
+      "version": "after",
+      "mode": "A",
+      "blue": 0,
+      "metrics": {
+        "upperToFundamentalDB": 0.798,
+        "rmsDBFS": -38.924,
+        "pitchCents": 0.392
+      },
+      "peak": 1255,
+      "rendererStats": "/Users/nicolasfranckpauly/Documents/ChatGPT/\ud83e\uddea Creative Lab/Tanpura-Shanti/native-shanti-rc4/build/blue-audio/after-A-0.wav peak=1255 rms=329.102 dc=-0.062 maxjump=82 clipped=0 samples=176400"
+    },
+    {
+      "version": "after",
+      "mode": "A",
+      "blue": 8192,
+      "metrics": {
+        "upperToFundamentalDB": 7.48,
+        "rmsDBFS": -34.931,
+        "pitchCents": 0.444
+      },
+      "peak": 2014,
+      "rendererStats": "/Users/nicolasfranckpauly/Documents/ChatGPT/\ud83e\uddea Creative Lab/Tanpura-Shanti/native-shanti-rc4/build/blue-audio/after-A-8192.wav peak=2014 rms=501.153 dc=-0.137 maxjump=195 clipped=0 samples=176400"
+    },
+    {
+      "version": "after",
+      "mode": "A",
+      "blue": 16384,
+      "metrics": {
+        "upperToFundamentalDB": 8.602,
+        "rmsDBFS": -34.418,
+        "pitchCents": 0.438
+      },
+      "peak": 2145,
+      "rendererStats": "/Users/nicolasfranckpauly/Documents/ChatGPT/\ud83e\uddea Creative Lab/Tanpura-Shanti/native-shanti-rc4/build/blue-audio/after-A-16384.wav peak=2145 rms=530.289 dc=-0.208 maxjump=235 clipped=0 samples=176400"
+    },
+    {
+      "version": "after",
+      "mode": "A",
+      "blue": 24576,
+      "metrics": {
+        "upperToFundamentalDB": 8.272,
+        "rmsDBFS": -34.944,
+        "pitchCents": 0.416
+      },
+      "peak": 2045,
+      "rendererStats": "/Users/nicolasfranckpauly/Documents/ChatGPT/\ud83e\uddea Creative Lab/Tanpura-Shanti/native-shanti-rc4/build/blue-audio/after-A-24576.wav peak=2045 rms=502.881 dc=-0.286 maxjump=229 clipped=0 samples=176400"
+    },
+    {
+      "version": "after",
+      "mode": "A",
+      "blue": 32767,
+      "metrics": {
+        "upperToFundamentalDB": 12.081,
+        "rmsDBFS": -32.341,
+        "pitchCents": 0.433
+      },
+      "peak": 2655,
+      "rendererStats": "/Users/nicolasfranckpauly/Documents/ChatGPT/\ud83e\uddea Creative Lab/Tanpura-Shanti/native-shanti-rc4/build/blue-audio/after-A-32767.wav peak=2655 rms=668.740 dc=-0.402 maxjump=345 clipped=0 samples=176400"
+    },
+    {
+      "version": "after",
+      "mode": "AU",
+      "blue": 0,
+      "metrics": {
+        "upperToFundamentalDB": 3.597,
+        "rmsDBFS": -31.511,
+        "pitchCents": 0.417
+      },
+      "peak": 2349,
+      "rendererStats": "/Users/nicolasfranckpauly/Documents/ChatGPT/\ud83e\uddea Creative Lab/Tanpura-Shanti/native-shanti-rc4/build/blue-audio/after-AU-0.wav peak=2349 rms=755.436 dc=-0.071 maxjump=109 clipped=0 samples=176400"
+    },
+    {
+      "version": "after",
+      "mode": "AU",
+      "blue": 8192,
+      "metrics": {
+        "upperToFundamentalDB": 7.971,
+        "rmsDBFS": -28.897,
+        "pitchCents": 0.503
+      },
+      "peak": 3358,
+      "rendererStats": "/Users/nicolasfranckpauly/Documents/ChatGPT/\ud83e\uddea Creative Lab/Tanpura-Shanti/native-shanti-rc4/build/blue-audio/after-AU-8192.wav peak=3358 rms=1008.308 dc=-0.165 maxjump=191 clipped=0 samples=176400"
+    },
+    {
+      "version": "after",
+      "mode": "AU",
+      "blue": 16384,
+      "metrics": {
+        "upperToFundamentalDB": 8.678,
+        "rmsDBFS": -28.977,
+        "pitchCents": 0.523
+      },
+      "peak": 3393,
+      "rendererStats": "/Users/nicolasfranckpauly/Documents/ChatGPT/\ud83e\uddea Creative Lab/Tanpura-Shanti/native-shanti-rc4/build/blue-audio/after-AU-16384.wav peak=3393 rms=994.991 dc=-0.219 maxjump=229 clipped=0 samples=176400"
+    },
+    {
+      "version": "after",
+      "mode": "AU",
+      "blue": 24576,
+      "metrics": {
+        "upperToFundamentalDB": 8.623,
+        "rmsDBFS": -29.698,
+        "pitchCents": 0.532
+      },
+      "peak": 3159,
+      "rendererStats": "/Users/nicolasfranckpauly/Documents/ChatGPT/\ud83e\uddea Creative Lab/Tanpura-Shanti/native-shanti-rc4/build/blue-audio/after-AU-24576.wav peak=3159 rms=916.319 dc=-0.282 maxjump=225 clipped=0 samples=176400"
+    },
+    {
+      "version": "after",
+      "mode": "AU",
+      "blue": 32767,
+      "metrics": {
+        "upperToFundamentalDB": 11.438,
+        "rmsDBFS": -28.478,
+        "pitchCents": 0.607
+      },
+      "peak": 3767,
+      "rendererStats": "/Users/nicolasfranckpauly/Documents/ChatGPT/\ud83e\uddea Creative Lab/Tanpura-Shanti/native-shanti-rc4/build/blue-audio/after-AU-32767.wav peak=3767 rms=1044.337 dc=-0.355 maxjump=322 clipped=0 samples=176400"
+    },
+    {
+      "version": "after",
+      "mode": "MM",
+      "blue": 0,
+      "metrics": {
+        "upperToFundamentalDB": -56.525,
+        "rmsDBFS": -22.955,
+        "pitchCents": 0.007
+      },
+      "peak": 3382,
+      "rendererStats": "/Users/nicolasfranckpauly/Documents/ChatGPT/\ud83e\uddea Creative Lab/Tanpura-Shanti/native-shanti-rc4/build/blue-audio/after-MM-0.wav peak=3382 rms=1939.564 dc=-0.180 maxjump=72 clipped=0 samples=176400"
+    },
+    {
+      "version": "after",
+      "mode": "MM",
+      "blue": 8192,
+      "metrics": {
+        "upperToFundamentalDB": -29.003,
+        "rmsDBFS": -23.375,
+        "pitchCents": 0.006
+      },
+      "peak": 3301,
+      "rendererStats": "/Users/nicolasfranckpauly/Documents/ChatGPT/\ud83e\uddea Creative Lab/Tanpura-Shanti/native-shanti-rc4/build/blue-audio/after-MM-8192.wav peak=3301 rms=1849.859 dc=-0.234 maxjump=86 clipped=0 samples=176400"
+    },
+    {
+      "version": "after",
+      "mode": "MM",
+      "blue": 16384,
+      "metrics": {
+        "upperToFundamentalDB": -22.967,
+        "rmsDBFS": -23.793,
+        "pitchCents": 0.006
+      },
+      "peak": 3309,
+      "rendererStats": "/Users/nicolasfranckpauly/Documents/ChatGPT/\ud83e\uddea Creative Lab/Tanpura-Shanti/native-shanti-rc4/build/blue-audio/after-MM-16384.wav peak=3309 rms=1764.676 dc=-0.280 maxjump=99 clipped=0 samples=176400"
+    },
+    {
+      "version": "after",
+      "mode": "MM",
+      "blue": 24576,
+      "metrics": {
+        "upperToFundamentalDB": -11.083,
+        "rmsDBFS": -23.977,
+        "pitchCents": 0.007
+      },
+      "peak": 3614,
+      "rendererStats": "/Users/nicolasfranckpauly/Documents/ChatGPT/\ud83e\uddea Creative Lab/Tanpura-Shanti/native-shanti-rc4/build/blue-audio/after-MM-24576.wav peak=3614 rms=1728.967 dc=-0.334 maxjump=174 clipped=0 samples=176400"
+    },
+    {
+      "version": "after",
+      "mode": "MM",
+      "blue": 32767,
+      "metrics": {
+        "upperToFundamentalDB": -6.275,
+        "rmsDBFS": -23.997,
+        "pitchCents": 0.008
+      },
+      "peak": 4072,
+      "rendererStats": "/Users/nicolasfranckpauly/Documents/ChatGPT/\ud83e\uddea Creative Lab/Tanpura-Shanti/native-shanti-rc4/build/blue-audio/after-MM-32767.wav peak=4072 rms=1725.130 dc=-0.417 maxjump=227 clipped=0 samples=176400"
+    }
+  ]
+}

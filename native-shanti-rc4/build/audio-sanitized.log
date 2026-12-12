@@ -1,0 +1,41 @@
+Bounded Q15 multiply: 1048576 signed-input comparisons passed.
+corner-0 peak=13716 rms=1840.278 dc=-4.509 maxjump=575 clipped=0 samples=79380
+corner-1 peak=18793 rms=2728.579 dc=-10.289 maxjump=1380 clipped=0 samples=79380
+corner-2 peak=13861 rms=2085.143 dc=-4.491 maxjump=579 clipped=0 samples=79380
+corner-3 peak=18926 rms=3059.989 dc=-10.870 maxjump=1384 clipped=0 samples=79380
+corner-4 peak=13672 rms=1836.461 dc=-4.391 maxjump=572 clipped=0 samples=79380
+corner-5 peak=18066 rms=2682.891 dc=-9.381 maxjump=1387 clipped=0 samples=79380
+corner-6 peak=13813 rms=2081.147 dc=-4.369 maxjump=579 clipped=0 samples=79380
+corner-7 peak=18328 rms=3024.188 dc=-9.533 maxjump=1384 clipped=0 samples=79380
+corner-8 peak=4458 rms=1078.750 dc=-0.360 maxjump=338 clipped=0 samples=79380
+corner-9 peak=10523 rms=2733.173 dc=-4.630 maxjump=1339 clipped=0 samples=79380
+corner-10 peak=5561 rms=1179.922 dc=-0.608 maxjump=355 clipped=0 samples=79380
+corner-11 peak=11459 rms=2390.134 dc=-4.533 maxjump=1122 clipped=0 samples=79380
+corner-12 peak=18248 rms=4984.396 dc=1.393 maxjump=627 clipped=0 samples=79380
+corner-13 peak=19959 rms=4569.617 dc=-3.598 maxjump=1650 clipped=0 samples=79380
+corner-14 peak=18237 rms=4983.349 dc=1.389 maxjump=625 clipped=0 samples=79380
+corner-15 peak=19896 rms=4565.310 dc=-3.616 maxjump=1643 clipped=0 samples=79380
+pitch-0 peak=3827 rms=556.784 dc=-5.329 maxjump=245 clipped=0 samples=66150
+pitch-12 peak=3827 rms=556.784 dc=-5.329 maxjump=245 clipped=0 samples=66150
+pitch-24 peak=3677 rms=641.956 dc=-2.753 maxjump=252 clipped=0 samples=66150
+pitch-36 peak=3830 rms=910.340 dc=-0.460 maxjump=283 clipped=0 samples=66150
+pitch-48 peak=3655 rms=1087.533 dc=-0.280 maxjump=301 clipped=0 samples=66150
+pitch-60 peak=4030 rms=1671.896 dc=-0.499 maxjump=252 clipped=0 samples=66150
+pitch-72 peak=1737 rms=720.168 dc=-0.880 maxjump=283 clipped=0 samples=66150
+pitch-84 peak=1477 rms=697.667 dc=-0.805 maxjump=316 clipped=0 samples=66150
+pitch-96 peak=1358 rms=640.199 dc=-0.163 maxjump=432 clipped=0 samples=66150
+pitch-108 peak=370 rms=136.986 dc=-0.255 maxjump=193 clipped=0 samples=66150
+pitch-111 peak=2700 rms=1768.327 dc=-0.235 maxjump=1951 clipped=0 samples=66150
+pitch-114 peak=2600 rms=1649.543 dc=-0.088 maxjump=2232 clipped=0 samples=66150
+pitch-120 peak=2397 rms=1381.608 dc=0.149 maxjump=2716 clipped=0 samples=66150
+pitch-127 peak=2397 rms=1381.608 dc=0.149 maxjump=2716 clipped=0 samples=66150
+pitch-midred-111 peak=1354 rms=883.622 dc=-0.367 maxjump=975 clipped=0 samples=66150
+pitch-midred-114 peak=1300 rms=824.247 dc=-0.020 maxjump=1116 clipped=0 samples=66150
+pitch-midred-120 peak=1215 rms=690.324 dc=0.659 maxjump=1357 clipped=0 samples=66150
+pitch-midred-127 peak=1215 rms=690.324 dc=0.659 maxjump=1357 clipped=0 samples=66150
+six-note-unison peak=28739 rms=13689.128 dc=1.386 maxjump=1604 clipped=0 samples=132300
+voice-isolation differences=0 largest=0
+Held A, AU and M at full red; a 25–75% white sweep traverses all three.
+independent-release later-note-rms=775.981/764.259
+continuous-knob-ramp peak=17144 rms=2720.153 dc=-0.801 maxjump=1196 clipped=0 samples=529200
+Shanti native audio: corners, independent voices/release and knob ramps passed.
