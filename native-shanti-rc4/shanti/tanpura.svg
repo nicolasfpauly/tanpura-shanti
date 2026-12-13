@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="160" viewBox="0 0 320 160"><g id="static-art"><g id="hand" transform="translate(22 19.3007)" fill="none"><path d="M0.9342 6.5036L9.2001 5.7753L22.7284 0.9308C24.4194 0.4694 26.1105 0.7001 27.8015 1.6228L37.9477 6.4673C39.0751 6.9287 39.6388 7.8515 39.6388 9.2356L43.8664 16.1563C44.4301 17.5405 43.8664 18.2325 42.1753 18.2325C41.048 18.2325 40.2025 17.7712 39.6388 16.8484L34.5657 12.0039L27.8015 9.2356L25.2649 11.3118L32.0291 14.7722C33.7201 16.1563 34.002 17.3098 32.8746 18.2325L21.8829 17.5405L11.7366 15.4643L0.0414 16.1563" stroke-width="1.4" stroke="#F1F2F0" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+</g><g id="rice-bowl" transform="translate(39.115 63.4559)" fill="none"><path d="M4.6923 4.8744C6.6199 1.1638 8.7885 1.6276 11.198 6.2659C12.6438 2.5553 14.5714 2.7872 16.9809 6.9616C18.9086 2.7872 21.0772 2.5553 23.4867 6.2659C25.4143 3.0191 27.342 2.5553 29.2696 4.8744" stroke-width="1.4" stroke="#F1F2F0" fill="none" stroke-linecap="round" stroke-linejoin="round" /><path d="M1.078 0.7H32.8839C30.4744 7.1935 25.1734 10.4403 16.9809 10.4403C9.2704 10.4403 3.9694 7.1935 1.078 0.7Z" stroke-width="1.4" stroke="#F1F2F0" fill="none" stroke-linecap="round" stroke-linejoin="round" /></g><g id="lamp-base" transform="translate(266.95 139.45)" fill="none"><g>
+<path d="M2.05 0.5501L0.55 3.4501H12.05L10.55 0.5501" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" stroke="white" fill="none" />
+</g>
+</g><g id="lamp-bowl" transform="translate(258.25 127.95)" fill="none"><g>
+<path d="M0.5501 3.05C7.7501 4.55 18.7501 4.55 23.7501 2.55L30.9501 0.55L27.7501 5.55C24.7501 10.05 20.7501 12.05 14.7501 12.05C7.7501 12.05 2.7501 9.05 0.5501 3.05Z" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" stroke="white" fill="none" />
+<path d="M0.5501 3.05C7.7501 7.05 20.7501 7.55 27.7501 5.55" stroke-width="1.1" stroke-linecap="round" stroke="white" fill="none" stroke-linejoin="round" />
+</g>
+</g><g id="lamp-wick" transform="translate(284.95 126.95)" fill="none"><g>
+<path d="M0.5501 3.0501L1.0501 0.5501" stroke-width="1.1" stroke-linecap="round" stroke="white" fill="none" stroke-linejoin="round" />
+</g>
+</g><path d="M244 22H298.0658V40.0219H244Z" fill="#19db8b" /></g><g id="live-art"><g id="lamp-flame" transform="translate(281.76 112)" fill="none"><g>
+<path d="M3.2402 0C3.0402 5 7.2402 7.5 6.7402 11C6.4402 13.2 5.2402 14.3 3.5402 14.3C1.1402 14.3 -0.2598 12.6 0.0402 10.2C0.3402 6.8 2.4402 4.5 3.2402 0Z" fill="#FF0000" id="flame-fill" />
+</g>
+</g></g></svg>

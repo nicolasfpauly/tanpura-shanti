@@ -1,0 +1,10 @@
+SHANTI — 28 PRESETS
+
+Tous les presets sont réunis dans le dossier shanti et référencent le nouveau moteur shanti.knl.
+8 presets récents (dont les nappes avec Kali) + 20 presets historiques.
+
+Ce sont les presets d’origine fournis pendant le projet, pas un export de tes éventuelles modifications enregistrées sur l’instrument. Tous leurs réglages audio sont conservés ; seul le nom du moteur a été converti.
+
+Importer les fichiers AIF avec HK Workshop, ou copier le dossier shanti dans synth en mode disque USB, puis éjecter normalement. Tu peux choisir lesquels garder et nettoyer les anciens dossiers toi-même.
+
+Le moteur doit être installé sous plugins/shanti.knl. Le fichier utilise le blanc visuel inversé ; sa course audio reste identique. Kali doit être disponible sur l’instrument pour les presets concernés.

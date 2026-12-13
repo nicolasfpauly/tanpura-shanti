@@ -1,0 +1,9 @@
+# Keep portable evidence, not local executables, raw probes or device inventories.
+build/*
+!build/validation.json
+!build/blue-audio-validation.json
+!build/audio-sanitized.log
+!build/blackfin-shanti-audio-native-shanti-rc3.json
+!build/blackfin-shanti-audio-native-shanti-rc4.json
+!build/hardware-validation.json
+audio/*.wav

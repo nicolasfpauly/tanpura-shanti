@@ -1,0 +1,26 @@
+{
+  "type_name": "shanti",
+  "flags": 576,
+  "file_size": 108980,
+  "crc32": 3112075569,
+  "load_size": 617088,
+  "imports": [
+    "_op1_engine_word_set",
+    "_op1_screen_hash"
+  ],
+  "version": "0.7.2-rc1",
+  "sha256": "e59723887b6eedc2b499ea48e580a6d620ae533f7e5134ea747ac220031fd410",
+  "baselineSHA256": "692d23c8a431bfec09253ac0849777ca43433645131bf7bd4bd15cff2fc03c35",
+  "screenAndMappingUnchanged": true,
+  "audioMidpointPCMIdentical": true,
+  "sixVoicesIndependent": true,
+  "sixVoiceCPURelativeChangePercent": [
+    -28.08,
+    -7.55
+  ],
+  "benchmarkLimitation": "Blackfin ISA lower bounds, no OS, graphics, stock DSP or cache/SDRAM stalls",
+  "sanitizers": "ASan + UBSan",
+  "loader": "Official C and Python agree at two addresses",
+  "installed": false,
+  "hardwareAudioTested": false
+}
