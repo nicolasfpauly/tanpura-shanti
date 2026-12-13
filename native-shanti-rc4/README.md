@@ -62,8 +62,9 @@ On 12 December 2026, the OP-1 received this KNL, accepted the update and
 restarted. A fresh read-only inventory confirms **Shanti 0.7.2-rc1 loaded**,
 CRC `b97e8131`, with the firmware, preset inventory and other plugins unchanged.
 Only `plugins/shanti.knl` was transferred. See the
-[redacted loading check](build/hardware-validation.json). Physical listening
-and playing feedback remain separate from this loading verification.
+[redacted loading check](build/hardware-validation.json). The creator approved
+this sound and publication on 13 December 2026. The distributed KNL is byte-identical to the installed build;
+its embedded version remains `0.7.2-rc1`.
 
 ## Rebuild
 

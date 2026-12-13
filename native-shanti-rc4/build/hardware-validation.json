@@ -12,5 +12,10 @@
   "otherPluginInventoryUnchanged": true,
   "presetsSent": false,
   "firmwareSent": false,
-  "physicalAudioListeningTested": false
+  "physicalAudioListeningTested": false,
+  "creatorApproval": {
+    "date": "2026-12-13",
+    "soundApproved": true,
+    "publicationApproved": true
+  }
 }

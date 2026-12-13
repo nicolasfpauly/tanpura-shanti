@@ -6,9 +6,9 @@ an Om and a ghee lamp.
 
 [Open the Shanti page and kolam generator](index.html). If viewing the source on GitHub, download the repository to open the interactive page locally.
 
-## Current test build
+## Latest release
 
-[Download shanti.knl](shanti.knl) for **0.7.2-rc1**. Blue now spans a much wider
+[Download shanti.knl](https://github.com/nicolasfpauly/tanpura-shanti/releases/download/v0.7.2-rc1/shanti.knl) for **0.7.2-rc1**. Blue now spans a much wider
 range from soft, round strings and hum to brighter jawari and vocal presence.
 The midpoint preserves the previous sound. The approved graphics and reversed
 visual white course are retained.
@@ -16,12 +16,12 @@ visual white course are retained.
 This build is checked with native DSP renders, six-voice isolation tests,
 ASan/UBSan, the official KNL loaders and compiled Blackfin instruction
 benchmarks. Loading on the physical OP-1 was verified after restart on 12 December 2026,
-with presets, other plugins and firmware unchanged. Listening and playing
-feedback remain separate checks; see the
+with presets, other plugins and firmware unchanged. Approved for publication
+by the creator on 13 December 2026; see the
 [version notes and evidence](native-shanti-rc4/README.md).
 
 The engine and filename are now **shanti**. The
-[28-preset ZIP](native-shanti-rc4/dist/Shanti-presets-28.zip) contains the supplied
+[28-preset ZIP](https://github.com/nicolasfpauly/tanpura-shanti/releases/download/v0.7.2-rc1/Shanti-presets-28.zip) contains the supplied
 sounds converted to that engine name. Existing Shanti presets already work;
 no reinstall is needed. Seven of the latest eight presets use the Hundekraft
 reverb (Kali); `corde nue` is dry. This archive does not include personal edits
